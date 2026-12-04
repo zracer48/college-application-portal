@@ -28,7 +28,7 @@ All values are strings. The document ID **must equal** the Firebase Authenticati
 
 ## Pages
 
-- `index.html`: login and dashboard, seven cards
+- `index.html`: login and dashboard, eight cards
 - `sat-act.html`: SAT/ACT account, session notes, **2026–2027 SAT and ACT date/deadline/fee tables**, official testing links, five PDFs
 - `resources.html`: 14 topics, expandable questions, printable PDF links
 - `styles.css`: shared design, mobile styling, sticky header/navigation
@@ -37,26 +37,26 @@ All values are strings. The document ID **must equal** the Firebase Authenticati
 
 ## Resource PDFs awaiting approved content
 
-The 14 topic links use stable filenames under ``. Only `02-common-application.pdf` and `03-uc-application.pdf` are currently included. **The other 12 PDF links intentionally return 404 until approved PDFs are uploaded using the exact filenames below.** Existing on-page dropdown guidance has been retained for the topics that existed previously.
+The 14 topic links use stable filenames under ``. All 14 PDFs are included. Existing on-page dropdown guidance has been retained for the topics that existed previously.
 
-- `01-college-majors.pdf` — College Majors Guide (pending)
+- `01-college-majors.pdf` — College Majors Guide (included)
 - `02-common-application.pdf` — Common Application (included)
 - `03-uc-application.pdf` — University of California Application (included)
-- `04-stars.pdf` — STARS: Self-Reporting Grades (pending)
-- `05-other-academic-records.pdf` — Other Self-Reported Academic Record Systems (pending)
-- `06-florida-residency.pdf` — Florida Residency Documentation (Florida Residents Only) (pending)
-- `07-recommenders-ferpa.pdf` — Recommenders, School Counselors, and FERPA Agreement (pending)
-- `08-honors-programs.pdf` — Honors Programs and Colleges (pending)
-- `09-final-reviews.pdf` — Final Application Reviews and Immediately Following Submission (pending)
-- `10-post-submission.pdf` — Post-Submission: Application Portals, Emails, and Application Monitoring (pending)
-- `11-official-test-scores.pdf` — Sending Official Standardized Test Scores: SAT, ACT, and CLT Exams (pending)
+- `04-stars.pdf` — STARS: Self-Reporting Grades (included)
+- `05-other-academic-records.pdf` — Other Self-Reported Academic Record Systems (included)
+- `06-florida-residency.pdf` — Florida Residency Documentation (Florida Residents Only) (included)
+- `07-recommenders-ferpa.pdf` — Recommenders, School Counselors, and FERPA Agreement (included)
+- `08-honors-programs.pdf` — Honors Programs and Colleges (included)
+- `09-final-reviews.pdf` — Final Application Reviews and Immediately Following Submission (included)
+- `10-post-submission.pdf` — Post-Submission: Application Portals, Emails, and Application Monitoring (included)
+- `11-official-test-scores.pdf` — Sending Official Standardized Test Scores: SAT, ACT, and CLT Exams (included)
 - `12-college-housing.pdf` — College Housing Applications and Priority Registration (included)
-- `13-scholarships.pdf` — Scholarships (pending)
-- `14-financial-aid.pdf` — Financial Aid: FAFSA and CSS Profile (pending)
+- `13-scholarships.pdf` — Scholarships (included)
+- `14-financial-aid.pdf` — Financial Aid: FAFSA and CSS Profile (included)
 
 ## Annual maintenance
 
-Check the SAT and ACT official date/deadline/fee pages before publishing a dated table; the portal currently links to their official live calendars rather than presenting unverified figures. Update guidance when testing or financial aid policies change.
+Check the SAT and ACT official date/deadline/fee pages before publishing a dated table; the portal includes dated tables and official calendar links. Update guidance when testing or financial aid policies change.
 
 ## Testing notes
 
@@ -85,3 +85,10 @@ The resources page has a single-row sticky topic dropdown instead of 14 navigati
 ## Application Resources PDF inventory (November 2026)
 
 Resources 1–13 are original PDFs supplied by A+ Skills and copied without editing their contents. Resource 14 is the FAFSA and CSS Profile guide. All 14 resource PDFs are included in the repository root (no subfolders), and Resource 12 links to `12-college-housing.pdf`.
+
+## Desmos account integration
+1. In Firebase Console > Firestore Database > Rules, replace the existing rules with the separately supplied Firebase_Complete_Rules.txt and publish. That file is not part of the GitHub package. Do not use broad authenticated-user access.
+2. Upload all flat ZIP files to the college-application-portal repository root. No changes to the standalone Desmos repository are needed.
+3. Sign in using a test student, open the new tile, mark a lesson, wait for saved confirmation, refresh, and verify. Sign in on a second browser and verify. Undo a lesson and verify on both devices. Test a different student (starts at zero), logout, and direct course access while signed out. Test offline and reconnect before leaving; a pending write may wait for connectivity, and a rejected write can be retried. Do not close the page until confirmation.
+4. No new student profile fields are required. Firestore automatically creates lesson documents under desmosProgress/{uid}/lessons/{0–17}. Independent lesson writes avoid replacing the whole list. For simultaneous changes to the same lesson, last committed write wins. The course does not use localStorage progress; old standalone progress is not imported.
+5. The course source and public lesson content remain publicly downloadable from GitHub; only authenticated progress is protected. Live Firebase rules and browser behavior must be tested after deployment.
