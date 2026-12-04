@@ -92,3 +92,6 @@ Resources 1–13 are original PDFs supplied by A+ Skills and copied without edit
 3. Sign in using a test student, open the new tile, mark a lesson, wait for saved confirmation, refresh, and verify. Sign in on a second browser and verify. Undo a lesson and verify on both devices. Test a different student (starts at zero), logout, and direct course access while signed out. Test offline and reconnect before leaving; a pending write may wait for connectivity, and a rejected write can be retried. Do not close the page until confirmation.
 4. No new student profile fields are required. Firestore automatically creates lesson documents under desmosProgress/{uid}/lessons/{0–17}. Independent lesson writes avoid replacing the whole list. For simultaneous changes to the same lesson, last committed write wins. The course does not use localStorage progress; old standalone progress is not imported.
 5. The course source and public lesson content remain publicly downloadable from GitHub; only authenticated progress is protected. Live Firebase rules and browser behavior must be tested after deployment.
+
+## Five-step dashboard update
+Upload all root-level files. New pages: pending-decisions.html and final-decision.html, with 12 corresponding PDF guides. Existing Firebase rules and student fields are unchanged. Editable Word guides are distributed separately.

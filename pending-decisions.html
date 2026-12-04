@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Pending Decisions – Action Items | A+ Skills</title><link href="styles.css" rel="stylesheet"/></head>
+<body>
+<header><div class="header-inner"><a aria-label="A+ Skills dashboard" class="brand" href="index.html"><img alt="A+ Skills logo" src="logo.png"/><span class="brand-fallback" style="display:none">A+ Skills</span></a><div class="header-title">College Application Program <small>Student Portal</small></div><nav class="header-actions"><a class="header-button" href="index.html" style="text-decoration:none;color:white">Back to Dashboard</a><button class="header-button hidden" id="logoutButton" type="button">Log Out</button></nav></div></header>
+<nav aria-label="Resource topics" class="resource-nav"><label class="resource-nav-label" for="resource-topic-select">Jump to resource:</label><select aria-label="Choose an application resource section" class="resource-topic-select" id="resource-topic-select"><option value="">Select a topic</option><option value="#step-4-01">Financial Aid Applications</option><option value="#step-4-02">Exploring Scholarships</option><option value="#step-4-03">Housing Priority Applications</option></select></nav>
+<main><div class="page-intro"><h1>Step 4: Pending Decisions – Action Items</h1><p class="muted">Use these guides to plan your next actions. Confirm all requirements and deadlines with your college.</p></div><section class="card resource-section" id="step-4-01"><div class="resource-heading"><h2>Financial Aid Applications</h2><a class="pdf-link" href="step-4-01.pdf" rel="noopener noreferrer" target="_blank">View / Print PDF</a></div><details><summary>Identify required applications</summary><p>Check each college’s financial aid checklist for the FAFSA, CSS Profile, institutional forms and priority deadlines. Submit the correct award-year forms even if an admission decision is pending. The FAFSA is free; CSS Profile may charge a fee unless waived.</p></details><details><summary>Prepare and submit</summary><p>At studentaid.gov, create separate StudentAid.gov accounts for the student and required contributors. Gather tax and income records, asset information and college lists. Complete the FAFSA, obtain required contributor consent and signatures, and submit. For participating colleges, complete the CSS Profile at cssprofile.collegeboard.org and any requested IDOC documents.</p></details><details><summary>Monitor and compare aid</summary><p>Review the FAFSA Submission Summary for errors and follow each college portal for verification requests. Compare grants and scholarships, net price, work-study and loans. Subsidized federal loans generally do not accrue interest during eligible in-school periods; unsubsidized loans accrue interest from disbursement. Pell Grants depend on federal eligibility and financial circumstances. Do not assume an estimate is a final award.</p></details></section><section class="card resource-section" id="step-4-02"><div class="resource-heading"><h2>Exploring Scholarships</h2><a class="pdf-link" href="step-4-02.pdf" rel="noopener noreferrer" target="_blank">View / Print PDF</a></div><details><summary>Find suitable awards</summary><p>Start with college admissions, financial aid and departmental scholarship pages, then local foundations, employers and community organizations. Check residency, major, GPA, service and enrollment criteria before applying.</p></details><details><summary>Prepare applications</summary><p>Maintain a tracker with sponsor, official URL, amount, deadline, eligibility, essays, recommendations and submission status. Prepare a resume and reusable essay ideas, but tailor each response. Ask recommenders early and confirm receipt.</p></details><details><summary>Review terms and avoid scams</summary><p>Check renewal GPA, credit requirements, award duration and whether outside scholarships affect institutional aid. Report awards when required. Avoid guaranteed awards, unsolicited payment requests and requests for account passwords. Ask A+ Skills for help with essays or competing deadlines.</p></details></section><section class="card resource-section" id="step-4-03"><div class="resource-heading"><h2>Housing Priority Applications</h2><a class="pdf-link" href="step-4-03.pdf" rel="noopener noreferrer" target="_blank">View / Print PDF</a></div><details><summary>Check housing priority rules</summary><p>Review each college’s housing portal while decisions are pending. Some colleges allow a housing interest form or priority application before enrollment; others require admission or commitment. Record opening dates, priority deadlines and whether housing is guaranteed.</p></details><details><summary>Understand fees and commitments</summary><p>Distinguish a housing application fee, refundable deposit and binding housing contract. Read cancellation deadlines, refund terms, roommate selection and meal-plan requirements before paying. Do not assume a housing payment reserves a particular room.</p></details><details><summary>Track next steps</summary><p>Save confirmation receipts and monitor housing email and portal tasks. Compare on-campus and off-campus costs, accessibility and transportation. After choosing a college, complete its formal housing process and cancel unused applications according to their terms.</p></details></section></main><footer>© A+ Skills Tutoring | College Application Program</footer>
+<script type="module">
+import {initializeApp} from 'https://www.gstatic.com/firebasejs/12.4.0/firebase-app.js';
+import {getAuth,onAuthStateChanged,signOut} from 'https://www.gstatic.com/firebasejs/12.4.0/firebase-auth.js';
+const app=initializeApp({apiKey:'AIzaSyDaEypWEKjyN7OoJCenPQ0Hf1c8_IJVbgQ',authDomain:'college-application-program.firebaseapp.com',projectId:'college-application-program',appId:'1:765003883124:web:fbb7a9bcce606b46bce721'});
+const auth=getAuth(app);const logout=document.getElementById('logoutButton');
+onAuthStateChanged(auth,user=>logout.classList.toggle('hidden',!user));
+logout.addEventListener('click',async()=>{try{await signOut(auth);window.location.href='index.html';}catch(err){console.error('Sign-out failed',err);alert('Unable to log out. Please try again.');}});
+</script>
+<script>
+/* Start every visit with all resource panels collapsed, including when
+   a browser restores a previously viewed page from its back-forward cache. */
+function collapseResourcePanels() {
+  document.querySelectorAll('.resource-section details').forEach(panel => {
+    panel.open = false;
+  });
+}
+collapseResourcePanels();
+window.addEventListener('pageshow', collapseResourcePanels);
+
+/* Keep the sticky topic navigation directly below the actual header height,
+   including on mobile where the header can wrap onto multiple rows. */
+function updateHeaderOffset() {
+  const header = document.querySelector('header');
+  if (header) {
+    document.documentElement.style.setProperty('--portal-header-height', header.getBoundingClientRect().height + 'px');
+    const topicNav = document.querySelector('.resource-nav');
+    if (topicNav) document.documentElement.style.setProperty('--portal-nav-height', topicNav.getBoundingClientRect().height + 'px');
+  }
+}
+updateHeaderOffset();
+window.addEventListener('resize', updateHeaderOffset);
+if ('ResizeObserver' in window) {
+  const observer = new ResizeObserver(updateHeaderOffset);
+  observer.observe(document.querySelector('header'));
+  observer.observe(document.querySelector('.resource-nav'));
+}
+</script>
+<script>
+(function () {
+  const topicSelect = document.getElementById('resource-topic-select');
+  if (!topicSelect) return;
+  topicSelect.addEventListener('change', function () {
+    if (!this.value) return;
+    const section = document.getElementById(this.value.slice(1));
+    if (section) {
+      history.replaceState(null, '', this.value);
+      section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+  // Keep a neutral prompt when returning to the page.
+  window.addEventListener('pageshow', function () { topicSelect.value = ''; });
+})();
+</script></body></html>
