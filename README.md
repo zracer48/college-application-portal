@@ -95,3 +95,7 @@ Resources 1–13 are original PDFs supplied by A+ Skills and copied without edit
 
 ## Five-step dashboard update
 Upload all root-level files. New pages: pending-decisions.html and final-decision.html, with 12 corresponding PDF guides. Existing Firebase rules and student fields are unchanged. Editable Word guides are distributed separately.
+
+
+## December 2026 resource update
+Step 4 uses the shared Application Resources PDFs 14, 13 and 12 respectively. Step 5 PDFs 01–08 are the finalized supplied documents; dropdown guidance follows those documents. No Firebase changes.
