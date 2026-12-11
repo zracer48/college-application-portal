@@ -1,0 +1,44 @@
+PASS 1440 blocked addam-active
+PASS 1440 blocked addam-history
+PASS 1440 blocked elena-active
+PASS 1440 blocked elena-history
+PASS 1440 blocked audit
+PASS 1440 blocked notifications
+PASS 1440 task reference
+PASS 1440 reference navigation
+PASS 1440 calculated fields noneditable
+PASS 1440 override hides hours
+PASS 1440 override eligible
+PASS 1440 hours restored
+PASS 1440 simulated queue
+PASS 1440 staff page exits
+PASS 768 blocked addam-active
+PASS 768 blocked addam-history
+PASS 768 blocked elena-active
+PASS 768 blocked elena-history
+PASS 768 blocked audit
+PASS 768 blocked notifications
+PASS 768 task reference
+PASS 768 reference navigation
+PASS 768 calculated fields noneditable
+PASS 768 override hides hours
+PASS 768 override eligible
+PASS 768 hours restored
+PASS 768 simulated queue
+PASS 768 staff page exits
+PASS 390 blocked addam-active
+PASS 390 blocked addam-history
+PASS 390 blocked elena-active
+PASS 390 blocked elena-history
+PASS 390 blocked audit
+PASS 390 blocked notifications
+PASS 390 task reference
+PASS 390 reference navigation
+PASS 390 calculated fields noneditable
+PASS 390 override hides hours
+PASS 390 override eligible
+PASS 390 hours restored
+PASS 390 simulated queue
+PASS 390 staff page exits
+PASS no runtime errors
+PASS no network requests

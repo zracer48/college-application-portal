@@ -1,0 +1,25 @@
+{
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "6.0.0",
+    "firebase": "13.5.0",
+    "firebase-tools": "15.39.0",
+    "jsdom": "26.1.0"
+  },
+  "name": "aplus-college-planning-development",
+  "version": "76.0.0",
+  "private": true,
+  "scripts": {
+    "test": "python phase4-run.py --node-only",
+    "test:firebase": "firebase emulators:exec --only firestore,auth --project demo-aplus-build76 \"node build76-spark.cjs\"",
+    "test:integration": "node build76-integration.test.cjs",
+    "test:spark": "firebase emulators:exec --only firestore,auth --project demo-aplus-build76 \"node build76-spark.cjs\"",
+    "test:mail": "node build76-mail.test.cjs"
+  },
+  "engines": {
+    "node": "22"
+  },
+  "dependencies": {
+    "firebase-admin": "14.6.0",
+    "firebase-functions": "7.4.0"
+  }
+}

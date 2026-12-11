@@ -6,6 +6,6 @@ for(const center of ['student','parent','addam','elena']){const key=center+ref,p
 if(name&&decision==='APPLYING'&&(norm(old[11])!==decision||norm(old[0])!==norm(name)))for(const to of ['elena@aplusskills.net','addam@aplusskills.net','collegeapps@aplusskills.net'])outbox.push({to,subject:`${student} - ${name} - APPLYING`,body:`${student} has selected ${name} as APPLYING on the My College List tab.`,reference:ref,simulated:true});});}
 function restore(id,t){if(tasks[id])return false;tasks[id]=JSON.parse(JSON.stringify(t));return true;}
 function discard(id){if(!tasks[id])return false;delete tasks[id];return true;}
-return {hydrate(saved={},demo={}){for(const k of Object.keys(tasks))delete tasks[k];Object.assign(tasks,JSON.parse(JSON.stringify(saved.tasks||{})));outbox.splice(0,outbox.length,...(saved.outbox||[]));for(const t of Object.values(tasks)){if(t.local&&demo[t.center]){const row=demo[t.center].find(r=>JSON.stringify(r.slice(0,6))===JSON.stringify(t.local.slice(0,6)));if(row)t.local=row;}}},discard,restore,update,snapshot:()=>JSON.parse(JSON.stringify({tasks,outbox}))};}
+return {discard,restore,update,snapshot:()=>JSON.parse(JSON.stringify({tasks,outbox}))};}
 root.CollegeWorkflow={create};if(typeof module!=='undefined')module.exports=root.CollegeWorkflow;
 })(globalThis);
