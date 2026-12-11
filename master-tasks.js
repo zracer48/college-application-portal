@@ -68,9 +68,9 @@ function drawMaster(){
   const owner=entry.owners?.length===2?'Addam & Elena':t.center[0].toUpperCase()+t.center.slice(1);
   for(const label of [owner,student.name,t.college,t.category,t.date,t.assignment,t.notes])tr.insertCell().textContent=label||'—';
   const manual=TaskTools.manual([t.college,t.category,t.date,t.assignment,t.notes,t.reference]);
-  const button=make('button',manual?'Confirm & clear':'Open reference');
+  const button=make('button',manual?'Remove task':'Open reference');
   button.onclick=()=>{
-   if(manual)return finish(entry);
+   if(manual)return finish(entry,true);
    const token=crypto.randomUUID();
    sessionStorage.setItem('master-ref-'+token,t.id);
    location.assign('application/index.html?student='+encodeURIComponent(student.id)+'&task='+token);
@@ -86,10 +86,11 @@ function drawMaster(){
  }
  panel.append(table);
 }
-async function finish(entry){
+async function finish(entry,remove=false){
  if(writing||$('reloadMaster').disabled||!taskRows.includes(entry))return;
  const {student,t,index,revision}=entry;
- if(!confirm('Complete “'+t.assignment+'” for '+student.name+'?'+(index==null?(entry.owners.length===2?' This moves the task to both Addam’s and Elena’s completed tabs.':' This moves the task to the assigned staff member’s completed tab.'):' This will clear the manual task.')))return;
+ const message=remove?'Remove “'+(t.assignment||t.college)+'” for '+student.name+' and its linked staff follow-ups? This will not add it to any completed task center.':'Complete “'+t.assignment+'” for '+student.name+'?'+(entry.owners?.length===2?' This moves the task to both Addam’s and Elena’s completed tabs.':' This moves the task to the assigned staff member’s completed tab.');
+ if(!confirm(message))return;
  const v=version;writing=true;$('masterBody').inert=true;$('masterStatus').textContent='Saving…';
  try{
   const result=await planningCall('portalLoad',{studentId:student.id});
@@ -98,10 +99,19 @@ async function finish(entry){
   const state=result.state,{data:d,runtime:r}=state,staff=TaskTools.reconcile(state);
   const history=d.completedFamily??={student:[],parent:[]};
   let done=false;
-  if(index!=null){
-   const row=d[t.center][index];
-   if(row&&TaskTools.matches(t,row))done=TaskTools.finishManual(d,history,staff,t.center,row);
-  }else{
+  if(remove){
+   if(index!=null){
+    const row=d[t.center][index];
+    if(row&&TaskTools.matches(t,row))done=TaskTools.removeManual(d,r.family,null,t.center,row);
+   }else{
+    const live=staff.snapshot().active.find(x=>x.id===t.id);
+    if(live)done=TaskTools.removeManual(d,r.family,live);
+   }
+   if(done){
+    r.familyBaseline={student:d.student,parent:d.parent};
+    staff.hydrate(TaskTools.reconcile(state).exportState());
+   }
+  }else if(index==null){
    const live=staff.snapshot().active.find(x=>x.id===t.id);
    if(live)done=TaskTools.complete(d,history,staff,live);
   }
