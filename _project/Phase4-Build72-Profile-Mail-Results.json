@@ -1,0 +1,3434 @@
+{
+  "scenarios": 494,
+  "assertions": 956,
+  "failedAssertions": 0,
+  "failures": [],
+  "coverage": [
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "distinct",
+      "setting": "",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "distinct",
+      "setting": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "distinct",
+      "setting": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "distinct",
+      "setting": "",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "distinct",
+      "setting": "ACTIVE",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "distinct",
+      "setting": "ACTIVE",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "distinct",
+      "setting": "ACTIVE",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "distinct",
+      "setting": "ACTIVE",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "distinct",
+      "setting": "DISABLED BY REQUEST",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "distinct",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "distinct",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "distinct",
+      "setting": "DISABLED BY REQUEST",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "distinct",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "distinct",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "distinct",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "distinct",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "trimmed",
+      "setting": "",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "trimmed",
+      "setting": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "trimmed",
+      "setting": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "trimmed",
+      "setting": "",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "trimmed",
+      "setting": "ACTIVE",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "trimmed",
+      "setting": "ACTIVE",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "trimmed",
+      "setting": "ACTIVE",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "trimmed",
+      "setting": "ACTIVE",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "trimmed",
+      "setting": "DISABLED BY REQUEST",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "trimmed",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "trimmed",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "trimmed",
+      "setting": "DISABLED BY REQUEST",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "trimmed",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "trimmed",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "trimmed",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "trimmed",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "duplicate parent",
+      "setting": "",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "duplicate parent",
+      "setting": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "duplicate parent",
+      "setting": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "duplicate parent",
+      "setting": "",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "duplicate parent",
+      "setting": "ACTIVE",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "duplicate parent",
+      "setting": "ACTIVE",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "duplicate parent",
+      "setting": "ACTIVE",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "duplicate parent",
+      "setting": "ACTIVE",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "duplicate parent",
+      "setting": "DISABLED BY REQUEST",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "duplicate parent",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "duplicate parent",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "duplicate parent",
+      "setting": "DISABLED BY REQUEST",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "duplicate parent",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "duplicate parent",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "duplicate parent",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "duplicate parent",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "missing invalid",
+      "setting": "",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "missing invalid",
+      "setting": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "missing invalid",
+      "setting": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "missing invalid",
+      "setting": "",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "missing invalid",
+      "setting": "ACTIVE",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "missing invalid",
+      "setting": "ACTIVE",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "missing invalid",
+      "setting": "ACTIVE",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "missing invalid",
+      "setting": "ACTIVE",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "missing invalid",
+      "setting": "DISABLED BY REQUEST",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "missing invalid",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "missing invalid",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "missing invalid",
+      "setting": "DISABLED BY REQUEST",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "missing invalid",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "missing invalid",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "missing invalid",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-08-31",
+      "profile": "missing invalid",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "distinct",
+      "setting": "",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "distinct",
+      "setting": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "distinct",
+      "setting": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "distinct",
+      "setting": "",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "distinct",
+      "setting": "ACTIVE",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "distinct",
+      "setting": "ACTIVE",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "distinct",
+      "setting": "ACTIVE",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "distinct",
+      "setting": "ACTIVE",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "distinct",
+      "setting": "DISABLED BY REQUEST",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "distinct",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "distinct",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "distinct",
+      "setting": "DISABLED BY REQUEST",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "distinct",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "distinct",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "distinct",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "distinct",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "trimmed",
+      "setting": "",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "trimmed",
+      "setting": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "trimmed",
+      "setting": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "trimmed",
+      "setting": "",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "trimmed",
+      "setting": "ACTIVE",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "trimmed",
+      "setting": "ACTIVE",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "trimmed",
+      "setting": "ACTIVE",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "trimmed",
+      "setting": "ACTIVE",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "trimmed",
+      "setting": "DISABLED BY REQUEST",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "trimmed",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "trimmed",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "trimmed",
+      "setting": "DISABLED BY REQUEST",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "trimmed",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "trimmed",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "trimmed",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "trimmed",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "duplicate parent",
+      "setting": "",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "duplicate parent",
+      "setting": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "duplicate parent",
+      "setting": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "duplicate parent",
+      "setting": "",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "duplicate parent",
+      "setting": "ACTIVE",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "duplicate parent",
+      "setting": "ACTIVE",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "duplicate parent",
+      "setting": "ACTIVE",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "duplicate parent",
+      "setting": "ACTIVE",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "duplicate parent",
+      "setting": "DISABLED BY REQUEST",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "duplicate parent",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "duplicate parent",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "duplicate parent",
+      "setting": "DISABLED BY REQUEST",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "duplicate parent",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "duplicate parent",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "duplicate parent",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "duplicate parent",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "missing invalid",
+      "setting": "",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "missing invalid",
+      "setting": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "missing invalid",
+      "setting": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "missing invalid",
+      "setting": "",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "missing invalid",
+      "setting": "ACTIVE",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "missing invalid",
+      "setting": "ACTIVE",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "missing invalid",
+      "setting": "ACTIVE",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "missing invalid",
+      "setting": "ACTIVE",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "missing invalid",
+      "setting": "DISABLED BY REQUEST",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "missing invalid",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "missing invalid",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "missing invalid",
+      "setting": "DISABLED BY REQUEST",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "missing invalid",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "missing invalid",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "missing invalid",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2026-09-01",
+      "profile": "missing invalid",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "distinct",
+      "setting": "",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "distinct",
+      "setting": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "distinct",
+      "setting": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "distinct",
+      "setting": "",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "distinct",
+      "setting": "ACTIVE",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "distinct",
+      "setting": "ACTIVE",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "distinct",
+      "setting": "ACTIVE",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "distinct",
+      "setting": "ACTIVE",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "distinct",
+      "setting": "DISABLED BY REQUEST",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "distinct",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "distinct",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "distinct",
+      "setting": "DISABLED BY REQUEST",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "distinct",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "distinct",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "distinct",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "distinct",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "trimmed",
+      "setting": "",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "trimmed",
+      "setting": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "trimmed",
+      "setting": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "trimmed",
+      "setting": "",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "trimmed",
+      "setting": "ACTIVE",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "trimmed",
+      "setting": "ACTIVE",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "trimmed",
+      "setting": "ACTIVE",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "trimmed",
+      "setting": "ACTIVE",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "trimmed",
+      "setting": "DISABLED BY REQUEST",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "trimmed",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "trimmed",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "trimmed",
+      "setting": "DISABLED BY REQUEST",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "trimmed",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "trimmed",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "trimmed",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "trimmed",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "duplicate parent",
+      "setting": "",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "duplicate parent",
+      "setting": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "duplicate parent",
+      "setting": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "duplicate parent",
+      "setting": "",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "duplicate parent",
+      "setting": "ACTIVE",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "duplicate parent",
+      "setting": "ACTIVE",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "duplicate parent",
+      "setting": "ACTIVE",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "duplicate parent",
+      "setting": "ACTIVE",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "duplicate parent",
+      "setting": "DISABLED BY REQUEST",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "duplicate parent",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "duplicate parent",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "duplicate parent",
+      "setting": "DISABLED BY REQUEST",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "duplicate parent",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "duplicate parent",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "duplicate parent",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "duplicate parent",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "missing invalid",
+      "setting": "",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "missing invalid",
+      "setting": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "missing invalid",
+      "setting": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "missing invalid",
+      "setting": "",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "missing invalid",
+      "setting": "ACTIVE",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "missing invalid",
+      "setting": "ACTIVE",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "missing invalid",
+      "setting": "ACTIVE",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "missing invalid",
+      "setting": "ACTIVE",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "missing invalid",
+      "setting": "DISABLED BY REQUEST",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "missing invalid",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "missing invalid",
+      "setting": "DISABLED BY REQUEST",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "missing invalid",
+      "setting": "DISABLED BY REQUEST",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "missing invalid",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": ""
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "missing invalid",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "missing invalid",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "status",
+      "today": "2027-07-01",
+      "profile": "missing invalid",
+      "setting": "DISABLED: APP SUBMITTED",
+      "status": "NOT STARTED – CLIENT NOTIFIED"
+    },
+    {
+      "kind": "voter",
+      "row": 30,
+      "status": "YES",
+      "profile": "distinct"
+    },
+    {
+      "kind": "voter",
+      "row": 30,
+      "status": "YES",
+      "profile": "trimmed"
+    },
+    {
+      "kind": "voter",
+      "row": 30,
+      "status": "YES",
+      "profile": "duplicate parent"
+    },
+    {
+      "kind": "voter",
+      "row": 30,
+      "status": "YES",
+      "profile": "missing invalid"
+    },
+    {
+      "kind": "voter",
+      "row": 30,
+      "status": "NO",
+      "profile": "distinct"
+    },
+    {
+      "kind": "voter",
+      "row": 30,
+      "status": "NO",
+      "profile": "trimmed"
+    },
+    {
+      "kind": "voter",
+      "row": 30,
+      "status": "NO",
+      "profile": "duplicate parent"
+    },
+    {
+      "kind": "voter",
+      "row": 30,
+      "status": "NO",
+      "profile": "missing invalid"
+    },
+    {
+      "kind": "voter",
+      "row": 30,
+      "status": "N/A > SINGLE PARENT",
+      "profile": "distinct"
+    },
+    {
+      "kind": "voter",
+      "row": 30,
+      "status": "N/A > SINGLE PARENT",
+      "profile": "trimmed"
+    },
+    {
+      "kind": "voter",
+      "row": 30,
+      "status": "N/A > SINGLE PARENT",
+      "profile": "duplicate parent"
+    },
+    {
+      "kind": "voter",
+      "row": 30,
+      "status": "N/A > SINGLE PARENT",
+      "profile": "missing invalid"
+    },
+    {
+      "kind": "voter",
+      "row": 30,
+      "status": "",
+      "profile": "distinct"
+    },
+    {
+      "kind": "voter",
+      "row": 30,
+      "status": "",
+      "profile": "trimmed"
+    },
+    {
+      "kind": "voter",
+      "row": 30,
+      "status": "",
+      "profile": "duplicate parent"
+    },
+    {
+      "kind": "voter",
+      "row": 30,
+      "status": "",
+      "profile": "missing invalid"
+    },
+    {
+      "kind": "voter",
+      "row": 31,
+      "status": "YES",
+      "profile": "distinct"
+    },
+    {
+      "kind": "voter",
+      "row": 31,
+      "status": "YES",
+      "profile": "trimmed"
+    },
+    {
+      "kind": "voter",
+      "row": 31,
+      "status": "YES",
+      "profile": "duplicate parent"
+    },
+    {
+      "kind": "voter",
+      "row": 31,
+      "status": "YES",
+      "profile": "missing invalid"
+    },
+    {
+      "kind": "voter",
+      "row": 31,
+      "status": "NO",
+      "profile": "distinct"
+    },
+    {
+      "kind": "voter",
+      "row": 31,
+      "status": "NO",
+      "profile": "trimmed"
+    },
+    {
+      "kind": "voter",
+      "row": 31,
+      "status": "NO",
+      "profile": "duplicate parent"
+    },
+    {
+      "kind": "voter",
+      "row": 31,
+      "status": "NO",
+      "profile": "missing invalid"
+    },
+    {
+      "kind": "voter",
+      "row": 31,
+      "status": "N/A > SINGLE PARENT",
+      "profile": "distinct"
+    },
+    {
+      "kind": "voter",
+      "row": 31,
+      "status": "N/A > SINGLE PARENT",
+      "profile": "trimmed"
+    },
+    {
+      "kind": "voter",
+      "row": 31,
+      "status": "N/A > SINGLE PARENT",
+      "profile": "duplicate parent"
+    },
+    {
+      "kind": "voter",
+      "row": 31,
+      "status": "N/A > SINGLE PARENT",
+      "profile": "missing invalid"
+    },
+    {
+      "kind": "voter",
+      "row": 31,
+      "status": "",
+      "profile": "distinct"
+    },
+    {
+      "kind": "voter",
+      "row": 31,
+      "status": "",
+      "profile": "trimmed"
+    },
+    {
+      "kind": "voter",
+      "row": 31,
+      "status": "",
+      "profile": "duplicate parent"
+    },
+    {
+      "kind": "voter",
+      "row": 31,
+      "status": "",
+      "profile": "missing invalid"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "ACTIVE",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "ACTIVE",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "ACTIVE",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "ACTIVE",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "ACTIVE",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "ACTIVE",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "DISABLED BY REQUEST",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "DISABLED BY REQUEST",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "DISABLED BY REQUEST",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "DISABLED BY REQUEST",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "DISABLED BY REQUEST",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "DISABLED BY REQUEST",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "COMPLETED",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "COMPLETED",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "COMPLETED",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "COMPLETED",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "COMPLETED",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "COMPLETED",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-06-30",
+      "setting": "",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "ACTIVE",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "ACTIVE",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "ACTIVE",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "ACTIVE",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "ACTIVE",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "ACTIVE",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "DISABLED BY REQUEST",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "DISABLED BY REQUEST",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "DISABLED BY REQUEST",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "DISABLED BY REQUEST",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "DISABLED BY REQUEST",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "DISABLED BY REQUEST",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "COMPLETED",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "COMPLETED",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "COMPLETED",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "COMPLETED",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "COMPLETED",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "COMPLETED",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-01",
+      "setting": "",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "ACTIVE",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "ACTIVE",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "ACTIVE",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "ACTIVE",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "ACTIVE",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "ACTIVE",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "DISABLED BY REQUEST",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "DISABLED BY REQUEST",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "DISABLED BY REQUEST",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "DISABLED BY REQUEST",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "DISABLED BY REQUEST",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "DISABLED BY REQUEST",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "COMPLETED",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "COMPLETED",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "COMPLETED",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "COMPLETED",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "COMPLETED",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "COMPLETED",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-02",
+      "setting": "",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "ACTIVE",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "ACTIVE",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "ACTIVE",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "ACTIVE",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "ACTIVE",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "ACTIVE",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "DISABLED BY REQUEST",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "DISABLED BY REQUEST",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "DISABLED BY REQUEST",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "DISABLED BY REQUEST",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "DISABLED BY REQUEST",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "DISABLED BY REQUEST",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "COMPLETED",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "COMPLETED",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "COMPLETED",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "COMPLETED",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "COMPLETED",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "COMPLETED",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-30",
+      "setting": "",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "ACTIVE",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "ACTIVE",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "ACTIVE",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "ACTIVE",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "ACTIVE",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "ACTIVE",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "DISABLED BY REQUEST",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "DISABLED BY REQUEST",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "DISABLED BY REQUEST",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "DISABLED BY REQUEST",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "DISABLED BY REQUEST",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "DISABLED BY REQUEST",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "COMPLETED",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "COMPLETED",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "COMPLETED",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "COMPLETED",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "COMPLETED",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "COMPLETED",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-07-31",
+      "setting": "",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "ACTIVE",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "ACTIVE",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "ACTIVE",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "ACTIVE",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "ACTIVE",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "ACTIVE",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "DISABLED BY REQUEST",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "DISABLED BY REQUEST",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "DISABLED BY REQUEST",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "DISABLED BY REQUEST",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "DISABLED BY REQUEST",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "DISABLED BY REQUEST",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "COMPLETED",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "COMPLETED",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "COMPLETED",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "COMPLETED",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "COMPLETED",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "COMPLETED",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-01",
+      "setting": "",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "ACTIVE",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "ACTIVE",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "ACTIVE",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "ACTIVE",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "ACTIVE",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "ACTIVE",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "DISABLED BY REQUEST",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "DISABLED BY REQUEST",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "DISABLED BY REQUEST",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "DISABLED BY REQUEST",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "DISABLED BY REQUEST",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "DISABLED BY REQUEST",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "COMPLETED",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "COMPLETED",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "COMPLETED",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "COMPLETED",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "COMPLETED",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "COMPLETED",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-14",
+      "setting": "",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "ACTIVE",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "ACTIVE",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "ACTIVE",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "ACTIVE",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "ACTIVE",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "ACTIVE",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "DISABLED BY REQUEST",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "DISABLED BY REQUEST",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "DISABLED BY REQUEST",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "DISABLED BY REQUEST",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "DISABLED BY REQUEST",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "DISABLED BY REQUEST",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "COMPLETED",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "COMPLETED",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "COMPLETED",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "COMPLETED",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "COMPLETED",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "COMPLETED",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-15",
+      "setting": "",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "ACTIVE",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "ACTIVE",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "ACTIVE",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "ACTIVE",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "ACTIVE",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "ACTIVE",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "DISABLED BY REQUEST",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "DISABLED BY REQUEST",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "DISABLED BY REQUEST",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "DISABLED BY REQUEST",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "DISABLED BY REQUEST",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "DISABLED BY REQUEST",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "DISABLED: APP SUBMITTED",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "COMPLETED",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "COMPLETED",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "COMPLETED",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "COMPLETED",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "COMPLETED",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "COMPLETED",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "",
+      "state": "FLORIDA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "",
+      "state": "FLORIDA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "",
+      "state": "GEORGIA",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "",
+      "state": "GEORGIA",
+      "status": "BF APP SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "",
+      "state": "",
+      "status": "BF APP NOT SUBMITTED"
+    },
+    {
+      "kind": "scheduled",
+      "today": "2027-08-16",
+      "setting": "",
+      "state": "",
+      "status": "BF APP SUBMITTED"
+    }
+  ]
+}

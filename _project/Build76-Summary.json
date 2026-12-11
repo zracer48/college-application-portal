@@ -1,0 +1,52 @@
+{
+  "build": 76,
+  "date": "2026-12-11",
+  "base": "Build75 merged portal",
+  "architecture": "GitHub Pages + Firebase Auth/Firestore Spark + standalone Workspace Apps Script",
+  "sender": "collegeapps@aplusskills.net",
+  "cloudFunctionsRequired": false,
+  "spreadsheetRequired": false,
+  "productionModified": false,
+  "liveEmailSent": false,
+  "verification": {
+    "dom": {
+      "passed": 114,
+      "checks": 114,
+      "scope": "DOM integration with mocked Firebase transport; not visual browser or deployed Firebase verification"
+    },
+    "spark": {
+      "passed": 52,
+      "checks": 52,
+      "scope": "Actual direct browser-SDK store against local Auth/Firestore emulators; no Cloud Functions; actual Apps Script REST adapter exercised against emulator with simulated MailApp; no production writes"
+    },
+    "mail": {
+      "passed": 38,
+      "checks": 38,
+      "scope": "Actual standalone automation core with simulated Firestore and MailApp; no real email sent"
+    },
+    "setup": {
+      "passed": 16,
+      "checks": 16,
+      "scope": "Installable bundle executed in V8-compatible Node VM with simulated Google services; no real authorization or email"
+    }
+  },
+  "regression": {
+    "passed": 109,
+    "failed": 0,
+    "suites": 75,
+    "syntaxChecks": 34
+  },
+  "packageChecks": {
+    "passed": 162,
+    "failed": 0
+  },
+  "historicalAcceptance": {
+    "verified": 792,
+    "total": 794,
+    "scope": "Historical local/service-contract register, not recertification of all cases after the Spark architecture change",
+    "open": [
+      "E2E-019",
+      "FINAL-008"
+    ]
+  }
+}
