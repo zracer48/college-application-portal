@@ -13,6 +13,37 @@ window.TaskTools=(()=>{
  function archive(history,center,row,source={},now=new Date()){
   history[center].push({row:row.slice(0,6),completedAt:now.toISOString(),refLabel:source.refLabel,trackerId:source.trackerId});
  }
+ // Deletion never calls the completion or archive routines.
+ function removeManual(data,family,task,center,row){
+  const same=(t,r)=>String(r[5]).startsWith('manual/')?t.reference===r[5]:matches(t,r);
+  const removed=[];
+  if(row){
+   if(!centers.includes(center)||!manual(row)||!data[center].includes(row))return false;
+   removed.push([center,row]);
+  }else{
+   if(!task||!manual([task.college,task.category,task.date,task.assignment,task.notes,task.reference]))return false;
+   for(const c of centers){
+    if(!task.contributions?.[c])continue;
+    const candidates=data[c].filter(r=>manual(r)&&same(task,r));
+    if(candidates.length>1)return false;
+    if(candidates.length)removed.push([c,candidates[0]]);
+   }
+  }
+  for(const [c,r] of removed)data[c].splice(data[c].indexOf(r),1);
+  let changed=removed.length>0;
+  family.tasks=family.tasks.filter(t=>{
+   if(!t.contributions)return true;
+   for(const c of centers){
+    if(!t.contributions[c])continue;
+    const linked=removed.some(([who,r])=>who===c&&same(t,r));
+    const orphan=task&&task.contributions?.[c]&&t.reference===task.reference&&norm(t.college)===norm(task.college)&&norm(t.assignment)===norm(task.assignment);
+    if(!(linked||orphan)||data[c].some(r=>r[6]==='✅'&&same(t,r)))continue;
+    delete t.contributions[c];changed=true;
+   }
+   return Object.keys(t.contributions).length>0;
+  });
+  return changed;
+ }
  function finishManual(data,history,staff,center,row){
   const i=data[center].indexOf(row);
   if(i<0||!manual(row))return false;
@@ -44,5 +75,5 @@ window.TaskTools=(()=>{
   staff.reconcile(sources,AuditWorkflow.completedColleges(d.trackers));
   return staff;
  }
- return {manual,matches,archive,finishManual,complete,reconcile,centers};
+ return {manual,matches,archive,removeManual,finishManual,complete,reconcile,centers};
 })();
