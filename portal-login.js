@@ -1,10 +1,19 @@
 import {auth,db,onAuthStateChanged,signInWithEmailAndPassword,signOut,doc,getDoc,principal} from './firebase-session.js';
 const $=id=>document.getElementById(id);let loadVersion=0;
 $('loginType').value=new URLSearchParams(location.search).get('login')==='staff'?'staff':'student';
-function heading(){$('loginHeading').textContent=$('loginType').value==='staff'?'Staff Login':'Student Login';}heading();$('loginType').onchange=heading;
 function showSection(id){['loadingSection','loginSection','dashboardSection'].forEach(x=>$(x).classList.toggle('hidden',x!==id));}
 function setLink(linkId,unavailableId,url){const link=$(linkId),fallback=$(unavailableId);link.classList.add('hidden');fallback.classList.add('hidden');link.removeAttribute('href');try{const parsed=new URL(url);if(parsed.protocol!=='https:')throw Error();link.href=parsed.href;link.classList.remove('hidden');}catch{fallback.classList.remove('hidden');}}
-$('loginForm').addEventListener('submit',async e=>{e.preventDefault();$('loginError').classList.add('hidden');$('loginButton').disabled=true;$('loginButton').textContent='Signing In…';try{await signInWithEmailAndPassword(auth,$('email').value.trim(),$('password').value);$('password').value='';}catch{$('loginError').textContent='Unable to sign in. Check your email and password, or contact A+ Skills.';$('loginError').classList.remove('hidden');}finally{$('loginButton').disabled=false;$('loginButton').textContent='Sign In';}});
+function bindLogin(prefix,mode){
+ const id=name=>prefix?prefix+name[0].toUpperCase()+name.slice(1):name;
+ $(id('loginForm')).addEventListener('submit',async e=>{
+  e.preventDefault();$('loginType').value=mode;$(id('loginError')).classList.add('hidden');
+  ['loginButton','staffLoginButton'].forEach(x=>$(x).disabled=true);$(id('loginButton')).textContent='Signing In…';
+  try{await signInWithEmailAndPassword(auth,$(id('email')).value.trim(),$(id('password')).value);$(id('password')).value='';}
+  catch{$(id('loginError')).textContent='Unable to sign in. Check your email and password, or contact A+ Skills.';$(id('loginError')).classList.remove('hidden');}
+  finally{['loginButton','staffLoginButton'].forEach(x=>$(x).disabled=false);$(id('loginButton')).textContent='Sign In';}
+ });
+}
+bindLogin('','student');bindLogin('staff','staff');
 $('logoutButton').onclick=async()=>{try{await signOut(auth);}catch{alert('Unable to log out. Please try again.');}};
 onAuthStateChanged(auth,async user=>{const version=++loadVersion;const valid=()=>version===loadVersion&&auth.currentUser?.uid===user?.uid;if(!user){$('dashboardSection').classList.add('hidden');$('logoutButton').classList.add('hidden');showSection('loginSection');return;}$('logoutButton').classList.remove('hidden');$('loadingSection').textContent='Loading your portal…';showSection('loadingSection');try{
  let access;try{access=await principal(user);}catch{access=null;}if(!valid())return;

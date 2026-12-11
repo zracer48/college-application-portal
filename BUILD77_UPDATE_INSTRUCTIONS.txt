@@ -1,0 +1,76 @@
+A+ Skills — Build 77 targeted website update
+
+This package contains ONLY 11 changed/new website files plus these instructions.
+It updates the merged Build 76 website already working in your GitHub repository.
+Do not delete your existing repository or replace the whole site.
+No Firebase rules, student records, Apps Script, or email setup changes are required.
+
+UPLOAD IN TWO SMALL GROUPS
+
+1. Extract this ZIP on your computer.
+2. Open your GitHub repository's main file listing (repository root).
+3. Choose Add file > Upload files. Upload these FOUR individual files:
+   index.html
+   portal-login.js
+   portal-polish.css
+   staff.html
+   Commit the changes. portal-polish.css is a new file; the others replace existing files.
+4. In GitHub, open the EXISTING application folder.
+5. Choose Add file > Upload files. Open the extracted ZIP's application folder
+   on your computer and select these SEVEN FILES INSIDE IT:
+   accounts-tests.js
+   common.js
+   index.html
+   integration.css
+   portal-state.js
+   tracker.js
+   uc.js
+   Commit the changes.
+   IMPORTANT: Upload those seven files into the existing application folder.
+   Do not place them at the repository root and do not create application/application.
+6. Wait for GitHub Pages to finish deploying the latest commit, then hard-refresh
+   the website (Windows: Ctrl+Shift+R).
+
+The ZIP root index.html and application/index.html are DIFFERENT files.
+Keep each in its corresponding location. Do not upload a folder named after the ZIP.
+This instruction file does not need to be uploaded.
+
+WHAT CHANGED
+- Bright Futures report: pale-blue criteria, yellow eligibility levels, blue total-hours
+  emphasis, green verified eligibility, and pink report headings/reminder colors.
+- Common App, UC, and college checklists: requested subsection highlights and
+  50% larger indentation contribution (base cell padding is unchanged).
+- Application header: logo left, centered title, styled navigation controls right;
+  responsive stacking on smaller screens.
+- Login: separate student and staff cards, side by side on desktop and stacked on phones.
+- Staff search: properly separated label and full-width search input.
+- Add college tracker button: next to the college selector.
+- First five standard portal access links default to the URLs from the original workbook.
+  Existing nonblank custom links are preserved. UC remains among the five standard accounts.
+- Account and submitted-college portal credentials: blank for new records, display-only
+  until staff explicitly chooses Edit, then Save. Cancel leaves the stored value unchanged.
+  Passwords have a Show/Hide control. Family access remains read-only.
+
+EXISTING INCORRECT CREDENTIALS
+If the browser previously caused an incorrect username/password to be SAVED, this update
+preserves it just like any other saved student data. Open that credential's Edit control,
+clear the value, and click Save once. The blank value now remains blank after reopening.
+This update does not automatically erase legitimate student usernames or passwords.
+
+QUICK CHECK AFTER UPLOADING
+- Confirm both login cards appear and each routes correctly.
+- Open a student as staff; confirm standard portal links and Edit/Save credentials.
+- Clear any previously saved test credentials, refresh, and confirm they stay blank.
+- Review Bright Futures, Common App, UC, and pre/post checklist colors and spacing.
+- Confirm the staff search and nearby Add college tracker button.
+
+VERIFICATION
+Targeted Build 77 DOM checks: 254 passed, 0 failed.
+Existing merged-site integration suite: 114 passed, 0 failed.
+All six changed JavaScript files passed Node syntax checks.
+Tests use synthetic student records and mocked Firebase transport.
+No production Firebase data, GitHub files, or email systems were changed by this work.
+Visual appearance in your live browser remains a post-upload check.
+
+Broader Node regression run: 111 of 111 test/syntax entries passed.
+Browser execution was not part of this local run.
