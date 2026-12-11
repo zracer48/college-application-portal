@@ -1,1 +1,0 @@
-export const firebaseConfig={apiKey:'AIzaSyDaEypWEKjyN7OoJCenPQ0Hf1c8_IJVbgQ',authDomain:'college-application-program.firebaseapp.com',projectId:'college-application-program',storageBucket:'college-application-program.firebasestorage.app',messagingSenderId:'765003883124',appId:'1:765003883124:web:fbb7a9bcce606b46bce721',measurementId:'G-NPJVLX01N9'};
