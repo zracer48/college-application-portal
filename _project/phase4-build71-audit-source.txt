@@ -1,0 +1,144 @@
+function AUD_reconcileInMemory_(ss, sheet, taskState, studentName, collegeName, category, refPrefix, row, labelCol, valCol, statusVal, allLabels, adminNote, today) {
+  const primaryLabel = allLabels[0];
+  if (!primaryLabel) return;
+
+  const clearAll = () => {
+    allLabels.forEach(lbl => {
+      if (!lbl) return;
+      AUD_removeLocal_(taskState.student, collegeName, lbl);
+      AUD_removeLocal_(taskState.parent, collegeName, lbl);
+      AUD_removeExternal_(taskState.elena, studentName, collegeName, lbl);
+      AUD_removeExternal_(taskState.addam, studentName, collegeName, lbl);
+    });
+  };
+
+  if (!statusVal) {
+    clearAll();
+    return;
+  }
+
+  const isTrackerTab = (category === 'Common Application' || category === 'UC Application');
+  const taskTitle = isTrackerTab ? `${primaryLabel} [${statusVal}]` : primaryLabel;
+
+  const refUrlLabel = () => AUD_getCellRefUrl_(ss, sheet, `${labelCol}${row}`);
+  const refUrlVal = () => AUD_getCellRefUrl_(ss, sheet, `${valCol}${row}`);
+  const refTextLabel = `${refPrefix} - ${labelCol}${row}`;
+  const refTextVal = `${refPrefix} - ${valCol}${row}`;
+
+  switch (statusVal) {
+    case 'INCOMPLETE':
+    case 'NONE':
+    case 'NO':
+    case 'COMPLETED':
+    case 'NOT APPLYING':
+    case 'NOT APPLICABLE':
+    case 'NOT REQUIRED':
+    case 'OPTIONAL - NOT APPLICABLE':
+    case 'COLLEGE DOES NOT ACCEPT':
+    case 'N/A - NOT NEEDED':
+    case 'N/A - TEST OPTIONAL':
+    case 'N/A - FLORIDA RESIDENTS ONLY':
+    case 'N/A - COLLEGE USES OTHER SYSTEM':
+    case 'N/A - NOT APPLICABLE':
+    case 'NOT APPLYING / NOT APPLICABLE':
+    case 'COUNSELOR SUBMITTED':
+    case 'RECEIVED FROM COUNSELOR':
+    case 'YES: READY TO SUBMIT':
+    case 'SCORES SENT':
+    case 'RECEIVED BY COLLEGE':
+    case 'LINKED BY A+':
+    case 'APPLICATION SUBMITTED':
+    case 'COMPLETED / SUBMITTED':
+      clearAll();
+      break;
+
+    case 'ASSIGNED TO STUDENT':
+      AUD_ensureLocal_(taskState.student, {
+        college: collegeName, category, date: today, assignment: taskTitle, baseAssignment: primaryLabel,
+        notes: adminNote, refUrl: refUrlLabel(), refLabel: refTextLabel
+      });
+      break;
+
+    case 'ASSIGNED TO PARENT':
+      AUD_ensureLocal_(taskState.parent, {
+        college: collegeName, category, date: today, assignment: taskTitle, baseAssignment: primaryLabel,
+        notes: adminNote, refUrl: refUrlLabel(), refLabel: refTextLabel
+      });
+      break;
+
+    case 'REQUESTED':
+    case 'REQUIRED':
+    case 'REQUESTED FROM COUNSELOR':
+    case 'MISSING FROM STUDENT':
+    case 'A+ COMPLETED: CHECK IN 1-3 DAYS':
+      AUD_ensureLocal_(taskState.student, {
+        college: collegeName, category, date: today, assignment: taskTitle, baseAssignment: primaryLabel,
+        notes: adminNote, refUrl: refUrlLabel(), refLabel: refTextLabel
+      });
+      AUD_ensureLocal_(taskState.parent, {
+        college: collegeName, category, date: today, assignment: taskTitle, baseAssignment: primaryLabel,
+        notes: adminNote, refUrl: refUrlLabel(), refLabel: refTextLabel
+      });
+      break;
+
+    case 'RECEIVED':
+      AUD_removeLocal_(taskState.student, collegeName, primaryLabel);
+      AUD_removeLocal_(taskState.parent, collegeName, primaryLabel);
+      AUD_ensureExternal_(taskState.elena, {
+        studentName, college: collegeName, category, date: today, assignment: taskTitle, baseAssignment: primaryLabel,
+        notes: adminNote, refUrl: refUrlVal(), refLabel: refTextVal
+      });
+      AUD_ensureExternal_(taskState.addam, {
+        studentName, college: collegeName, category, date: today, assignment: taskTitle, baseAssignment: primaryLabel,
+        notes: adminNote, refUrl: refUrlVal(), refLabel: refTextVal
+      });
+      break;
+
+    case 'YES':
+    case 'NO: CHANGES REQUIRED':
+      AUD_ensureExternal_(taskState.elena, {
+        studentName, college: collegeName, category, date: today, assignment: taskTitle, baseAssignment: primaryLabel,
+        notes: adminNote, refUrl: refUrlVal(), refLabel: refTextVal
+      });
+      break;
+
+    case 'READY FOR REVIEW':
+    case 'READY TO REVIEW':
+    case 'CHANGES MADE: READY FOR RE-REVIEW':
+    case 'CHANGES MADE: STUDENT RE-CHECK':
+    case 'IN DEVELOPMENT BY A+ TEAM':
+    case 'INTENTIONALLY WAITING':
+      AUD_ensureExternal_(taskState.addam, {
+        studentName, college: collegeName, category, date: today, assignment: taskTitle, baseAssignment: primaryLabel,
+        notes: adminNote, refUrl: refUrlVal(), refLabel: refTextVal
+      });
+      break;
+
+    case 'SCORES NOT SENT':
+    case 'SCORES WAITING TO BE SENT':
+    case 'COLLEGE MISSING':
+    case 'MISSING FROM COLLEGE':
+    case 'ISSUE IN PROGRESS':
+    case 'IN PROGRESS BY A+':
+    case 'APPLICATION NOT SUBMITTED':
+    case 'COMPLETE: MISSING INFORMATION':
+    case 'COMPLETE - MISSING INFORMATION':
+      AUD_ensureLocal_(taskState.student, {
+        college: collegeName, category, date: today, assignment: taskTitle, baseAssignment: primaryLabel,
+        notes: adminNote, refUrl: refUrlLabel(), refLabel: refTextLabel
+      });
+      AUD_ensureLocal_(taskState.parent, {
+        college: collegeName, category, date: today, assignment: taskTitle, baseAssignment: primaryLabel,
+        notes: adminNote, refUrl: refUrlLabel(), refLabel: refTextLabel
+      });
+      AUD_ensureExternal_(taskState.addam, {
+        studentName, college: collegeName, category, date: today, assignment: taskTitle, baseAssignment: primaryLabel,
+        notes: adminNote, refUrl: refUrlVal(), refLabel: refTextVal
+      });
+      AUD_ensureExternal_(taskState.elena, {
+        studentName, college: collegeName, category, date: today, assignment: taskTitle, baseAssignment: primaryLabel,
+        notes: adminNote, refUrl: refUrlVal(), refLabel: refTextVal
+      });
+      break;
+  }
+}

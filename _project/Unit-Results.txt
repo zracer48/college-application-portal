@@ -1,0 +1,44 @@
+audit-app-restore.test.cjs
+15 application restoration assertions passed
+audit-cleanup.test.cjs
+8 cleanup assertions passed
+audit-correct.test.cjs
+9 corrective reconciliation assertions passed
+audit-extended.test.cjs
+7 extended reconstruction assertions passed
+audit-profile-restore.test.cjs
+9 profile restoration assertions passed
+audit-profile.test.cjs
+11 profile reconstruction assertions passed
+audit-reconstruction.test.cjs
+6 assertions passed
+audit-terminal.test.cjs
+6 terminal cleanup assertions passed
+audit-workflow.test.cjs
+7 assertions passed
+bright-futures.test.cjs
+11 assertions passed
+college-workflow.test.cjs
+11 assertions passed
+common-workflow.test.cjs
+13 assertions passed
+engine.test.cjs
+9 assertions passed
+exam-workflow.test.cjs
+10 exam workflow assertions passed
+family-workflow.test.cjs
+11 assertions passed
+followup-reopen.test.cjs
+9 followup reopening assertions passed
+notifications.test.cjs
+8 notification assertions passed
+reopen.test.cjs
+12 reopen assertions passed
+staff-workflow.test.cjs
+8 assertions passed
+suppression.test.cjs
+9 suppression assertions passed
+tracker-workflow.test.cjs
+10 tracker assertions passed
+uc-workflow.test.cjs
+13 assertions passed

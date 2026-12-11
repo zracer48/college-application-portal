@@ -1,0 +1,2889 @@
+{
+  "scenarios": 720,
+  "assertions": 5043,
+  "failedAssertions": 0,
+  "failures": [],
+  "coverage": [
+    {
+      "field": "F13",
+      "status": ""
+    },
+    {
+      "field": "F13",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F13",
+      "status": "NONE"
+    },
+    {
+      "field": "F13",
+      "status": "NO"
+    },
+    {
+      "field": "F13",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F13",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F13",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F13",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F13",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F13",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F13",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F13",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F13",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F13",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F13",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F13",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F13",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F13",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F13",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F13",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F13",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F13",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F13",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F13",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F24",
+      "status": ""
+    },
+    {
+      "field": "F24",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F24",
+      "status": "NONE"
+    },
+    {
+      "field": "F24",
+      "status": "NO"
+    },
+    {
+      "field": "F24",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F24",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F24",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F24",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F24",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F24",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F24",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F24",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F24",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F24",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F24",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F24",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F24",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F24",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F24",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F24",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F24",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F24",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F24",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F24",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F35",
+      "status": ""
+    },
+    {
+      "field": "F35",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F35",
+      "status": "NONE"
+    },
+    {
+      "field": "F35",
+      "status": "NO"
+    },
+    {
+      "field": "F35",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F35",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F35",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F35",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F35",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F35",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F35",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F35",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F35",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F35",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F35",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F35",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F35",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F35",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F35",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F35",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F35",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F35",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F35",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F35",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F14",
+      "status": ""
+    },
+    {
+      "field": "F14",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F14",
+      "status": "NONE"
+    },
+    {
+      "field": "F14",
+      "status": "NO"
+    },
+    {
+      "field": "F14",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F14",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F14",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F14",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F14",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F14",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F14",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F14",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F14",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F14",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F14",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F14",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F14",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F14",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F14",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F14",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F14",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F14",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F14",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F14",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F25",
+      "status": ""
+    },
+    {
+      "field": "F25",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F25",
+      "status": "NONE"
+    },
+    {
+      "field": "F25",
+      "status": "NO"
+    },
+    {
+      "field": "F25",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F25",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F25",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F25",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F25",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F25",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F25",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F25",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F25",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F25",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F25",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F25",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F25",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F25",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F25",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F25",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F25",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F25",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F25",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F25",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F36",
+      "status": ""
+    },
+    {
+      "field": "F36",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F36",
+      "status": "NONE"
+    },
+    {
+      "field": "F36",
+      "status": "NO"
+    },
+    {
+      "field": "F36",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F36",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F36",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F36",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F36",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F36",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F36",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F36",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F36",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F36",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F36",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F36",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F36",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F36",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F36",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F36",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F36",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F36",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F36",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F36",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F15",
+      "status": ""
+    },
+    {
+      "field": "F15",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F15",
+      "status": "NONE"
+    },
+    {
+      "field": "F15",
+      "status": "NO"
+    },
+    {
+      "field": "F15",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F15",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F15",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F15",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F15",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F15",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F15",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F15",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F15",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F15",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F15",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F15",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F15",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F15",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F15",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F15",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F15",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F15",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F15",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F15",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F26",
+      "status": ""
+    },
+    {
+      "field": "F26",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F26",
+      "status": "NONE"
+    },
+    {
+      "field": "F26",
+      "status": "NO"
+    },
+    {
+      "field": "F26",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F26",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F26",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F26",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F26",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F26",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F26",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F26",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F26",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F26",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F26",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F26",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F26",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F26",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F26",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F26",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F26",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F26",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F26",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F26",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F37",
+      "status": ""
+    },
+    {
+      "field": "F37",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F37",
+      "status": "NONE"
+    },
+    {
+      "field": "F37",
+      "status": "NO"
+    },
+    {
+      "field": "F37",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F37",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F37",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F37",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F37",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F37",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F37",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F37",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F37",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F37",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F37",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F37",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F37",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F37",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F37",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F37",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F37",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F37",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F37",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F37",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F16",
+      "status": ""
+    },
+    {
+      "field": "F16",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F16",
+      "status": "NONE"
+    },
+    {
+      "field": "F16",
+      "status": "NO"
+    },
+    {
+      "field": "F16",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F16",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F16",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F16",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F16",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F16",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F16",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F16",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F16",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F16",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F16",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F16",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F16",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F16",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F16",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F16",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F16",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F16",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F16",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F16",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F27",
+      "status": ""
+    },
+    {
+      "field": "F27",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F27",
+      "status": "NONE"
+    },
+    {
+      "field": "F27",
+      "status": "NO"
+    },
+    {
+      "field": "F27",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F27",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F27",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F27",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F27",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F27",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F27",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F27",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F27",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F27",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F27",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F27",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F27",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F27",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F27",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F27",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F27",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F27",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F27",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F27",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F38",
+      "status": ""
+    },
+    {
+      "field": "F38",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F38",
+      "status": "NONE"
+    },
+    {
+      "field": "F38",
+      "status": "NO"
+    },
+    {
+      "field": "F38",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F38",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F38",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F38",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F38",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F38",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F38",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F38",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F38",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F38",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F38",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F38",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F38",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F38",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F38",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F38",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F38",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F38",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F38",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F38",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F17",
+      "status": ""
+    },
+    {
+      "field": "F17",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F17",
+      "status": "NONE"
+    },
+    {
+      "field": "F17",
+      "status": "NO"
+    },
+    {
+      "field": "F17",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F17",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F17",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F17",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F17",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F17",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F17",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F17",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F17",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F17",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F17",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F17",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F17",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F17",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F17",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F17",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F17",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F17",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F17",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F17",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F28",
+      "status": ""
+    },
+    {
+      "field": "F28",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F28",
+      "status": "NONE"
+    },
+    {
+      "field": "F28",
+      "status": "NO"
+    },
+    {
+      "field": "F28",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F28",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F28",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F28",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F28",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F28",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F28",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F28",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F28",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F28",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F28",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F28",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F28",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F28",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F28",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F28",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F28",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F28",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F28",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F28",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F39",
+      "status": ""
+    },
+    {
+      "field": "F39",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F39",
+      "status": "NONE"
+    },
+    {
+      "field": "F39",
+      "status": "NO"
+    },
+    {
+      "field": "F39",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F39",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F39",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F39",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F39",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F39",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F39",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F39",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F39",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F39",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F39",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F39",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F39",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F39",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F39",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F39",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F39",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F39",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F39",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F39",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F18",
+      "status": ""
+    },
+    {
+      "field": "F18",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F18",
+      "status": "NONE"
+    },
+    {
+      "field": "F18",
+      "status": "NO"
+    },
+    {
+      "field": "F18",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F18",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F18",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F18",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F18",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F18",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F18",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F18",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F18",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F18",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F18",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F18",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F18",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F18",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F18",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F18",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F18",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F18",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F18",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F18",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F29",
+      "status": ""
+    },
+    {
+      "field": "F29",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F29",
+      "status": "NONE"
+    },
+    {
+      "field": "F29",
+      "status": "NO"
+    },
+    {
+      "field": "F29",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F29",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F29",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F29",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F29",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F29",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F29",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F29",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F29",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F29",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F29",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F29",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F29",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F29",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F29",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F29",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F29",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F29",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F29",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F29",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F40",
+      "status": ""
+    },
+    {
+      "field": "F40",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F40",
+      "status": "NONE"
+    },
+    {
+      "field": "F40",
+      "status": "NO"
+    },
+    {
+      "field": "F40",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F40",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F40",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F40",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F40",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F40",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F40",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F40",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F40",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F40",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F40",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F40",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F40",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F40",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F40",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F40",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F40",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F40",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F40",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F40",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F19",
+      "status": ""
+    },
+    {
+      "field": "F19",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F19",
+      "status": "NONE"
+    },
+    {
+      "field": "F19",
+      "status": "NO"
+    },
+    {
+      "field": "F19",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F19",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F19",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F19",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F19",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F19",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F19",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F19",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F19",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F19",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F19",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F19",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F19",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F19",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F19",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F19",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F19",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F19",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F19",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F19",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F30",
+      "status": ""
+    },
+    {
+      "field": "F30",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F30",
+      "status": "NONE"
+    },
+    {
+      "field": "F30",
+      "status": "NO"
+    },
+    {
+      "field": "F30",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F30",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F30",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F30",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F30",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F30",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F30",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F30",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F30",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F30",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F30",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F30",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F30",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F30",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F30",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F30",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F30",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F30",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F30",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F30",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F41",
+      "status": ""
+    },
+    {
+      "field": "F41",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F41",
+      "status": "NONE"
+    },
+    {
+      "field": "F41",
+      "status": "NO"
+    },
+    {
+      "field": "F41",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F41",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F41",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F41",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F41",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F41",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F41",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F41",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F41",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F41",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F41",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F41",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F41",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F41",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F41",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F41",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F41",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F41",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F41",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F41",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F20",
+      "status": ""
+    },
+    {
+      "field": "F20",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F20",
+      "status": "NONE"
+    },
+    {
+      "field": "F20",
+      "status": "NO"
+    },
+    {
+      "field": "F20",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F20",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F20",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F20",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F20",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F20",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F20",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F20",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F20",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F20",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F20",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F20",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F20",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F20",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F20",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F20",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F20",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F20",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F20",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F20",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F31",
+      "status": ""
+    },
+    {
+      "field": "F31",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F31",
+      "status": "NONE"
+    },
+    {
+      "field": "F31",
+      "status": "NO"
+    },
+    {
+      "field": "F31",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F31",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F31",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F31",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F31",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F31",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F31",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F31",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F31",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F31",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F31",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F31",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F31",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F31",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F31",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F31",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F31",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F31",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F31",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F31",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F42",
+      "status": ""
+    },
+    {
+      "field": "F42",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F42",
+      "status": "NONE"
+    },
+    {
+      "field": "F42",
+      "status": "NO"
+    },
+    {
+      "field": "F42",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F42",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F42",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F42",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F42",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F42",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F42",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F42",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F42",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F42",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F42",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F42",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F42",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F42",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F42",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F42",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F42",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F42",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F42",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F42",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F21",
+      "status": ""
+    },
+    {
+      "field": "F21",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F21",
+      "status": "NONE"
+    },
+    {
+      "field": "F21",
+      "status": "NO"
+    },
+    {
+      "field": "F21",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F21",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F21",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F21",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F21",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F21",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F21",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F21",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F21",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F21",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F21",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F21",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F21",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F21",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F21",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F21",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F21",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F21",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F21",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F21",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F32",
+      "status": ""
+    },
+    {
+      "field": "F32",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F32",
+      "status": "NONE"
+    },
+    {
+      "field": "F32",
+      "status": "NO"
+    },
+    {
+      "field": "F32",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F32",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F32",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F32",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F32",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F32",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F32",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F32",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F32",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F32",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F32",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F32",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F32",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F32",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F32",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F32",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F32",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F32",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F32",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F32",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F43",
+      "status": ""
+    },
+    {
+      "field": "F43",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F43",
+      "status": "NONE"
+    },
+    {
+      "field": "F43",
+      "status": "NO"
+    },
+    {
+      "field": "F43",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F43",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F43",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F43",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F43",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F43",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F43",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F43",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F43",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F43",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F43",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F43",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F43",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F43",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F43",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F43",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F43",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F43",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F43",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F43",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F22",
+      "status": ""
+    },
+    {
+      "field": "F22",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F22",
+      "status": "NONE"
+    },
+    {
+      "field": "F22",
+      "status": "NO"
+    },
+    {
+      "field": "F22",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F22",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F22",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F22",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F22",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F22",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F22",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F22",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F22",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F22",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F22",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F22",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F22",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F22",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F22",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F22",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F22",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F22",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F22",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F22",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F33",
+      "status": ""
+    },
+    {
+      "field": "F33",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F33",
+      "status": "NONE"
+    },
+    {
+      "field": "F33",
+      "status": "NO"
+    },
+    {
+      "field": "F33",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F33",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F33",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F33",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F33",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F33",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F33",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F33",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F33",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F33",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F33",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F33",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F33",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F33",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F33",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F33",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F33",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F33",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F33",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F33",
+      "status": "COMPLETED / SUBMITTED"
+    },
+    {
+      "field": "F44",
+      "status": ""
+    },
+    {
+      "field": "F44",
+      "status": "INCOMPLETE"
+    },
+    {
+      "field": "F44",
+      "status": "NONE"
+    },
+    {
+      "field": "F44",
+      "status": "NO"
+    },
+    {
+      "field": "F44",
+      "status": "COMPLETED"
+    },
+    {
+      "field": "F44",
+      "status": "NOT APPLYING"
+    },
+    {
+      "field": "F44",
+      "status": "NOT APPLICABLE"
+    },
+    {
+      "field": "F44",
+      "status": "NOT REQUIRED"
+    },
+    {
+      "field": "F44",
+      "status": "OPTIONAL - NOT APPLICABLE"
+    },
+    {
+      "field": "F44",
+      "status": "COLLEGE DOES NOT ACCEPT"
+    },
+    {
+      "field": "F44",
+      "status": "N/A - NOT NEEDED"
+    },
+    {
+      "field": "F44",
+      "status": "N/A - TEST OPTIONAL"
+    },
+    {
+      "field": "F44",
+      "status": "N/A - FLORIDA RESIDENTS ONLY"
+    },
+    {
+      "field": "F44",
+      "status": "N/A - COLLEGE USES OTHER SYSTEM"
+    },
+    {
+      "field": "F44",
+      "status": "N/A - NOT APPLICABLE"
+    },
+    {
+      "field": "F44",
+      "status": "NOT APPLYING / NOT APPLICABLE"
+    },
+    {
+      "field": "F44",
+      "status": "COUNSELOR SUBMITTED"
+    },
+    {
+      "field": "F44",
+      "status": "RECEIVED FROM COUNSELOR"
+    },
+    {
+      "field": "F44",
+      "status": "YES: READY TO SUBMIT"
+    },
+    {
+      "field": "F44",
+      "status": "SCORES SENT"
+    },
+    {
+      "field": "F44",
+      "status": "RECEIVED BY COLLEGE"
+    },
+    {
+      "field": "F44",
+      "status": "LINKED BY A+"
+    },
+    {
+      "field": "F44",
+      "status": "APPLICATION SUBMITTED"
+    },
+    {
+      "field": "F44",
+      "status": "COMPLETED / SUBMITTED"
+    }
+  ],
+  "scope": "Original terminal branch aliases; conflicting active cycles deliberately guarded, browser import and full controller execution not claimed"
+}
