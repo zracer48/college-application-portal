@@ -16,7 +16,7 @@ function renderCommon(main){
   const labels=min===5?['MY COMMON APPLICATION','Status','Administrative Notes']:['PRE-SUBMISSION OF APPS','Status','Estimated Completion Date & Time / Recommender Type','Administrative Notes'];
   labels.forEach(x=>hr.append(el('th',x)));head.append(hr);table.append(head);const body=el('tbody');
   for(const r of commonRows.filter(x=>x.row>=min&&x.row<=max&&visible(x.row))){
-   const tr=el('tr',undefined,r.indent===0?'common-section':'');const td=el('td',r.label);td.style.paddingLeft=(10+Math.min(r.indent,12)*2)+'px';tr.append(td);
+   const tr=el('tr',undefined,[43, 53, 62, 84, 85, 93, 100, 103, 106].includes(r.row)?'checklist-subsection':r.indent===0?'common-section':'');const td=el('td',r.label);td.style.paddingLeft=(10+Math.min(r.indent,12)*3)+'px';tr.append(td);
    const status=el('td');if(r.options.length)status.append(commonInput('B'+r.row,r.label+' status',r.options,'input',!!commonGroups[r.row]));tr.append(status);
    if(min!==5){const extra=el('td');if(r.typeOptions.length)extra.append(commonInput('C'+r.row,r.label+' type',r.typeOptions));else if(r.date)extra.append(commonInput('C'+r.row,r.label+' estimated completion',null));tr.append(extra)}
    const notes=el('td');if(r.options.length)notes.append(commonInput(r.noteCol+r.row,r.label+' administrative notes',null,'textarea'));tr.append(notes);body.append(tr);
