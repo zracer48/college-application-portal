@@ -1,0 +1,8 @@
+const a=require('node:assert/strict'),{createBackend}=require('./backend-preview.cjs');let count=0;const eq=(x,y)=>{a.deepEqual(x,y);count++},reject=f=>{a.throws(f);count++};
+const row=['College','Category','Date','Task','Notes','ref','❌'];const make=()=>({profile:{name:'Example'},student:[[...row]],parent:[[...row]]});
+const b=createBackend({students:{a:make(),b:make()},principals:{fa:{role:'family',student:'a'},fb:{role:'family',student:'b'},staff:{role:'staff'},admin:{role:'admin'}},settings:{threshold:29}});
+for(const [uid,other] of [['fa','b'],['fb','a']]){reject(()=>b.read(uid,other));for(const s of ['student','parent'])reject(()=>b.updateTask(uid,other,s,0,'✅'));reject(()=>b.replace(uid,other,make()));reject(()=>b.setSettings(uid,{}))}
+reject(()=>b.setSettings('staff',{}));reject(()=>b.setSettings('unknown',{}));eq(b.readSettings('staff'),{threshold:29});b.setSettings('admin',{threshold:30});eq(b.readSettings('fa'),{threshold:30});
+for(const uid of ['fa','fb']){const id=uid.slice(1);const n=b.read(uid,id);n.profile.name='Changed';reject(()=>b.replace(uid,id,n));eq(b.read(uid,id).profile.name,'Example');for(const s of ['profile','accounts','settings'])reject(()=>b.updateTask(uid,id,s,0,'✅'));for(const v of ['',null,'bad'])reject(()=>b.updateTask(uid,id,'student',0,v));reject(()=>b.updateTask(uid,id,'student',1,'✅'));}
+for(const order of [['student','parent'],['parent','student']]){for(const s of order)b.updateTask('fa','a',s,0,'❌');const stale=b.read('fa','a');for(const s of order)b.updateTask('fa','a',s,0,'✅');eq(stale.student[0][6],'❌');eq(b.read('fa','a').student[0][6],'✅');eq(b.read('fa','a').parent[0][6],'✅');eq(b.read('fb','b'),make());}
+reject(()=>b.read('unknown','a'));console.log(`${count} assertions passed`);
