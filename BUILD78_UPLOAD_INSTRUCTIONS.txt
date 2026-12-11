@@ -1,0 +1,49 @@
+A+ Skills — Build 78 follow-up patch (for the installed Build 77)
+
+Only FOUR website files change. Do not delete or re-upload the whole website.
+
+UPLOAD
+1. Extract this ZIP.
+2. At the MAIN GitHub repository level, upload/replace these two files:
+   index.html
+   portal-login.js
+3. Open the EXISTING application folder in GitHub. Upload the two files FROM
+   the extracted application folder INTO that existing GitHub folder:
+   index.html
+   integration.css
+4. Commit both uploads, wait for the latest GitHub Pages deployment, and
+   refresh the site with Ctrl+Shift+R.
+
+IMPORTANT: The two index.html files are different. Keep one at the repository
+root and the other inside application. Do not create application/application.
+No Firebase, Apps Script, or student-record changes are required.
+This instruction file does not need uploading.
+
+CHANGES
+- Versioned login-module loading prevents reusing the older cached module.
+- Successful sign-in explicitly routes the authenticated user, even without
+  a second auth-state event. Actual staff/admin roles are still checked.
+  Family users cannot gain staff access by choosing the staff form.
+- White tracking-system title; equal-width, compact header action buttons.
+- Larger student names, explanatory notes, profile labels, and table headers.
+- Portal links styled as buttons; score-history test-date labels bolded.
+- College group headers centered with visible boundaries over their columns.
+- Tracker tables and dropdowns constrained to their tile width, including
+  removal of the inherited 850-pixel minimum table width.
+- All prior colors, saved values, and application workflows retained.
+
+VERIFICATION
+114 existing integration checks passed.
+254 prior formatting/account checks passed.
+26 new authentication and computed-style checks passed.
+JavaScript syntax check passed.
+These are local checks using synthetic accounts and mocked authentication.
+Your live staff login and rendered browser layout still require confirmation.
+The published Build 77 HTML and sign-in script matched the prepared files;
+the silent staff-login problem was not reproduced using a real account.
+This patch addresses stale-script loading and callback-dependent routing.
+
+AFTER DEPLOYMENT
+Try Staff Login, then confirm the white title, larger text, and dropdown widths.
+If staff sign-in still fails, note whether the button changes to Signing In,
+and any visible error; do not send your password.

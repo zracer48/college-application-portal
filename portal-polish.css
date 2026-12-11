@@ -1,0 +1,6 @@
+/* Build 77: focused login and staff-directory presentation. */
+.login-choice{max-width:1080px;margin:0 auto}.login-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:stretch}
+.login-columns .login-card{width:100%;max-width:none;margin:0;padding:32px;min-width:0}.login-columns .login-card h1{font-size:30px}.login-columns .login-card>p{min-height:66px;font-size:18px}.login-choice>.notice{margin-top:24px}
+.login-card label{display:block;margin:18px 0 8px}.login-card input{box-sizing:border-box;width:100%;min-width:0}.login-card .login-button{width:100%;margin-top:24px}
+.student-search{display:flex;flex-direction:column;gap:10px;max-width:620px;margin:26px 0}.student-search label{font-weight:700;color:var(--navy);line-height:1.4}.student-search input{display:block;width:100%;box-sizing:border-box;padding:14px 16px;margin:0;border:1px solid #bfd6e7;border-radius:10px;background:#f7fbff;color:var(--text);line-height:1.4}
+@media(max-width:720px){.login-columns{grid-template-columns:1fr;gap:20px}.login-columns .login-card{padding:24px}.login-columns .login-card>p{min-height:0}}
