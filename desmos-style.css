@@ -17,3 +17,24 @@ html:has(.desmos-course){scroll-padding-top:0}
 @media(max-width:1000px){.desmos-course .header-inner{grid-template-columns:180px minmax(0,1fr) auto}.desmos-course .header-actions{max-width:240px}}
 @media(max-width:800px){.shell{display:block;padding:0 16px}.desmos-course .course-toolbar{padding:0 16px}#menu{display:inline-flex}#nav{display:none;position:static;max-height:55vh;margin-bottom:20px}#nav.open{display:block}.hero{padding:26px}.panel{padding:20px}.calculator iframe{height:560px}}
 @media(max-width:700px){.desmos-course .header-inner{grid-template-columns:minmax(0,1fr) auto;gap:10px}.desmos-course .header-actions{max-width:180px}.desmos-course .header-button{font-size:13px;padding:8px 10px}.desmos-course .header-title{grid-column:1/-1;grid-row:2}.desmos-course .course-toolbar{margin-top:14px}.desmos-course main{font-size:17px}.calculator.expanded{inset:8px;z-index:3000}.calculator.expanded iframe{height:calc(100dvh - 220px)}}
+
+/* Mobile-only course controls and narrow-screen content. */
+@media(max-width:800px){
+  .work{grid-template-columns:minmax(0,1fr)}
+  .work>div,.calculator,.tiles>*{min-width:0}
+  .desmos-course main{overflow-wrap:anywhere}
+  .desmos-course .btn,.desmos-course main button{max-width:100%;white-space:normal;text-align:center}
+  .entry{flex-wrap:wrap}
+  .entry code{flex:1 1 120px}
+  .coordinate-table{max-width:100%}
+}
+@media(max-width:700px){
+  .desmos-course .header-actions{max-width:155px}
+  .desmos-course .header-button{white-space:normal;text-align:center}
+  #sync{min-width:0;flex:1 1 100%}
+  .calculator.expanded iframe{min-height:180px;height:max(180px,calc(100dvh - 220px))}
+}
+@media(max-width:390px){
+  .panel{padding:16px}
+  .hero{padding:22px}
+}
