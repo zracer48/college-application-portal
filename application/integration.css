@@ -19,3 +19,27 @@
 .profile-panel.fl .profile-field input,.profile-panel.fl .profile-field select{background:#ffffffcf}.profile-panel.fl .profile-value.negative{color:#a40000}.profile-panel.fl .profile-value.positive{color:#285c18}
 @media(max-width:950px){.application-header{grid-template-columns:160px minmax(0,1fr)}.application-header .portal-actions{grid-column:1/-1;justify-content:center}.application-title{text-align:right}}
 @media(max-width:520px){.application-header{grid-template-columns:1fr;padding:18px}.application-header>img{justify-self:center}.application-title{text-align:center}.application-header .portal-actions{grid-column:auto}.tracker-toolbar{align-items:stretch}.tracker-toolbar select{width:100%}}
+
+/* Build 78: readable typography and contained controls. */
+body{font-size:16px}
+.application-header .application-title strong{color:#fff}
+.application-header .portal-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;max-width:420px;justify-self:end;align-items:stretch}
+.application-header .portal-actions a,.application-header .portal-actions button{width:100%;min-width:0;max-width:100%;box-sizing:border-box;white-space:normal}
+.muted{font-size:15px}.profile-note,.profile-warning{font-size:15px;line-height:1.6}.profile-field label{font-size:15px}.college-summary small{font-size:14px}
+th,.college-table th{font-size:14px;line-height:1.45;letter-spacing:.2px}
+.common-table th{font-size:15px}.exam-record>.source-field:first-child{font-weight:750;background:#edf3f9;border-top:1px solid #b8cadb}
+.account-grid .panel>a,.tracker-top .source-field>a{display:inline-flex;align-items:center;justify-content:center;margin:10px 12px;padding:9px 16px;max-width:calc(100% - 24px);border:1px solid #176a9f;border-radius:7px;background:#12649a;color:white;text-decoration:none;font-size:15px;font-weight:650;line-height:1.4}
+.account-grid .panel>a:hover,.tracker-top .source-field>a:hover{background:#084e7c}
+.college-table thead tr:first-child th{text-align:center;font-weight:800;font-size:15px;border:2px solid #9eb8cf;border-bottom:3px solid #779dbd;padding:12px 8px}
+.college-table thead tr:nth-child(2) th{text-align:center;background:#edf4fa;border-bottom:2px solid #9eb8cf}
+.college-table thead tr:nth-child(2) th:nth-child(2),.college-table thead tr:nth-child(2) th:nth-child(4),.college-table thead tr:nth-child(2) th:nth-child(6),.college-table thead tr:nth-child(2) th:nth-child(8),.college-table thead tr:nth-child(2) th:nth-child(11){border-right:2px solid #9eb8cf}
+.tracker-grid>.panel,.tracker-top>.panel,.tracker-scroll{min-width:0;max-width:100%}
+.tracker-scroll .tracker-table{width:100%;min-width:0;max-width:100%;table-layout:fixed;display:table}
+.tracker-scroll .tracker-table tbody{display:table-row-group}.tracker-scroll .tracker-table tr{display:table-row;padding:0}.tracker-scroll .tracker-table td{display:table-cell;min-width:0;padding:10px 8px;overflow-wrap:anywhere}
+.tracker-scroll .tracker-table td:before{display:none}.tracker-scroll .tracker-table td[colspan]{width:auto}
+.tracker-table input,.tracker-table select,.tracker-table textarea{display:block;width:100%;min-width:0;max-width:100%;box-sizing:border-box}
+.tracker-table .source-field{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-width:0}
+@media(max-width:950px){.application-header .portal-actions{justify-self:center}}
+@media(max-width:480px){.tracker-scroll .tracker-table td{font-size:14px}.tracker-table select,.tracker-table input{font-size:14px;padding:7px 4px}.application-header .portal-actions{max-width:380px}}
+
+#main>h1+.muted{font-size:18px;font-weight:650;color:#405a71;margin-bottom:20px}
