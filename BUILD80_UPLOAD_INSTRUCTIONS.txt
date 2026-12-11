@@ -1,0 +1,32 @@
+A+ Skills | Build 80
+Start from the GitHub snapshot supplied for this update. Extract the ZIP. Upload only the listed files. Leave the instructions on your computer.
+
+1. In the existing GitHub application folder, upload these files from inside the extracted application folder and commit them together.
+
+app.js
+connection.js
+index.html
+portal-state.js
+staff-workflow.js
+task-tools.js
+tracker.js
+
+2. At the repository root, upload these files together and commit.
+
+master.css
+staff.html
+staff.js
+
+The included index.html belongs inside application. Keep the root index.html. Wait for Pages to deploy, then hard-refresh with Ctrl+Shift+R. Have staff finish saving and reload any older open sessions before editing. No changes to Firebase rules or Apps Script are required.
+
+Using the update
+
+Staff dashboard — Choose View tasks above Select a student. A shared assignment is listed once as Addam & Elena. Either individual filter includes shared assignments. Choose Addam & Elena only to see just shared items. Refresh to see changes from other sessions. Opening the master view reads each configured student record. A failed student load is identified separately.
+
+Completion — Marking a shared assignment completed from any of the three staff views closes both staff entries for that student. The original per-student histories retain the completion. Open reference jumps into that student's application. If a record changed since loading, refresh before trying again.
+
+Family tasks — Student Completed Tasks and Parent Completed Tasks belong to the selected student. A family checkmark is visible under completed tasks as awaiting review while remaining reversible in the active list. Staff use Confirm & clear for manual tasks, including from the Manual family tasks filter. Staff can also confirm a manual assignment directly before a checkmark. Automated tasks retain their source links and normal workflow. The log starts with current checkmarks and records new completions. Previously removed entries cannot be reconstructed from this update.
+
+College trackers — Select the tracker, choose Remove college tracker and confirm its name and number. This permanently removes the selected tracker and its active tracker tasks from the shared application. It preserves My College List and completed history. An APPLYING college without a tracker may generate the existing follow-up for Elena. Wait for the saved message. Other open sessions should reload.
+
+Local verification covered 102 new checks and 609 previous checks with synthetic data and simulated Firebase. After deployment, try the workflow with the test student before removing any real tracker.
