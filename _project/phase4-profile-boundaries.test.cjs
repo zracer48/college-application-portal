@@ -1,0 +1,8 @@
+const a=require('node:assert/strict'), b=require('./bright-futures');
+let n=0;function check(p,s,t,key,want){b.calculate(p,s,t);a.equal(p[key],want);n++}
+for(const [s,t,l] of [[1189,'',''],[1190,'','LEVEL 1'],[1329,'','LEVEL 1'],[1330,'','LEVEL 2'],['',23,''],['',24,'LEVEL 1'],['',28,'LEVEL 1'],['',29,'LEVEL 2'],[1190,29,'LEVEL 2'],['','','']])check({},s,t,'B39',l);
+for(const [v,w,l] of [[74.99,0,''],[75,0,'LEVEL 1'],[99.99,0,'LEVEL 1'],[75,1,''],[50,49.99,''],[50,50,'LEVEL 2'],[0,100,'LEVEL 2'],['','','']])check({B43:v,B45:w},'','','B49',l);
+for(const [g,l] of [[2.99,''],[3,'LEVEL 1'],[3.49,'LEVEL 1'],[3.5,'LEVEL 2'],['','']])check({F5:g},'','','B53',l);
+for(const [p,s,t,k,v] of [[{B43:100,F5:3.5},1330,'','B58','LEVEL 2 ✅'],[{B43:75,F5:3.5},1330,'','B58','LEVEL 1 ✅'],[{B43:100,F5:3},1330,'','B58','LEVEL 1 ✅'],[{B43:100,F5:3.5},1190,'','B58','LEVEL 1 ✅'],[{F5:3.5},1330,'','B56',''],[{F5:2.99},'','','B56','INELIGIBLE ❌'],[{},'','','B56',''],[{B43:0,F5:3.5},1330,'','B56','INELIGIBLE ❌']])check(p,s,t,k,v);
+const rows={student:[],parent:[]}, now=new Date('2026-12-10T18:00:00Z');let p={B5:'FLORIDA',B30:'NO',B31:'YES',B8:'A@example.com',B23:'a@example.com',F23:'b@example.com'};let e=b.workflow(p,{},rows,now);a.equal(rows.student.length,1);a.equal(rows.parent.length,1);a.equal(e.tasks.find(x=>x.reference==='B31').action,'upsert');a.deepEqual(e.notifications.find(x=>x.status==='NO').recipients,['a@example.com','b@example.com']);n+=4;let old={...p};p.B5='GEORGIA';e=b.workflow(p,old,rows,now);a.equal(rows.student.length,0);a.equal(rows.parent.length,0);a.equal(e.tasks.find(x=>x.reference==='B31').action,'remove');n+=3;
+console.log(n+' boundary and voter workflow assertions passed');
