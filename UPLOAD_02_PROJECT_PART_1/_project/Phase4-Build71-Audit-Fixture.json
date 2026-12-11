@@ -1,0 +1,1071 @@
+{
+  "sourceSHA256": "ece842c2c356c3ee0382304bce8152cddcd73800b37b74dbfd5d27da8c9f3a03",
+  "fields": {
+    "common": [
+      {
+        "cell": "B5",
+        "label": "SECTION 1: PROFILE"
+      },
+      {
+        "cell": "B6",
+        "label": "Personal Information"
+      },
+      {
+        "cell": "B7",
+        "label": "Address"
+      },
+      {
+        "cell": "B8",
+        "label": "Contact Details"
+      },
+      {
+        "cell": "B9",
+        "label": "Demographics"
+      },
+      {
+        "cell": "B10",
+        "label": "Language"
+      },
+      {
+        "cell": "B11",
+        "label": "Geography and Nationality"
+      },
+      {
+        "cell": "B12",
+        "label": "Common App Fee Waiver"
+      },
+      {
+        "cell": "B14",
+        "label": "SECTION 2: FAMILY"
+      },
+      {
+        "cell": "B15",
+        "label": "Household"
+      },
+      {
+        "cell": "B16",
+        "label": "Parent 1 [Mother]"
+      },
+      {
+        "cell": "B17",
+        "label": "Parent 2 [Father]"
+      },
+      {
+        "cell": "B18",
+        "label": "Sibling"
+      },
+      {
+        "cell": "B20",
+        "label": "SECTION 3: EDUCATION"
+      },
+      {
+        "cell": "B21",
+        "label": "Current High School"
+      },
+      {
+        "cell": "B22",
+        "label": "Other Secondary High Schools"
+      },
+      {
+        "cell": "B23",
+        "label": "Colleges & Universities"
+      },
+      {
+        "cell": "B24",
+        "label": "Grades"
+      },
+      {
+        "cell": "B25",
+        "label": "Current Courses"
+      },
+      {
+        "cell": "B26",
+        "label": "Honors"
+      },
+      {
+        "cell": "B27",
+        "label": "Community Based Orgs"
+      },
+      {
+        "cell": "B28",
+        "label": "Future Plans"
+      },
+      {
+        "cell": "B30",
+        "label": "SECTION 4: TESTING"
+      },
+      {
+        "cell": "B31",
+        "label": "SAT/ACT Scores"
+      },
+      {
+        "cell": "B32",
+        "label": "AP Exam Scores"
+      },
+      {
+        "cell": "B33",
+        "label": "AICE/IB Exam Scores"
+      },
+      {
+        "cell": "B35",
+        "label": "SECTION 5: ACTIVITIES"
+      },
+      {
+        "cell": "B36",
+        "label": "Activities Brainstormed"
+      },
+      {
+        "cell": "B37",
+        "label": "Activities Drafted"
+      },
+      {
+        "cell": "B38",
+        "label": "Activities Finalized"
+      },
+      {
+        "cell": "B39",
+        "label": "Activities Transferred to C.A."
+      },
+      {
+        "cell": "B40",
+        "label": "Resume (Request / Progress)"
+      },
+      {
+        "cell": "B42",
+        "label": "SECTION 6: WRITING"
+      },
+      {
+        "cell": "B43",
+        "label": "College Essay"
+      },
+      {
+        "cell": "B44",
+        "label": "Brainstorm"
+      },
+      {
+        "cell": "B45",
+        "label": "Free Write"
+      },
+      {
+        "cell": "B46",
+        "label": "Improved Outline"
+      },
+      {
+        "cell": "B47",
+        "label": "Draft #1"
+      },
+      {
+        "cell": "B48",
+        "label": "Draft #2"
+      },
+      {
+        "cell": "B49",
+        "label": "Finalized"
+      },
+      {
+        "cell": "B50",
+        "label": "Parent Review"
+      },
+      {
+        "cell": "B51",
+        "label": "Transferred to Com. App."
+      },
+      {
+        "cell": "B52",
+        "label": "Formatting Checked"
+      },
+      {
+        "cell": "B53",
+        "label": "Additional Circumstances"
+      },
+      {
+        "cell": "B54",
+        "label": "Brainstorm"
+      },
+      {
+        "cell": "B55",
+        "label": "Free Write"
+      },
+      {
+        "cell": "B56",
+        "label": "Draft #1"
+      },
+      {
+        "cell": "B57",
+        "label": "Draft #2"
+      },
+      {
+        "cell": "B58",
+        "label": "Finalized"
+      },
+      {
+        "cell": "B59",
+        "label": "Parent Review"
+      },
+      {
+        "cell": "B60",
+        "label": "Transferred to Com. App."
+      },
+      {
+        "cell": "B61",
+        "label": "Formatting Checked"
+      },
+      {
+        "cell": "B62",
+        "label": "Additional Qualifications"
+      },
+      {
+        "cell": "B63",
+        "label": "Brainstorm"
+      },
+      {
+        "cell": "B64",
+        "label": "Free Write"
+      },
+      {
+        "cell": "B65",
+        "label": "Draft #1"
+      },
+      {
+        "cell": "B66",
+        "label": "Draft #2"
+      },
+      {
+        "cell": "B67",
+        "label": "Finalized"
+      },
+      {
+        "cell": "B68",
+        "label": "Parent Review"
+      },
+      {
+        "cell": "B69",
+        "label": "Transferred to Com. App."
+      },
+      {
+        "cell": "B70",
+        "label": "Formatting Checked"
+      },
+      {
+        "cell": "B72",
+        "label": "SECTION 7: GRADES"
+      },
+      {
+        "cell": "B73",
+        "label": "Transcript File"
+      },
+      {
+        "cell": "B74",
+        "label": "A+ Office Reporting Status"
+      },
+      {
+        "cell": "B75",
+        "label": "Reviewed with Student"
+      },
+      {
+        "cell": "B76",
+        "label": "Submitted with Student"
+      },
+      {
+        "cell": "B80",
+        "label": "SECONDARY CHECKLIST: PRIOR TO SUBMISSION (A+ MANAGEMENT ONLY)"
+      },
+      {
+        "cell": "B81",
+        "label": "PRE-SUBMISSION OF APPS"
+      },
+      {
+        "cell": "B83",
+        "label": "SELF-REPORTING GRADES"
+      },
+      {
+        "cell": "B84",
+        "label": "Unofficial Transcript"
+      },
+      {
+        "cell": "B85",
+        "label": "STARS"
+      },
+      {
+        "cell": "B86",
+        "label": "A+ Office Reporting Status"
+      },
+      {
+        "cell": "B87",
+        "label": "Student Approved"
+      },
+      {
+        "cell": "B88",
+        "label": "Submitted with Student"
+      },
+      {
+        "cell": "B90",
+        "label": "RECOMMENDATION LETTERS"
+      },
+      {
+        "cell": "B91",
+        "label": "FERPA"
+      },
+      {
+        "cell": "B92",
+        "label": "Guidance Counselor"
+      },
+      {
+        "cell": "B93",
+        "label": "Recommenders"
+      },
+      {
+        "cell": "B94",
+        "label": "Recommender #1"
+      },
+      {
+        "cell": "B95",
+        "label": "Recommender #2"
+      },
+      {
+        "cell": "B96",
+        "label": "Recommender #3"
+      },
+      {
+        "cell": "B97",
+        "label": "Recommender #4"
+      },
+      {
+        "cell": "B99",
+        "label": "RESIDENCY [FLORIDA ONLY]"
+      },
+      {
+        "cell": "B100",
+        "label": "Claimaint Driver License"
+      },
+      {
+        "cell": "B101",
+        "label": "Client Images for A+"
+      },
+      {
+        "cell": "B102",
+        "label": "Document Prepared"
+      },
+      {
+        "cell": "B103",
+        "label": "Claimaint Car Registration"
+      },
+      {
+        "cell": "B104",
+        "label": "Client Images for A+"
+      },
+      {
+        "cell": "B105",
+        "label": "Document Prepared"
+      },
+      {
+        "cell": "B107",
+        "label": "Client Images for A+"
+      },
+      {
+        "cell": "B108",
+        "label": "Document Prepared"
+      }
+    ],
+    "uc": [
+      {
+        "cell": "B5",
+        "label": "SECTION 1: ABOUT YOU"
+      },
+      {
+        "cell": "B6",
+        "label": "Personal Information"
+      },
+      {
+        "cell": "B7",
+        "label": "Contact Information"
+      },
+      {
+        "cell": "B8",
+        "label": "Citizenship & Residency"
+      },
+      {
+        "cell": "B9",
+        "label": "Demographics"
+      },
+      {
+        "cell": "B10",
+        "label": "Your Background"
+      },
+      {
+        "cell": "B11",
+        "label": "Your Household"
+      },
+      {
+        "cell": "B12",
+        "label": "Parent Information"
+      },
+      {
+        "cell": "B13",
+        "label": "Statement of Legal Residence"
+      },
+      {
+        "cell": "B14",
+        "label": "Review"
+      },
+      {
+        "cell": "B16",
+        "label": "SECTION 2: CAMPUSES & MAJORS"
+      },
+      {
+        "cell": "B17",
+        "label": "UC Values"
+      },
+      {
+        "cell": "B18",
+        "label": "Term & Level"
+      },
+      {
+        "cell": "B19",
+        "label": "Choose Campuses"
+      },
+      {
+        "cell": "B20",
+        "label": "Choose Majors"
+      },
+      {
+        "cell": "B21",
+        "label": "Review"
+      },
+      {
+        "cell": "B23",
+        "label": "SECTION 3: ACADEMIC HISTORY"
+      },
+      {
+        "cell": "B24",
+        "label": "7th & 8th Grade"
+      },
+      {
+        "cell": "B25",
+        "label": "High Schools"
+      },
+      {
+        "cell": "B26",
+        "label": "9th Grade"
+      },
+      {
+        "cell": "B27",
+        "label": "10th Grade"
+      },
+      {
+        "cell": "B28",
+        "label": "11th Grade"
+      },
+      {
+        "cell": "B29",
+        "label": "12th Grade"
+      },
+      {
+        "cell": "B30",
+        "label": "Colleges Attended in High School"
+      },
+      {
+        "cell": "B31",
+        "label": "College Courses Taken in High School"
+      },
+      {
+        "cell": "B32",
+        "label": "Additional Information"
+      },
+      {
+        "cell": "B33",
+        "label": "Review"
+      },
+      {
+        "cell": "B35",
+        "label": "SECTION 4: TEST SCORES"
+      },
+      {
+        "cell": "B36",
+        "label": "AP Exams"
+      },
+      {
+        "cell": "B37",
+        "label": "IB Exams"
+      },
+      {
+        "cell": "B38",
+        "label": "English Language Proficiency Tests"
+      },
+      {
+        "cell": "B39",
+        "label": "International Exams"
+      },
+      {
+        "cell": "B40",
+        "label": "Review"
+      },
+      {
+        "cell": "B42",
+        "label": "SECTION 5: ACTIVITIES & AWARDS"
+      },
+      {
+        "cell": "B43",
+        "label": "Activities Brainstormed"
+      },
+      {
+        "cell": "B44",
+        "label": "Activities Drafted"
+      },
+      {
+        "cell": "B45",
+        "label": "Activities Finalized"
+      },
+      {
+        "cell": "B46",
+        "label": "Activities Transferred to UC App"
+      },
+      {
+        "cell": "B47",
+        "label": "Resume (Request / Progress)"
+      },
+      {
+        "cell": "B49",
+        "label": "SECTION 6: SCHOLARSHIPS & SUPPORT PROGRAMS"
+      },
+      {
+        "cell": "B50",
+        "label": "Apply for Scholarships"
+      },
+      {
+        "cell": "B51",
+        "label": "Support Programs"
+      },
+      {
+        "cell": "B52",
+        "label": "Review"
+      },
+      {
+        "cell": "B54",
+        "label": "SECTION 7: PERSONAL INSIGHT"
+      },
+      {
+        "cell": "B55",
+        "label": "Personal Insight Questions: Prompt 1"
+      },
+      {
+        "cell": "B56",
+        "label": "Brainstorm"
+      },
+      {
+        "cell": "B57",
+        "label": "Free Write"
+      },
+      {
+        "cell": "B58",
+        "label": "Improved Outline"
+      },
+      {
+        "cell": "B59",
+        "label": "Draft #1"
+      },
+      {
+        "cell": "B60",
+        "label": "Draft #2"
+      },
+      {
+        "cell": "B61",
+        "label": "Finalized"
+      },
+      {
+        "cell": "B62",
+        "label": "Parent Review"
+      },
+      {
+        "cell": "B63",
+        "label": "Transferred to UC App"
+      },
+      {
+        "cell": "B64",
+        "label": "Formatting Checked"
+      },
+      {
+        "cell": "B65",
+        "label": "Personal Insight Questions: Prompt 2"
+      },
+      {
+        "cell": "B66",
+        "label": "Brainstorm"
+      },
+      {
+        "cell": "B67",
+        "label": "Free Write"
+      },
+      {
+        "cell": "B68",
+        "label": "Draft #1"
+      },
+      {
+        "cell": "B69",
+        "label": "Draft #2"
+      },
+      {
+        "cell": "B70",
+        "label": "Finalized"
+      },
+      {
+        "cell": "B71",
+        "label": "Parent Review"
+      },
+      {
+        "cell": "B72",
+        "label": "Transferred to UC App"
+      },
+      {
+        "cell": "B73",
+        "label": "Formatting Checked"
+      },
+      {
+        "cell": "B74",
+        "label": "Personal Insight Questions: Prompt 3"
+      },
+      {
+        "cell": "B75",
+        "label": "Brainstorm"
+      },
+      {
+        "cell": "B76",
+        "label": "Free Write"
+      },
+      {
+        "cell": "B77",
+        "label": "Draft #1"
+      },
+      {
+        "cell": "B78",
+        "label": "Draft #2"
+      },
+      {
+        "cell": "B79",
+        "label": "Finalized"
+      },
+      {
+        "cell": "B80",
+        "label": "Parent Review"
+      },
+      {
+        "cell": "B81",
+        "label": "Transferred to UC App"
+      },
+      {
+        "cell": "B82",
+        "label": "Formatting Checked"
+      },
+      {
+        "cell": "B83",
+        "label": "Personal Insight Questions: Prompt 4"
+      },
+      {
+        "cell": "B84",
+        "label": "Brainstorm"
+      },
+      {
+        "cell": "B85",
+        "label": "Free Write"
+      },
+      {
+        "cell": "B86",
+        "label": "Draft #1"
+      },
+      {
+        "cell": "B87",
+        "label": "Draft #2"
+      },
+      {
+        "cell": "B88",
+        "label": "Finalized"
+      },
+      {
+        "cell": "B89",
+        "label": "Parent Review"
+      },
+      {
+        "cell": "B90",
+        "label": "Transferred to UC App"
+      },
+      {
+        "cell": "B91",
+        "label": "Formatting Checked"
+      },
+      {
+        "cell": "B96",
+        "label": "SECONDARY CHECKLIST: PRIOR TO SUBMISSION (A+ MANAGEMENT ONLY)"
+      },
+      {
+        "cell": "B97",
+        "label": "PRE-SUBMISSION OF APPS"
+      },
+      {
+        "cell": "B99",
+        "label": "SELF-REPORTING GRADES"
+      },
+      {
+        "cell": "B100",
+        "label": "Unofficial Transcript"
+      },
+      {
+        "cell": "B101",
+        "label": "U. California App Grades"
+      },
+      {
+        "cell": "B102",
+        "label": "A+ Office Reporting Status"
+      },
+      {
+        "cell": "B104",
+        "label": "RECOMMENDATION LETTERS"
+      },
+      {
+        "cell": "B106",
+        "label": "Recommender #1"
+      },
+      {
+        "cell": "B107",
+        "label": "Recommender #2"
+      },
+      {
+        "cell": "B108",
+        "label": "Recommender #3"
+      },
+      {
+        "cell": "B109",
+        "label": "Recommender #4"
+      },
+      {
+        "cell": "B115",
+        "label": "Final Application Review"
+      },
+      {
+        "cell": "B116",
+        "label": "A+ Approval to Submit"
+      },
+      {
+        "cell": "B117",
+        "label": "Application Submitted"
+      },
+      {
+        "cell": "B119",
+        "label": "IMMEDIATELY FOLLOWING APPLICATION SUBMISSION(S)"
+      },
+      {
+        "cell": "B120",
+        "label": "SAT/ACT Official Reporting"
+      },
+      {
+        "cell": "B122",
+        "label": "Delivery Type"
+      },
+      {
+        "cell": "B124",
+        "label": "Guidance Counselor Official Transcript Contact"
+      },
+      {
+        "cell": "B126",
+        "label": "Communication Type"
+      }
+    ],
+    "tracker": [
+      {
+        "cell": "B10",
+        "label": "General Sections & Questions"
+      },
+      {
+        "cell": "B11",
+        "label": "Testing Plan"
+      },
+      {
+        "cell": "B12",
+        "label": "Honors Program"
+      },
+      {
+        "cell": "B13",
+        "label": "Application Required"
+      },
+      {
+        "cell": "B14",
+        "label": "Essay Prompt #1"
+      },
+      {
+        "cell": "B15",
+        "label": "Essay Prompt #2"
+      },
+      {
+        "cell": "B16",
+        "label": "Other Requirements"
+      },
+      {
+        "cell": "B17",
+        "label": "Supplemental Essays"
+      },
+      {
+        "cell": "B18",
+        "label": "Supplemental #1"
+      },
+      {
+        "cell": "B19",
+        "label": "Supplemental #2"
+      },
+      {
+        "cell": "B20",
+        "label": "Supplemental #3"
+      },
+      {
+        "cell": "B21",
+        "label": "Supplemental #4"
+      },
+      {
+        "cell": "B22",
+        "label": "Supplemental #5"
+      },
+      {
+        "cell": "B23",
+        "label": "Supplemental #6"
+      },
+      {
+        "cell": "B24",
+        "label": "Supplemental #7"
+      },
+      {
+        "cell": "B25",
+        "label": "Supplemental #8"
+      },
+      {
+        "cell": "B26",
+        "label": "Residency Docs (FL ONLY)"
+      },
+      {
+        "cell": "B27",
+        "label": "Required Prior to Submit"
+      },
+      {
+        "cell": "B28",
+        "label": "Required in Portal Post-Submit"
+      },
+      {
+        "cell": "B29",
+        "label": "Materials Deadline Planning"
+      },
+      {
+        "cell": "B30",
+        "label": "Transcripts"
+      },
+      {
+        "cell": "B31",
+        "label": "Unofficial HS Transcript"
+      },
+      {
+        "cell": "B32",
+        "label": "STARS Required"
+      },
+      {
+        "cell": "B33",
+        "label": "Other Self-Reported Grades"
+      },
+      {
+        "cell": "B34",
+        "label": "Additional Documentation"
+      },
+      {
+        "cell": "B35",
+        "label": "Resume"
+      },
+      {
+        "cell": "B36",
+        "label": "Portfolio Website"
+      },
+      {
+        "cell": "B37",
+        "label": "Program Portfolio"
+      },
+      {
+        "cell": "B38",
+        "label": "Early Decision Applicants Only"
+      },
+      {
+        "cell": "B39",
+        "label": "Parent Agreement"
+      },
+      {
+        "cell": "B41",
+        "label": "Guidance Counselor"
+      },
+      {
+        "cell": "B43",
+        "label": "Final Application Review"
+      },
+      {
+        "cell": "B44",
+        "label": "A+ Approval to Submit"
+      },
+      {
+        "cell": "B45",
+        "label": "Application Submitted"
+      },
+      {
+        "cell": "B47",
+        "label": "IMMEDIATELY FOLLOWING APPLICATION SUBMISSION(S)"
+      },
+      {
+        "cell": "B48",
+        "label": "SAT/ACT Official Reporting"
+      },
+      {
+        "cell": "B50",
+        "label": "Delivery Type"
+      },
+      {
+        "cell": "B52",
+        "label": "Guidance Counselor Official Transcript Contact"
+      },
+      {
+        "cell": "B54",
+        "label": "Communication Type"
+      },
+      {
+        "cell": "F10",
+        "label": "Applicant Portal Access"
+      },
+      {
+        "cell": "F11",
+        "label": "A+ Portals / Materials Check"
+      },
+      {
+        "cell": "F12",
+        "label": "First Portal Check"
+      },
+      {
+        "cell": "F13",
+        "label": "Official Transcript"
+      },
+      {
+        "cell": "F14",
+        "label": "Unofficial Transcript"
+      },
+      {
+        "cell": "F15",
+        "label": "Self-Reported SAT/ACT"
+      },
+      {
+        "cell": "F16",
+        "label": "Official SAT/ACT"
+      },
+      {
+        "cell": "F17",
+        "label": "STARS"
+      },
+      {
+        "cell": "F18",
+        "label": "Other Grade System"
+      },
+      {
+        "cell": "F19",
+        "label": "Recommendations"
+      },
+      {
+        "cell": "F20",
+        "label": "Residency Declaration"
+      },
+      {
+        "cell": "F21",
+        "label": "Housing Application"
+      },
+      {
+        "cell": "F22",
+        "label": "Honors Program App"
+      },
+      {
+        "cell": "F23",
+        "label": "Second Portal Check"
+      },
+      {
+        "cell": "F24",
+        "label": "Official Transcript"
+      },
+      {
+        "cell": "F25",
+        "label": "Unofficial Transcript"
+      },
+      {
+        "cell": "F26",
+        "label": "Self-Reported SAT/ACT"
+      },
+      {
+        "cell": "F27",
+        "label": "Official SAT/ACT"
+      },
+      {
+        "cell": "F28",
+        "label": "STARS"
+      },
+      {
+        "cell": "F29",
+        "label": "Other Grade System"
+      },
+      {
+        "cell": "F30",
+        "label": "Recommendations"
+      },
+      {
+        "cell": "F31",
+        "label": "Residency Declaration"
+      },
+      {
+        "cell": "F32",
+        "label": "Housing Application"
+      },
+      {
+        "cell": "F33",
+        "label": "Honors Program App"
+      },
+      {
+        "cell": "F34",
+        "label": "Third Portal Check"
+      },
+      {
+        "cell": "F35",
+        "label": "Official Transcript"
+      },
+      {
+        "cell": "F36",
+        "label": "Unofficial Transcript"
+      },
+      {
+        "cell": "F37",
+        "label": "Self-Reported SAT/ACT"
+      },
+      {
+        "cell": "F38",
+        "label": "Official SAT/ACT"
+      },
+      {
+        "cell": "F39",
+        "label": "STARS"
+      },
+      {
+        "cell": "F40",
+        "label": "Other Grade System"
+      },
+      {
+        "cell": "F41",
+        "label": "Recommendations"
+      },
+      {
+        "cell": "F42",
+        "label": "Residency Declaration"
+      },
+      {
+        "cell": "F43",
+        "label": "Housing Application"
+      },
+      {
+        "cell": "F44",
+        "label": "Honors Program App"
+      }
+    ]
+  }
+}
