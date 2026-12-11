@@ -1,7 +1,0 @@
-{
-  "passed": true,
-  "terminalBatches": 24,
-  "guardCases": 12,
-  "assertions": 252,
-  "scope": "Node composed workflows; no browser or backend verification"
-}

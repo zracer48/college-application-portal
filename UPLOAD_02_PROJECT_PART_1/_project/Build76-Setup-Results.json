@@ -1,6 +1,0 @@
-{
-  "checks": 16,
-  "passed": 16,
-  "failed": 0,
-  "scope": "Installable bundle executed in V8-compatible Node VM with simulated Google services; no real authorization or email"
-}

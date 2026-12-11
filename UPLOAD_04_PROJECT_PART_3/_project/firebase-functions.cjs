@@ -1,9 +1,0 @@
-'use strict';
-const {initializeApp}=require('firebase-admin/app');const {getAuth}=require('firebase-admin/auth');const {getFirestore}=require('firebase-admin/firestore');const {onRequest}=require('firebase-functions/v2/https');const {onDocumentWritten}=require('firebase-functions/v2/firestore');const {onSchedule}=require('firebase-functions/v2/scheduler');const {defineSecret,defineString}=require('firebase-functions/params');const P=require('./firebase-planning.cjs');const Portal=require('./portal-api.cjs');
-initializeApp();const db=getFirestore();const providerToken=defineSecret('PLANNING_PROVIDER_TOKEN');const providerUrl=defineString('PLANNING_PROVIDER_URL');const sender=defineString('PLANNING_MAIL_FROM');const portalBase=defineString('PLANNING_PORTAL_URL');
-exports.planningApi=onRequest({region:'us-east1',cors:true},Portal.api({db,auth:getAuth(),fallback:P.api({db,auth:getAuth()})}));
-exports.planningTaskChanged=onDocumentWritten({document:'planningStudents/{studentId}/tasks/{taskId}',region:'us-east1'},event=>{const after=event.data.after;if(!after.exists)return;return P.taskChanged(db,{...event.params,before:event.data.before.data(),after:after.data(),version:after.updateTime.toMillis()+':'+after.updateTime.nanoseconds});});
-exports.planningDaily=onSchedule({schedule:'every day 08:00',timeZone:'America/New_York',region:'us-east1',secrets:[providerToken]},async()=>{await P.runScheduled(db,new Date(),portalBase.value());await P.deliver(db,P.webhookProvider({url:providerUrl.value(),token:providerToken.value()}),sender.value());});
-
-exports.planningProfileChanged=onDocumentWritten({document:'planningStudents/{studentId}/profile/main',region:'us-east1'},event=>P.recalculateProfile(db,event.params.studentId));
-exports.planningSettingsChanged=onDocumentWritten({document:'planningSettings/global',region:'us-east1'},async()=>{for(const s of (await db.collection('planningStudents').get()).docs)await P.recalculateProfile(db,s.id);});
