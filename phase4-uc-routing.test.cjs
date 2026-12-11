@@ -1,0 +1,8 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const {create}=require('./uc-workflow');
+const rows=vm.runInNewContext(fs.readFileSync(__dirname+'/uc.js','utf8')+'\nucRows');
+const f=['s@example.com','p@example.com','q@example.com'],a='addam@aplusskills.net',e='elena@aplusskills.net';
+const rules={'ASSIGNED TO STUDENT':[['student'],f],'ASSIGNED TO PARENT':[['parent'],f],REQUESTED:[['student','parent'],f],'REQUESTED FROM COUNSELOR':[['student','parent'],f],RECEIVED:[['addam','elena'],[...f,a,e]],YES:[['elena'],[e]],'READY FOR REVIEW':[['addam'],[a]],'READY TO REVIEW':[['addam'],[a]],'NO - DO NOT SUBMIT!':[['student','parent','addam'],f],'YES - SUBMIT!':[['student','parent','addam'],f],'SCORES NOT SENT':[['student','parent','addam','elena'],f],'SCORES WAITING TO BE SENT':[['student','parent','addam','elena'],[...f,a]]};
+let count=0;const coverage={};
+for(const row of rows)for(const status of row.options){if(!rules[status]||[105,118,121,123,125].includes(row.row))continue;const w=create(rows),d={student:[],parent:[]},p={B8:f[0],B23:f[1],F23:f[2]},v={['B'+row.row]:status};const run=(x,y)=>w.update(x,y,p,'Test Student','2026-12-10',d);run(v,{});const [centers,recipients]=row.row===117&&status==='YES'?[[],[...f,a,e,'collegeapps@aplusskills.net']]:rules[status];const snap=w.snapshot();assert.deepEqual(Object.values(snap.tasks).map(t=>t.center).sort(),[...centers].sort(),row.row+' '+status);assert.deepEqual(snap.outbox.map(t=>t.to).sort(),[...recipients].sort());run(v,v);assert.equal(w.snapshot().outbox.length,recipients.length);run({},v);assert.equal(Object.keys(w.snapshot().tasks).length,0);count+=4;(coverage[status]??=[]).push(row.row);}
+console.log(JSON.stringify({count,coverage}));

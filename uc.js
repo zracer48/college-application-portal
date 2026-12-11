@@ -15,10 +15,10 @@ function renderUC(main){
  const labels=min===99?['PRE-SUBMISSION OF APPS','Status / Date','Estimated Completion / Recommender Type','Administrative Notes']:['Assignment','Status / Date','Administrative Notes'];
  labels.forEach(x=>hr.append(el('th',x)));head.append(hr);table.append(head);const body=el('tbody');
  for(const r of ucRows.filter(x=>x.row>=min&&x.row<=max&&visible(x.row))){
- const tr=el('tr',undefined,[55, 65, 74, 83, 100, 101, 105].includes(r.row)?'checklist-subsection':r.indent===0?'common-section':'');tr.dataset.reference='uc/B'+r.row;const td=el('td',r.label);td.style.paddingLeft=(10+Math.min(r.indent,12)*3)+'px';tr.append(td);
+ const tr=el('tr',undefined,r.indent===0?'common-section':'');const td=el('td',r.label);td.style.paddingLeft=(10+Math.min(r.indent,12)*2)+'px';tr.append(td);
  const status=el('td');if(r.options.length||r.date)status.append(ucInput('B'+r.row,r.label,r.options,r.date?'date':'input',!!ucGroups[r.row]));tr.append(status);
  if(min===99){const extra=el('td');if(r.typeOptions.length)extra.append(ucInput('C'+r.row,r.label+' type',r.typeOptions));else if(r.row<=104)extra.append(ucInput('C'+r.row,r.label+' estimated completion',null));tr.append(extra)}
  const notes=el('td');if(r.options.length||r.date)notes.append(ucInput((min===5?'C':'E')+r.row,r.label+' administrative notes',null,'textarea'));tr.append(notes);body.append(tr);
  }table.append(body);scroll.append(table);panel.append(scroll);main.append(panel);
- }main.append(el('p','Application changes update the relevant family and staff tasks.','muted'));
+ }main.append(el('p','Family tasks update automatically; staff tasks and email notifications are simulated.','muted'));
 }
