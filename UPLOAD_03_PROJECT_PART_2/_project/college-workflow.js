@@ -1,0 +1,11 @@
+(function(root){'use strict';
+const norm=v=>String(v??'').trim().toUpperCase();
+function create(){const tasks={},outbox=[];
+function update(rows,previous,trackers,student,today,demo){rows.forEach((r,i)=>{const old=previous[i]||[],name=String(r[0]||'').trim(),decision=norm(r[11]),interest=norm(r[3]),ref='L'+(i+3),exists=trackers.some(t=>norm(t.values.B1)===norm(name));const wanted=name?(decision==='APPLYING'?(exists?[]:['elena']):decision==='DECIDING'?['student','parent','addam']:!decision&&interest==='RECOMMENDED'?['student','parent']:[]):[];
+for(const center of ['student','parent','addam','elena']){const key=center+ref,prior=tasks[key];const assignment=center==='elena'?'Add College Template Sheet':center==='addam'?"Check on student's decision to apply or not":'Decide whether to apply or not';const category=center==='elena'?'Finalized College':center==='addam'?'Deciding on College':'Finalize Applying Decision';const local=demo[center];if(prior&&(!wanted.includes(center)||prior.college!==name)){if(local){const j=local.findIndex(x=>x[0]===prior.college&&x[3]===assignment&&x[5]==='colleges');if(j>=0)local.splice(j,1)}delete tasks[key];}if(wanted.includes(center)&&!tasks[key]){tasks[key]={center,student,college:name,category,date:today,assignment,notes:'',reference:'colleges',refLabel:'My College List - '+ref,status:'❌'};if(local&&!local.some(x=>norm(x[0])===norm(name)&&x[3]===assignment))local.push([name,category,today,assignment,'','colleges','❌']);}}
+if(name&&decision==='APPLYING'&&(norm(old[11])!==decision||norm(old[0])!==norm(name)))for(const to of ['elena@aplusskills.net','addam@aplusskills.net','collegeapps@aplusskills.net'])outbox.push({to,subject:`${student} - ${name} - APPLYING`,body:`${student} has selected ${name} as APPLYING on the My College List tab.`,reference:ref,simulated:true});});}
+function restore(id,t){if(tasks[id])return false;tasks[id]=JSON.parse(JSON.stringify(t));return true;}
+function discard(id){if(!tasks[id])return false;delete tasks[id];return true;}
+return {discard,restore,update,snapshot:()=>JSON.parse(JSON.stringify({tasks,outbox}))};}
+root.CollegeWorkflow={create};if(typeof module!=='undefined')module.exports=root.CollegeWorkflow;
+})(globalThis);

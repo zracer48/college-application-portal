@@ -1,0 +1,4 @@
+const assert=require('node:assert/strict'), A=require('./audit-workflow');
+for(const [name,w] of [['common',require('./common-workflow').create([])],['uc',require('./uc-workflow').create([])],['tracker',require('./tracker-workflow').create({}, {})]]){
+const row=['X','Category','2026-12-10','Assignment','Notes',name,'✅'],demo={student:[row],parent:[]},t={center:'student',student:'S',college:'X',category:'Category',date:'2026-12-10',assignment:'Assignment',notes:'Notes',reference:name};const expected={[name]:{a:t}};assert.equal(A.correct(expected,{[name]:w},demo).inserted,1);assert.equal(demo.student.length,1);assert.equal(demo.student[0][6],'✅');assert.equal(A.correct(expected,{[name]:w},demo).inserted,0);assert.equal(w.snapshot().outbox.length,0);}
+console.log('15 application restoration assertions passed');

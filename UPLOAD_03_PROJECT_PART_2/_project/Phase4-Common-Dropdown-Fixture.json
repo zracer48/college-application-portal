@@ -1,0 +1,511 @@
+{
+  "B72": [
+    "NOT APPLICABLE",
+    "INCOMPLETE",
+    "COMPLETED"
+  ],
+  "B40": [
+    "STUDENT DECLINED",
+    "YES",
+    "READY FOR REVIEW",
+    "COMPLETED"
+  ],
+  "B90": [
+    "OPTIONAL - NOT APPLICABLE",
+    "OPTIONAL - SUBMITTING",
+    "IN PROGRESS",
+    "COMPLETED"
+  ],
+  "B105": [
+    "INCOMPLETE",
+    "READY FOR REVIEW",
+    "COMPLETED"
+  ],
+  "B108": [
+    "INCOMPLETE",
+    "READY FOR REVIEW",
+    "COMPLETED"
+  ],
+  "B102": [
+    "INCOMPLETE",
+    "READY FOR REVIEW",
+    "COMPLETED"
+  ],
+  "B73": [
+    "REQUESTED",
+    "RECEIVED"
+  ],
+  "C94": [
+    "Teacher",
+    "Employer",
+    "Coach",
+    "Other"
+  ],
+  "C95": [
+    "Teacher",
+    "Employer",
+    "Coach",
+    "Other"
+  ],
+  "C96": [
+    "Teacher",
+    "Employer",
+    "Coach",
+    "Other"
+  ],
+  "C97": [
+    "Teacher",
+    "Employer",
+    "Coach",
+    "Other"
+  ],
+  "B59": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "ASSIGNED TO PARENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B68": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "ASSIGNED TO PARENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B50": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "ASSIGNED TO PARENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B16": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "ASSIGNED TO PARENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B17": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "ASSIGNED TO PARENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B31": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B32": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B33": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B43": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B44": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B45": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B46": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B47": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B48": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B49": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B51": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B52": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B63": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B64": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B65": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B66": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B67": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B18": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B36": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B37": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B15": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B21": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B22": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B23": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B24": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B25": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B26": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B27": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B28": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B60": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B61": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B69": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B70": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B54": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B55": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B56": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B57": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B58": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B6": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B7": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B8": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B9": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B10": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B11": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B12": [
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B35": [
+    "INCOMPLETE",
+    "IN PROGRESS",
+    "COMPLETED"
+  ],
+  "B74": [
+    "INCOMPLETE",
+    "IN PROGRESS",
+    "COMPLETED"
+  ],
+  "B30": [
+    "INCOMPLETE",
+    "IN PROGRESS",
+    "COMPLETED"
+  ],
+  "B20": [
+    "INCOMPLETE",
+    "IN PROGRESS",
+    "COMPLETED"
+  ],
+  "B42": [
+    "INCOMPLETE",
+    "IN PROGRESS",
+    "COMPLETED"
+  ],
+  "B5": [
+    "INCOMPLETE",
+    "IN PROGRESS",
+    "COMPLETED"
+  ],
+  "B14": [
+    "INCOMPLETE",
+    "IN PROGRESS",
+    "COMPLETED"
+  ],
+  "B53": [
+    "NOT APPLICABLE",
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B62": [
+    "NOT APPLICABLE",
+    "INCOMPLETE",
+    "ASSIGNED TO STUDENT",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B75": [
+    "INCOMPLETE",
+    "COMPLETED"
+  ],
+  "B76": [
+    "INCOMPLETE",
+    "COMPLETED"
+  ],
+  "B87": [
+    "NO: CHANGES REQUIRED",
+    "CHANGES MADE: READY FOR RE-REVIEW",
+    "YES: READY TO SUBMIT"
+  ],
+  "B91": [
+    "INCOMPLETE",
+    "COMPLETED: WAIVED",
+    "COMPLETED: NOT WAIVED"
+  ],
+  "B92": [
+    "INCOMPLETE",
+    "ADDED TO COMMON APP",
+    "OTHER SYSTEM USED"
+  ],
+  "B39": [
+    "NO",
+    "COMPLETED"
+  ],
+  "B86": [
+    "INCOMPLETE",
+    "READY TO REVIEW"
+  ],
+  "B83": [
+    "INCOMPLETE",
+    "IN PROGRESS (IP)",
+    "COMPLETED"
+  ],
+  "B99": [
+    "NOT APPLICABLE",
+    "INCOMPLETE",
+    "IN PROGRESS",
+    "COMPLETED"
+  ],
+  "B94": [
+    "INCOMPLETE",
+    "INVITATION SENT",
+    "FOLLOW UP CONTACT",
+    "SUBMITTED TO COLLEGES"
+  ],
+  "B95": [
+    "INCOMPLETE",
+    "INVITATION SENT",
+    "FOLLOW UP CONTACT",
+    "SUBMITTED TO COLLEGES"
+  ],
+  "B96": [
+    "INCOMPLETE",
+    "INVITATION SENT",
+    "FOLLOW UP CONTACT",
+    "SUBMITTED TO COLLEGES"
+  ],
+  "B97": [
+    "INCOMPLETE",
+    "INVITATION SENT",
+    "FOLLOW UP CONTACT",
+    "SUBMITTED TO COLLEGES"
+  ],
+  "B104": [
+    "INCOMPLETE",
+    "REQUESTED",
+    "RECEIVED"
+  ],
+  "B101": [
+    "INCOMPLETE",
+    "REQUESTED",
+    "RECEIVED"
+  ],
+  "B84": [
+    "INCOMPLETE",
+    "REQUESTED",
+    "RECEIVED"
+  ],
+  "B107": [
+    "INCOMPLETE",
+    "REQUESTED",
+    "RECEIVED"
+  ],
+  "B38": [
+    "NO",
+    "YES"
+  ],
+  "B88": [
+    "INCOMPLETE",
+    "INTENTIONALLY WAITING",
+    "COMPLETED"
+  ]
+}
