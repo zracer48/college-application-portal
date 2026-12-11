@@ -1,0 +1,6 @@
+{
+  "checks": 114,
+  "passed": 114,
+  "failed": 0,
+  "scope": "DOM integration with mocked Firebase transport; not visual browser or deployed Firebase verification"
+}
