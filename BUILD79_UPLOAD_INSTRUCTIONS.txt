@@ -1,0 +1,50 @@
+A+ Skills — Build 79 task-reference scrolling fix
+
+Replace SEVEN files, all inside your EXISTING application folder in GitHub:
+app.js
+colleges.js
+common.js
+index.html
+integration.css
+tracker.js
+uc.js
+
+1. Extract the ZIP and open its application folder on your computer.
+2. In GitHub, open the EXISTING application folder.
+3. Choose Add file > Upload files and upload the seven individual files from
+   step 1. Commit the replacements.
+4. Wait for GitHub Pages to finish deploying, then press Ctrl+Shift+R.
+
+Do not upload this index.html to the repository root.
+Do not create application/application or upload the ZIP itself.
+The repository-root login files need no changes.
+No Firebase, Apps Script, email setup, or student-data changes are needed.
+
+WHAT CHANGED
+Student, Parent, Addam, and Elena task references now resolve the actual source
+field instead of navigating only to its tab. The destination is scrolled into
+view, focused, and highlighted. College submission tasks first select their
+correct college tracker. Completed staff tasks and older task records can also
+resolve from their saved references or full assignment labels.
+
+Supported destinations include Common App and UC checklist rows, pre/post
+submission checklist fields, college-list rows, residency/Bright Futures
+fields, and future SAT/ACT test dates.
+
+If the original item is hidden by current settings or its college tracker was
+removed, the page explains that instead of pointing to the wrong item. Navigation
+does not change those settings, create trackers, or modify stored task records.
+
+VERIFICATION
+215 targeted DOM checks passed across all four task centers, exact destination
+selection, scrolling calls, focus, legacy references, hidden/missing destinations,
+and preservation of stored application data.
+The 394 previous integration, formatting, and login checks also passed.
+Five changed JavaScript files passed syntax checks.
+These tests use synthetic records and verify the scrollIntoView call; live
+browser geometry and real accounts were not exercised.
+
+AFTER UPLOADING
+Open a task reference in each task center and confirm it brings the highlighted
+assignment into view. For a college-specific task, confirm the college selector
+also switches to the matching college.
