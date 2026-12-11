@@ -1,7 +1,0 @@
-{
-  "scenarios": 51,
-  "assertions": 255,
-  "failedAssertions": 0,
-  "failures": [],
-  "decision": "UC B117 YES terminal submission takes precedence over generic audit routing for both B116 and B117; original source conflict disclosed in Build74 decisions."
-}

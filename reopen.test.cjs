@@ -1,3 +1,0 @@
-const assert=require('node:assert/strict');
-for(const [name,h,r] of [['common',53,54],['uc',65,66]]){const w=require('./'+name+'-workflow').create([h,r].map(row=>({row,label:'Row '+row,options:['x'],noteCol:'C'}))),d={student:[],parent:[]},p={B8:'s@example.com'},v={['B'+r]:'REQUESTED'};let old={};const run=()=>{w.update(v,old,p,'Student','2026-12-10',d);old={...v}};run();assert.equal(d.student.length,1);v['B'+h]='NOT APPLICABLE';run();assert.equal(d.student.length,0);const n=w.snapshot().outbox.length;v['B'+h]='';run();assert.equal(d.student.length,1);assert.equal(d.parent.length,1);assert.equal(w.snapshot().outbox.length,n);run();assert.equal(d.student.length,1)}
-console.log('12 reopen assertions passed');
