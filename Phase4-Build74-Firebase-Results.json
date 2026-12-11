@@ -1,0 +1,16 @@
+{
+  "environment": "Local Auth and Firestore emulators, authenticated REST and API requests; HTTP provider simulator; no production deployment",
+  "assertions": 118,
+  "failedAssertions": 0,
+  "failures": [],
+  "coverage": [
+    "PERM-P01–P19",
+    "E2E-013",
+    "E2E-014",
+    "E2E-015",
+    "FINAL-008",
+    "FINAL-010",
+    "FINAL-011",
+    "FINAL-013"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "assertions": 346,
+  "failedAssertions": 2,
+  "failures": [
+    {
+      "context": "independent students closed colleges",
+      "actual": [
+        "alpha"
+      ],
+      "expected": []
+    },
+    {
+      "context": "original student reopen",
+      "actual": [],
+      "expected": [
+        "alpha"
+      ]
+    }
+  ]
+}

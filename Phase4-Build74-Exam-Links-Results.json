@@ -1,0 +1,159 @@
+{
+  "scenarios": 30,
+  "assertions": 82,
+  "failedAssertions": 0,
+  "failures": [],
+  "coverage": [
+    {
+      "type": "SAT",
+      "slot": 0,
+      "day": "2026-12-10"
+    },
+    {
+      "type": "SAT",
+      "slot": 0,
+      "day": "2026-12-11"
+    },
+    {
+      "type": "SAT",
+      "slot": 0,
+      "day": "2026-12-18"
+    },
+    {
+      "type": "SAT",
+      "slot": 1,
+      "day": "2026-12-10"
+    },
+    {
+      "type": "SAT",
+      "slot": 1,
+      "day": "2026-12-11"
+    },
+    {
+      "type": "SAT",
+      "slot": 1,
+      "day": "2026-12-18"
+    },
+    {
+      "type": "SAT",
+      "slot": 2,
+      "day": "2026-12-10"
+    },
+    {
+      "type": "SAT",
+      "slot": 2,
+      "day": "2026-12-11"
+    },
+    {
+      "type": "SAT",
+      "slot": 2,
+      "day": "2026-12-18"
+    },
+    {
+      "type": "SAT",
+      "slot": 3,
+      "day": "2026-12-10"
+    },
+    {
+      "type": "SAT",
+      "slot": 3,
+      "day": "2026-12-11"
+    },
+    {
+      "type": "SAT",
+      "slot": 3,
+      "day": "2026-12-18"
+    },
+    {
+      "type": "SAT",
+      "slot": 4,
+      "day": "2026-12-10"
+    },
+    {
+      "type": "SAT",
+      "slot": 4,
+      "day": "2026-12-11"
+    },
+    {
+      "type": "SAT",
+      "slot": 4,
+      "day": "2026-12-18"
+    },
+    {
+      "type": "ACT",
+      "slot": 0,
+      "day": "2026-12-10"
+    },
+    {
+      "type": "ACT",
+      "slot": 0,
+      "day": "2026-12-11"
+    },
+    {
+      "type": "ACT",
+      "slot": 0,
+      "day": "2026-12-18"
+    },
+    {
+      "type": "ACT",
+      "slot": 1,
+      "day": "2026-12-10"
+    },
+    {
+      "type": "ACT",
+      "slot": 1,
+      "day": "2026-12-11"
+    },
+    {
+      "type": "ACT",
+      "slot": 1,
+      "day": "2026-12-18"
+    },
+    {
+      "type": "ACT",
+      "slot": 2,
+      "day": "2026-12-10"
+    },
+    {
+      "type": "ACT",
+      "slot": 2,
+      "day": "2026-12-11"
+    },
+    {
+      "type": "ACT",
+      "slot": 2,
+      "day": "2026-12-18"
+    },
+    {
+      "type": "ACT",
+      "slot": 3,
+      "day": "2026-12-10"
+    },
+    {
+      "type": "ACT",
+      "slot": 3,
+      "day": "2026-12-11"
+    },
+    {
+      "type": "ACT",
+      "slot": 3,
+      "day": "2026-12-18"
+    },
+    {
+      "type": "ACT",
+      "slot": 4,
+      "day": "2026-12-10"
+    },
+    {
+      "type": "ACT",
+      "slot": 4,
+      "day": "2026-12-11"
+    },
+    {
+      "type": "ACT",
+      "slot": 4,
+      "day": "2026-12-18"
+    }
+  ],
+  "referenceAdapter": "Original source cell-reference helper maps to the website test-slot URL; all remaining subject/body/recipients copied from execution of original scheduler. No real delivery."
+}
