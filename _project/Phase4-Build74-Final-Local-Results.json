@@ -1,0 +1,68 @@
+{
+  "assertions": 190,
+  "failedAssertions": 0,
+  "failures": [],
+  "originalSourceDifferences": [
+    {
+      "today": "2027-07-25",
+      "tier": "SECONDARY",
+      "originalFixedDays": 31,
+      "correctCalendarDays": 37
+    },
+    {
+      "today": "2027-07-25",
+      "tier": "FINAL",
+      "originalFixedDays": 16,
+      "correctCalendarDays": 37
+    },
+    {
+      "today": "2027-07-31",
+      "tier": "FINAL",
+      "originalFixedDays": 16,
+      "correctCalendarDays": 31
+    },
+    {
+      "today": "2027-08-01",
+      "tier": "SECONDARY",
+      "originalFixedDays": 31,
+      "correctCalendarDays": 30
+    },
+    {
+      "today": "2027-08-01",
+      "tier": "FINAL",
+      "originalFixedDays": 16,
+      "correctCalendarDays": 30
+    },
+    {
+      "today": "2027-08-15",
+      "tier": "SECONDARY",
+      "originalFixedDays": 31,
+      "correctCalendarDays": 16
+    },
+    {
+      "today": "2027-08-20",
+      "tier": "SECONDARY",
+      "originalFixedDays": 31,
+      "correctCalendarDays": 11
+    },
+    {
+      "today": "2027-08-20",
+      "tier": "FINAL",
+      "originalFixedDays": 16,
+      "correctCalendarDays": 11
+    },
+    {
+      "today": "2028-07-31",
+      "tier": "FINAL",
+      "originalFixedDays": 16,
+      "correctCalendarDays": 31
+    },
+    {
+      "today": "2028-08-15",
+      "tier": "SECONDARY",
+      "originalFixedDays": 31,
+      "correctCalendarDays": 16
+    }
+  ],
+  "scope": "MAIL-004 corrected calendar-count specification, otherwise exact original templates; FINAL-012 frontend/server credential separation"
+}
