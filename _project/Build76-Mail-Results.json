@@ -1,6 +1,0 @@
-{
-  "checks": 38,
-  "passed": 38,
-  "failed": 0,
-  "scope": "Actual standalone automation core with simulated Firestore and MailApp; no real email sent"
-}

@@ -1,7 +1,0 @@
-{
-  "checks": 52,
-  "passed": 52,
-  "failed": 0,
-  "failures": [],
-  "scope": "Local Firebase Auth and Firestore emulators; no production changes"
-}

@@ -1,8 +1,0 @@
-{
-  "status": "BLOCKED",
-  "passed": false,
-  "assertionsExecuted": 0,
-  "reason": "System Chromium executable absent. Downloaded official Debian Chromium reports version but launch fails at process_singleton_posix.cc: socket() Operation not permitted. Cloud browser cannot access local HTTP server and browser policy prevents further control.",
-  "preparedTest": "browser-build71-acceptance.py (Python syntax verified; browser assertions NOT executed)",
-  "historicalResults": "Build 70 and earlier browser reports are historical evidence, not Build 71 reruns."
-}
