@@ -19,3 +19,43 @@
 @media(min-width:1200px){main:has(#master){max-width:1550px}}
 
 #master{margin-top:20px}#masterTable td:first-child{font-weight:700;min-width:110px;color:#104e73}#masterTable th:first-child{min-width:110px}#accessMessage:empty{display:none}
+
+/* Task reference actions share a column immediately before status or completion. */
+#masterTable tr > td:nth-last-child(2) > button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  box-sizing: border-box;
+  width: 152px;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 40px;
+  margin: 0;
+  padding: 9px 10px;
+  border: 1px solid #8fc3e5;
+  border-radius: 9px;
+  background: #e1f3ff;
+  color: #084e7b;
+  font: 650 14px/1.35 system-ui, sans-serif;
+  text-align: center;
+  text-decoration: none;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  box-shadow: 0 1px 2px rgba(8, 78, 123, .1);
+  cursor: pointer;
+}
+#masterTable tr > td:nth-last-child(2) > button:hover {
+  background: #c9e9ff;
+  border-color: #498dbd;
+  color: #06385b;
+  text-decoration: none;
+}
+#masterTable tr > td:nth-last-child(2) > button:focus-visible {
+  outline: 3px solid #075b92;
+  outline-offset: 2px;
+}
+#masterTable tr > td:nth-last-child(2) > button:active {
+  background: #b4dfff;
+  box-shadow: none;
+}
