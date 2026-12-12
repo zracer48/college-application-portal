@@ -55,3 +55,43 @@ th,.college-table th{font-size:14px;line-height:1.45;letter-spacing:.2px}
 #main .manual-clear{min-width:112px}
 #main .manual-clear:hover{background:#074d7d}
 #nav button[aria-current=page]{box-shadow:inset 4px 0 #39b4e7}
+
+/* Task reference actions share a column immediately before status or completion. */
+#main tr > td:is(:nth-child(6), :nth-child(7)):nth-last-child(2) > :is(a, button) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  box-sizing: border-box;
+  width: 152px;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 40px;
+  margin: 0;
+  padding: 9px 10px;
+  border: 1px solid #8fc3e5;
+  border-radius: 9px;
+  background: #e1f3ff;
+  color: #084e7b;
+  font: 650 14px/1.35 system-ui, sans-serif;
+  text-align: center;
+  text-decoration: none;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  box-shadow: 0 1px 2px rgba(8, 78, 123, .1);
+  cursor: pointer;
+}
+#main tr > td:is(:nth-child(6), :nth-child(7)):nth-last-child(2) > :is(a, button):hover {
+  background: #c9e9ff;
+  border-color: #498dbd;
+  color: #06385b;
+  text-decoration: none;
+}
+#main tr > td:is(:nth-child(6), :nth-child(7)):nth-last-child(2) > :is(a, button):focus-visible {
+  outline: 3px solid #075b92;
+  outline-offset: 2px;
+}
+#main tr > td:is(:nth-child(6), :nth-child(7)):nth-last-child(2) > :is(a, button):active {
+  background: #b4dfff;
+  box-shadow: none;
+}
