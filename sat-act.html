@@ -38,6 +38,15 @@ import {getFirestore,doc,getDoc} from 'https://www.gstatic.com/firebasejs/12.4.0
 const app=initializeApp({apiKey:'AIzaSyDaEypWEKjyN7OoJCenPQ0Hf1c8_IJVbgQ',authDomain:'college-application-program.firebaseapp.com',projectId:'college-application-program',appId:'1:765003883124:web:fbb7a9bcce606b46bce721'});
 const auth=getAuth(app),db=getFirestore(app),logout=document.getElementById('logoutButton');
 function setLink(linkId,missingId,url){const a=document.getElementById(linkId),m=document.getElementById(missingId);a.classList.add('hidden');m.classList.add('hidden');a.removeAttribute('href');try{const parsed=new URL(url);if(parsed.protocol!=='https:')throw Error('Invalid link');a.href=parsed.href;a.classList.remove('hidden')}catch{m.classList.remove('hidden')}}
-onAuthStateChanged(auth,async user=>{if(!user){window.location.replace('index.html');return;}logout.classList.remove('hidden');try{const snap=await getDoc(doc(db,'students',user.uid));if(!snap.exists())throw Error('Student profile missing');const student=snap.data();setLink('testInnovatorsLink','testInnovatorsUnavailable',student.testInnovatorsUrl);setLink('satActNotesLink','satActNotesUnavailable',student.satActNotesFolderUrl)}catch(err){console.error('Unable to load student links',err);setLink('testInnovatorsLink','testInnovatorsUnavailable',null);setLink('satActNotesLink','satActNotesUnavailable',null)}});
+onAuthStateChanged(auth,async user=>{if(!user){window.location.replace('index.html');return;}logout.classList.remove('hidden');try{const snap=await getDoc(doc(db,'students',user.uid));if(!snap.exists())throw Error('Student profile missing');const student=snap.data();if(String(student.programType??'').trim().toLowerCase()==='testprep'){
+ setLink('testInnovatorsLink','testInnovatorsUnavailable',student.testInnovatorsUrl);
+}else{
+ const login=document.getElementById('testInnovatorsLink');
+ login.href='application/index.html#logins/test-innovators';
+ login.removeAttribute('target');
+ login.classList.remove('hidden');
+ document.getElementById('testInnovatorsUnavailable').classList.add('hidden');
+}
+setLink('satActNotesLink','satActNotesUnavailable',student.satActNotesFolderUrl)}catch(err){console.error('Unable to load student links',err);setLink('testInnovatorsLink','testInnovatorsUnavailable',null);setLink('satActNotesLink','satActNotesUnavailable',null)}});
 logout.addEventListener('click',async()=>{try{await signOut(auth);window.location.href='index.html'}catch(err){console.error('Logout failed',err);alert('Unable to log out. Please try again.')}});
 </script></body></html>

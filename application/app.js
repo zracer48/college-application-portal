@@ -47,7 +47,19 @@ function renderNotifications(main){const b=el('button','Run scheduled reminder c
 function auditExpected(){const expected=AuditReconstruction.reconstruct({commonRows,ucRows,common:commonValues,uc:ucValues,profile:profileValues,student:examStudent(),today:examToday(),Common:CommonWorkflow,UC:UCWorkflow});const extended=AuditReconstruction.extend(expected,{College:CollegeWorkflow,Exam:ExamWorkflow,Tracker:TrackerWorkflow,colleges:collegeRows,exams,trackers:trackerRecords,trackerLabels,trackerOptions,profile:profileValues,student:examStudent(),today:examToday()});extended.profile=AuditReconstruction.profileExpected(profileValues,examStudent(),examToday());return extended;}
 function renderAudit(main){const b=el('button','Run safe corrective reconciliation'),result=el('p','No audit run yet.'),inspect=el('button','Compare six workflow sources'),detail=el('pre');detail.style.whiteSpace='pre-wrap';inspect.onclick=()=>{if(role!=='staff')return;detail.textContent=JSON.stringify(AuditReconstruction.compare(auditExpected(),{profile:AuditReconstruction.profileActual(profileStaff,demo),common:commonWorkflow.snapshot().tasks,uc:ucWorkflow.snapshot().tasks,college:collegeWorkflow.snapshot().tasks,exam:examWorkflow.snapshot().tasks,tracker:trackerWorkflow.snapshot().tasks}),null,2)};b.onclick=()=>{if(role!=='staff')return;syncPreview();const expected=auditExpected();const closed=AuditWorkflow.completedColleges(trackerRecords);for(const records of Object.values(expected))for(const [id,t] of Object.entries(records))if(closed.some(c=>c.trim().toLowerCase()===String(t.college).trim().toLowerCase()))delete records[id];const cleanup=AuditWorkflow.cleanup(expected,{college:collegeWorkflow,exam:examWorkflow,common:commonWorkflow,uc:ucWorkflow,tracker:trackerWorkflow},demo,{student:examStudent(),completedColleges:closed,family:familyWorkflow,profileStaff,applicationState:{common:commonValues,uc:ucValues,trackers:trackerRecords}});const report=AuditWorkflow.correct(expected,{college:collegeWorkflow,exam:examWorkflow,common:commonWorkflow,uc:ucWorkflow,tracker:trackerWorkflow},demo,staffWorkflow.snapshot().history);report.profile=AuditWorkflow.correctProfile(expected.profile,profileStaff,demo,staffWorkflow.snapshot().history);previewStore.commit(capturePreview(),'staff');syncPreview();result.textContent=JSON.stringify({...report,cleanup});};main.append(inspect,detail,el('p','Restores missing records across six workflow sources and refreshes application task wording/notes while preserving completion; Deterministic obsolete records and completed-college tasks are removed; Explicit terminal application records are removed; ambiguous discrepancies remain diagnostic.'),b,result)}
 // Resolve simulated score-reminder links to the exact future-test slot.
-function openTestReference(){const match=/^#tests\/(J[2-6]|J3[6-9]|J40)$/.exec(window.location.hash);if(!match)return;navigate('tests');document.getElementById('exam-'+match[1])?.focus();}
+function openTestReference(){
+ if(window.location.hash==='#logins/test-innovators'){
+  navigate('logins');
+  // The initial application load renders a second time after routing.
+  requestAnimationFrame(()=>{
+   const panel=document.getElementById('test-innovators');
+   if(!panel)return;
+   panel.focus({preventScroll:true});
+   panel.scrollIntoView({block:'center'});
+  });
+  return;
+ }
+const match=/^#tests\/(J[2-6]|J3[6-9]|J40)$/.exec(window.location.hash);if(!match)return;navigate('tests');document.getElementById('exam-'+match[1])?.focus();}
 window.addEventListener('hashchange',openTestReference);if(window.PortalConnection?.ready)openTestReference();
 
 // Resolve source coordinates from saved workflow metadata; legacy task arrays
