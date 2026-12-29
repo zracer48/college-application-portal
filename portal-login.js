@@ -1,6 +1,12 @@
 import {auth,db,onAuthStateChanged,signInWithEmailAndPassword,signOut,doc,getDoc,principal} from './firebase-session.js?v=82';
 const $=id=>document.getElementById(id);let loadVersion=0;
-$('loginType').value=new URLSearchParams(location.search).get('login')==='staff'?'staff':'student';
+// The two login forms set the requested mode explicitly. A restored session uses its account role.
+$('loginType').value='student';
+const entryURL=new URL(location.href);
+if(entryURL.searchParams.get('login')==='staff'){
+ entryURL.searchParams.delete('login');
+ history.replaceState(history.state,'',entryURL.href);
+}
 function showSection(id){['loadingSection','loginSection','dashboardSection'].forEach(x=>$(x).classList.toggle('hidden',x!==id));}
 function setLink(linkId,unavailableId,url){const link=$(linkId),fallback=$(unavailableId);link.classList.add('hidden');fallback.classList.add('hidden');link.removeAttribute('href');try{const parsed=new URL(url);if(parsed.protocol!=='https:')throw Error();link.href=parsed.href;link.classList.remove('hidden');}catch{fallback.classList.remove('hidden');}}
 // Rebuild from the untouched template so links and student details never carry over.

@@ -43,11 +43,17 @@ function staffHome(){
  for(const n of ids){
   const box=card();add(box,'h2',testName('R'+n));
   for(const s of ['R','M']){
-   const id=s+n,t=tests[id],line=add(box,'div','','nav');
-   add(line,'strong',subject(id));
-   labels.forEach((v,i)=>btn(line,v,()=>staffModule(id,i)).disabled=!t||!!t.importing);
-   add(line,'small',!t?'Awaiting import':t.importing?'Import incomplete · retry import':t.issues?t.issues+' needing review':t.enabled?'Published':'Preview only');
-   if(admin&&t&&!t.enabled&&!t.issues)btn(line,'Enable',async()=>{
+   const id=s+n,t=tests[id],group=add(box,'div','','sat-group');
+   add(group,'h3',subject(id));
+   const line=add(group,'div','','sat-modules');
+   labels.forEach((v,i)=>{
+    const button=btn(line,v,()=>staffModule(id,i));
+    button.disabled=!t||!!t.importing;
+    add(button,'small',count(id)+' questions · Untimed');
+   });
+   const warning=!t?'Awaiting import':t.importing?'Import incomplete · retry import':t.issues?t.issues+' needing review':!t.enabled?'Preview only':'';
+   if(warning)add(group,'p',warning,'muted');
+   if(admin&&t&&!t.enabled&&!t.importing&&!t.issues)btn(group,'Enable',async()=>{
     if(!confirm('Enable '+title(id)+' for all students? Verify the questions, answer keys, permissions and grading trigger first.'))return;
     await updateDoc(doc(db,'satCatalog',id),{enabled:true});t.enabled=true;staffHome()
    })
@@ -70,17 +76,22 @@ async function menu(){
  reset();const gen=serial;note('Loading your tests…');
  const data=await sessions(uid);if(gen!==serial)return;runs=Object.fromEntries(data.map(d=>[d.test,d]));
  note();rail.hidden=false;add(rail,'h2','Practice tests');
- const c=card();add(c,'h1',subject(subjectId));add(c,'p','Choose a test to begin, resume or review. Each section has two timed modules. Once submitted, your answers are final.');
+ const c=card();c.classList.add('sat-list');add(c,'h1','SAT '+subject(subjectId)+' Practice Tests');add(c,'p','Choose a test to begin, resume or review. Each section has two timed modules. Once submitted, your answers are final.');
  const other=subjectId==='M'?'R':'M';add(c,'a','Go to '+subject(other)).href='sat.html?subject='+other;
  for(const n of ids){
   const id=subjectId+n,d=runs[id],available=tests[id]?.enabled;
   const state=d?.status==='done'?'Review · '+score(d):d?.status==='sent'?'Scoring':d?.status==='live'?'Resume':d?.status==='ready'?'Start module 2':available?'Available':'Under review';
-  const b=btn(rail,testName(id)+' · '+state,()=>openTest(id,d));b.disabled=!d&&!available
+  const open=()=>openTest(id,d);
+  const b=btn(rail,testName(id)+(d?.status==='done'?' ✓':''),open);
+  const line=add(c,'div','','row'),summary=add(line,'div','','sat-summary');
+  add(summary,'strong',testName(id)+' · '+(2*count(id))+' questions · '+(seconds(id)/30)+' min');
+  add(summary,'small','2 modules · '+count(id)+' questions and '+seconds(id)/60+' min each');
+  const pick=btn(line,state,open);
+  b.disabled=pick.disabled=!d&&!available;
+  pick.setAttribute('aria-label',testName(id)+' · '+state);
  }
  if(!data.some(d=>d.test[0]===subjectId)&&!ids.some(n=>tests[subjectId+n]?.enabled))add(c,'p','Your team is reviewing these tests. Timed attempts will become available once review is complete.','warn');
- for(const d of data.filter(d=>d.test[0]===subjectId)){
-  const box=card();add(box,'h2',testName(d.test));btn(box,d.status==='done'?'Review results · '+score(d):'Continue',()=>openTest(d.test,d))
- }
+
 }
 async function openTest(id,d){
  reset();if(d?.status==='done')return results(d);

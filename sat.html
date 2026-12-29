@@ -1,6 +1,17 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SAT Practice | A+ Skills</title>
-<link rel="stylesheet" href="sat.css?v=90"></head>
+<link rel="stylesheet" href="sat.css?v=90"><style>
+.sat-group{margin-top:18px}
+.sat-group h3{margin:0 0 9px;font-size:17px;color:#245478}
+.sat-modules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.sat-modules button{text-align:left;padding:15px;white-space:normal}
+.sat-modules small,.sat-summary small{display:block;font-weight:400;color:inherit;margin-top:5px}
+.sat-group p{margin:10px 0 0}
+.sat-list .row{border-top:1px solid #d9e5f0;padding-top:14px;margin:14px 0 0}
+.sat-list .row button{min-width:124px;white-space:normal}
+.sat-summary{min-width:0}
+@media(max-width:760px){.sat-modules{grid-template-columns:1fr}.sat-list .row button{width:100%}}
+</style></head>
 <body><header><img src="logo.png" alt="A+ Skills"><strong>SAT Practice</strong><a id="back" href="index.html">Back to portal</a><button id="logout">Log out</button></header>
 <main><aside id="rail" hidden></aside><section><div id="notice" role="status">Checking access…</div><div id="view"></div></section></main>
-<script type="module" src="sat.js?v=90"></script></body></html>
+<script type="module" src="sat.js?v=94"></script></body></html>
