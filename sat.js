@@ -1,6 +1,6 @@
 import {auth,db,onAuthStateChanged,principal,signOut} from './firebase-session.js?v=82';
-import {getDocFromServer,getDocsFromServer,doc,collection,query,where,writeBatch,serverTimestamp,updateDoc,setDoc,onSnapshot} from 'https://www.gstatic.com/firebasejs/12.4.0/firebase-firestore.js';
-import {checkBank,count,seconds,ids,testName,subject,labels,time,estimate} from './sat-core.js?v=88';
+import {getDocFromServer,getDocsFromServer,doc,collection,query,where,serverTimestamp,updateDoc,setDoc,onSnapshot} from 'https://www.gstatic.com/firebasejs/12.4.0/firebase-firestore.js';
+import {count,seconds,ids,testName,subject,labels,time,estimate} from './sat-core.js?v=88';
 const $=id=>document.getElementById(id),view=$('view'),rail=$('rail'),params=new URLSearchParams(location.search);
 const sid=params.get('student'),library=params.has('staff'),subjectId=params.get('subject')==='M'?'M':'R';
 const mk=(tag,txt='',cls='')=>{const el=document.createElement(tag);el.className=cls;el.textContent=txt;return el};
@@ -38,49 +38,8 @@ function report(rows,name){
   cells.forEach(x=>add(row,'td',x))
  }
 }
-async function importBank(files){
- if(!admin||!files.length)return;
- if(!confirm('Import the selected section files into Firestore? Published sections will be skipped.'))return;
- let imported=0,position=0;
- for(const f of files){
-  position++;
-  const bank=JSON.parse(await f.text()),issues=checkBank(bank),{id,parts}=bank;
-  if(tests[id]?.enabled)continue;
-  if(parts.some(part=>part.some(q=>JSON.stringify(q).length>1000000)))throw Error('Oversized question in '+id);
-  const current=await get('satCatalog',id);
-  if(current.data()?.enabled)continue;
-  await setDoc(doc(db,'satCatalog',id),{id,issues:Math.max(1,issues),enabled:false,importing:true});
-  note('Importing '+position+' of '+files.length+' · '+title(id)+'…');
-  for(let p=0;p<3;p++){
-   const batch=writeBatch(db);
-   parts[p].forEach(({key,...data},i)=>batch.set(doc(db,'satBank',id,'parts',String(p),'items',String(i)),{i,json:JSON.stringify(data)}));
-   await batch.commit()
-  }
-  const batch=writeBatch(db),info={id,issues,enabled:false};
-  batch.set(doc(db,'satKeys',id),{keys:JSON.stringify(parts.map(l=>l.map(q=>q.key)))});
-  batch.set(doc(db,'satCatalog',id),info);await batch.commit();tests[id]=info;imported++
- }
- staffHome();note('Imported '+imported+' sections · '+(files.length-imported)+' skipped. Review the content before enabling timed practice.')
-}
 function staffHome(){
  reset();const c=card();add(c,'h1','SAT Practice Test Content');add(c,'p','Untimed staff preview · choose any module to review questions and reveal answers.');
- const actions=add(c,'div','','nav');
- btn(actions,'Student results',async()=>{
-  const data=await list(collection(db,'satRuns'));
-  const names=[...new Set(data.map(d=>d.uid))];reset();const box=card();add(box,'h2','Students with attempts');
-  btn(box,'Back to content',staffHome);
-  if(!names.length)add(box,'p','No attempts yet.');
-  for(const id of names){
-   const name=data.find(d=>d.uid===id&&d.studentName)?.studentName||id;
-   btn(add(box,'p'),name,()=>{report(data.filter(d=>d.uid===id),name);btn(view,'Back to content',staffHome)})
-  }
- });
- if(admin){
-  const panel=add(c,'details');add(panel,'summary','Import private question files');
-  add(panel,'p','Select the JSON files inside private-bank. Keep these off GitHub. Published sections are skipped.');
-  const input=add(panel,'input');input.type='file';input.multiple=true;input.accept='.json';
-  btn(panel,'Import files',async b=>{b.disabled=true;try{await importBank([...input.files])}finally{b.disabled=false}})
- }
  for(const n of ids){
   const box=card();add(box,'h2',testName('R'+n));
   for(const s of ['R','M']){

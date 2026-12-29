@@ -7,3 +7,43 @@
 .enlarged .option img{max-width:calc(100% - 48px)}
 .bar button{font-size:14px;padding:7px 10px}
 @media(max-width:600px){.bar{gap:6px}.bar strong{width:100%}.enlarged .split>div{min-width:540px}}
+
+/* Shared practice and homework controls */
+header a,.card a,.row a{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;max-width:100%;padding:9px 13px;border:1px solid #adc9dd;border-radius:8px;font:650 1rem/1.35 system-ui,sans-serif;text-decoration:none;background:#edf7ff;color:#153661;text-align:center}
+header a:hover,.card a:hover,.row a:hover,header button:hover:not(:disabled){background:#09679a;color:white;border-color:#80d0ff}
+header a,header #logout{min-height:44px;font-size:16px}
+.hw .option{font-weight:500;white-space:normal;overflow-wrap:anywhere;line-height:1.55}
+.hw .option span:first-child{font-weight:750}
+.hw .option.solution{color:#124934;background:#def5e8}
+.hw .option.selected:not(.solution):disabled{color:white;background:#145e96}
+.hw .option.selected:hover:not(:disabled){background:#14466b}
+.hw .split>div{min-width:min(100%,310px)}
+.hw .passage{white-space:pre-line;font:1.16rem/1.72 Georgia,serif;padding:20px;background:#f5f8fc;border-radius:10px;border-left:4px solid #6395bb;overflow-wrap:anywhere}
+.hw .passage table{white-space:normal;font-family:system-ui;background:white;margin:12px 0}
+.hw td,.hw th{white-space:normal;overflow-wrap:anywhere}
+.hw .passage svg{display:block;background:white;width:100%;max-width:440px;margin:10px auto}
+.hw .topic{font-size:14px;color:#235e85;font-weight:700;letter-spacing:.03em}
+.hw .tip{border-radius:10px;padding:13px;background:#e3f6ee;color:#14523f;margin:12px 0}
+.hw .bar{z-index:2}
+.hw .nav button.correct:not(.selected){background:#e0f6ec;color:#175e44}
+.hw .nav button.wrong:not(.selected){background:#ffe4df;color:#8e3121}
+.hw .row{margin-top:12px}
+.hw select{white-space:normal}
+.hw .meter{width:100%;height:9px;accent-color:#127563}
+.hw .pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px}
+.hw .pair button{text-align:left;padding:16px}
+.hw button small{display:block;color:inherit;font-weight:400;margin-top:5px}
+.hw .question{font-size:1.08rem;font-weight:650;line-height:1.55}
+.hw label{display:block;font-weight:650}
+.hw input{display:block;width:100%;margin:10px 0}
+.hw .railTopic{border:0;background:none;font-weight:550}
+.hw #notice{position:relative}
+@media(max-width:600px){header strong{order:-1;flex-basis:100%}header img{margin-right:auto}header a,header #logout{font-size:14px;padding:7px 9px}.hw .passage{padding:14px}.hw .bar{position:static}.hw .row{gap:8px}.hw .nav button{min-width:34px}}
+.hw .diagram svg{display:block;margin:auto;max-width:330px;width:100%;font-size:17px}
+.hw .diagram text{stroke:none;fill:#16364f}
+.hw .nav{margin-top:12px}
+.hw .option div{min-width:0}
+.hw .option:not(:disabled).selected{background:#d8edff;color:#153661}
+.hw .option:not(:disabled).selected:hover{background:#b9dcff}
+.hw .passage mark{background:#ffedac;color:#183553}
+.hw .tip strong{display:block;margin-bottom:5px}
