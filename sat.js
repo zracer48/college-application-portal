@@ -28,14 +28,27 @@ function title(id){return subject(id)+' · '+testName(id)}
 async function sessions(user){return list(query(collection(db,'satRuns'),where('uid','==',user)))}
 function score(d){return estimate(d.test,d.one.correct+d.two.correct)}
 function report(rows,name){
- reset();const c=card();add(c,'h1',name);add(c,'p','SAT practice results · times shown in minutes and seconds. Estimates use the supplied conversion chart.','muted');
- if(!rows.length)return add(c,'p','No practice tests started yet.');
- const table=add(add(c,'div','','scroll'),'table'),tr=add(table,'tr');
- for(const x of ['Section','Test','Status','Module 1','Time','Module 2','Time','Blank','Estimate','Finished'])add(tr,'th',x);
- for(const d of rows.sort((a,b)=>a.test.localeCompare(b.test))){
-  const row=add(table,'tr'),done=d.status==='done',n=count(d.test);
-  const cells=[subject(d.test),testName(d.test),({live:'In progress',ready:'Awaiting module 2',sent:'Scoring',done:'Complete'})[d.status],done?d.one.correct+'/'+n:'—',d.firstSeconds!=null?time(d.firstSeconds):'—',done?d.two.correct+'/'+n+(d.part===2?' · Harder':' · Easier'):'—',done?time(d.secondSeconds):'—',done?d.one.blank+d.two.blank:'—',done?score(d):'—',done?new Date(d.completed).toLocaleDateString():'—'];
-  cells.forEach(x=>add(row,'td',x))
+ reset();
+ const byTest=new Map(rows.map(d=>[d.test,d]));
+ const head=card();add(head,'h1',name+' · SAT practice results');
+ add(head,'p','Select a completed section to review both modules. Times are in minutes and seconds. Scores are estimates.','muted');
+ for(const n of ids){
+  const box=card();add(box,'h2',testName('R'+n));
+  const pair=add(box,'div','','sat-pair');
+  for(const key of ['R','M']){
+   const id=key+n,d=byTest.get(id),done=d?.status==='done';
+   const b=btn(pair,subject(id),()=>results(d,()=>report(rows,name)));
+   b.disabled=!done;
+   const state=!d?(tests[id]?.enabled?'Not started':'Unavailable'):({live:'In progress · Module '+(d.part===0?1:2),sent:'Scoring',ready:'Awaiting module 2',done:'Complete'})[d.status]||'In progress';
+   add(b,'small',state);
+   if(done){
+    add(b,'small','Estimated score · '+score(d));
+    for(const [label,res,secs] of [['Module 1',d.one,d.firstSeconds],[labels[d.part],d.two,d.secondSeconds]]){
+     add(b,'small',label+' · '+res.correct+'/'+count(id)+' correct · '+(secs==null?'—':time(secs)));
+    }
+    add(b,'small',(d.one.blank+d.two.blank)+' blank · '+new Date(d.completed).toLocaleDateString());
+   }
+  }
  }
 }
 function staffHome(){
@@ -116,13 +129,13 @@ function waiting(id){
  reset();const c=card();add(c,'h1',title(id));add(c,'p','Time is locked. Waiting for scoring. This can take a minute or two. You may return later.');btn(c,'Back to tests',menu);
  watch=onSnapshot(runRef(id),snap=>{if(snap.metadata.fromCache||snap.metadata.hasPendingWrites)return;const d=snap.data();if(['ready','done'].includes(d?.status))openTest(id,d).catch(fail)},fail)
 }
-function results(d){
- reset();const c=card();btn(c,'← All tests',menu);add(c,'h1',title(d.test));
+function results(d,backToList=menu){
+ reset();const c=card();btn(c,'← All tests',backToList);add(c,'h1',title(d.test));
  add(c,'h2','Estimated range · '+score(d));add(c,'p','Practice estimate only. Your correct percentage was mapped to the supplied score table. This is not an official SAT score.','muted');
  for(const [res,p,secs,ans] of [[d.one,0,d.firstSeconds,d.first],[d.two,d.part,d.secondSeconds,d.second]]){
   add(c,'h3',labels[p]);add(c,'p',res.correct+' correct · '+(ans.length-res.correct-res.blank)+' wrong · '+res.blank+' blank · '+time(secs));
   btn(c,'Review module '+(p?2:1),async()=>{
-   const qs=await questions(d.test,p);reset();btn(view,'← Results',()=>results(d));renderQuestions(d.test,p,qs,ans,res,false)
+   const qs=await questions(d.test,p);reset();btn(view,'← Results',()=>results(d,backToList));renderQuestions(d.test,p,qs,ans,res,false)
   })
  }
 }
@@ -270,7 +283,15 @@ onAuthStateChanged(auth,async user=>{
    if(!['staff','admin'].includes(access?.role))throw Error('Staff access required.');
    admin=access.role==='admin';$('back').href='staff.html';$('back').textContent='Staff dashboard';
    if(sid){
-    const [student,rows]=await Promise.all([get('planningStudents',sid),sessions(sid)]);
+    const link=document.createElement('a');
+    const target=new URL('application/index.html',location.href);
+    target.searchParams.set('student',sid);
+    if(params.get('section'))target.searchParams.set('section',params.get('section'));
+    link.href=target.href;link.textContent='Back to student';link.id='studentBack';
+    $('back').before(link);
+   };
+   if(sid){
+    const [student,rows]=await Promise.all([get('planningStudents',sid),sessions(sid),catalog()]);
     return report(rows,student.data()?.name||sid)
    }
    await catalog();staffHome()

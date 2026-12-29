@@ -192,7 +192,15 @@ onAuthStateChanged(auth,async user=>{
   if(staff){
    const access=await principal(user);
    if(!['staff','admin'].includes(access?.role))throw Error('Staff access required.');
-   $('back').href='staff.html';$('back').textContent='Staff dashboard'
+   $('back').href='staff.html';$('back').textContent='Staff dashboard';
+   if(sid){
+    const link=document.createElement('a');
+    const target=new URL('application/index.html',location.href);
+    target.searchParams.set('student',sid);
+    if(params.get('section'))target.searchParams.set('section',params.get('section'));
+    link.href=target.href;link.textContent='Back to student';link.id='studentBack';
+    $('back').before(link);
+   }
   }else if(!await read('students',uid))throw Error('Student access required.');
   await home()
  }catch(e){fail(e)}

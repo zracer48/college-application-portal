@@ -11,7 +11,11 @@
 .sat-list .row button{min-width:124px;white-space:normal}
 .sat-summary{min-width:0}
 @media(max-width:760px){.sat-modules{grid-template-columns:1fr}.sat-list .row button{width:100%}}
+.sat-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.sat-pair button{text-align:left;white-space:normal;padding:16px;min-width:0}
+.sat-pair button small{display:block;color:inherit;font-weight:400;margin-top:6px;line-height:1.45}
+.sat-pair button:disabled{background:#f5f8fc;color:#52697e;border-color:#dae4ed;opacity:1}
 </style></head>
 <body><header><img src="logo.png" alt="A+ Skills"><strong>SAT Practice</strong><a id="back" href="index.html">Back to portal</a><button id="logout">Log out</button></header>
 <main><aside id="rail" hidden></aside><section><div id="notice" role="status">Checking access…</div><div id="view"></div></section></main>
-<script type="module" src="sat.js?v=94"></script></body></html>
+<script type="module" src="sat.js?v=95"></script></body></html>
