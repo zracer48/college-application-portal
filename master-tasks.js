@@ -25,7 +25,7 @@ function summary(student,result){
  // Group inside one student's record using the same identity as StaffWorkflow.complete.
  const groups=new Map();
  for(const task of workflow.snapshot().active){
-  const key=JSON.stringify([task.student,task.college,task.assignment].map(x=>String(x??'').trim().toLowerCase()));
+  const key=task.reference?.startsWith('staffManual/')?task.reference:JSON.stringify([task.student,task.college,task.assignment].map(x=>String(x??'').trim().toLowerCase()));
   if(!groups.has(key))groups.set(key,{student,revision:result.revision,t:{...task},owners:[],notes:[]});
   const group=groups.get(key);
   group.owners.push(task.center);
@@ -67,7 +67,7 @@ function drawMaster(){
   const {student,t,index}=entry,tr=body.insertRow();
   const owner=entry.owners?.length===2?'Addam & Elena':t.center[0].toUpperCase()+t.center.slice(1);
   for(const label of [owner,student.name,t.college,t.category,t.date,t.assignment,t.notes])tr.insertCell().textContent=label||'—';
-  const manual=TaskTools.manual([t.college,t.category,t.date,t.assignment,t.notes,t.reference]);
+  const manual=t.reference?.startsWith("staffManual/")||TaskTools.manual([t.college,t.category,t.date,t.assignment,t.notes,t.reference]);
   const button=make('button',manual?'Remove task':'Open reference');
   button.onclick=()=>{
    if(manual)return finish(entry,true);
@@ -105,7 +105,8 @@ async function finish(entry,remove=false){
     if(row&&TaskTools.matches(t,row))done=TaskTools.removeManual(d,r.family,null,t.center,row);
    }else{
     const live=staff.snapshot().active.find(x=>x.id===t.id);
-    if(live)done=TaskTools.removeManual(d,r.family,live);
+    if(live?.reference?.startsWith('staffManual/')&&r.extraTasks?.[live.reference]){delete r.extraTasks[live.reference];done=true}
+    else if(live)done=TaskTools.removeManual(d,r.family,live);
    }
    if(done){
     r.familyBaseline={student:d.student,parent:d.parent};
@@ -114,6 +115,7 @@ async function finish(entry,remove=false){
   }else if(index==null){
    const live=staff.snapshot().active.find(x=>x.id===t.id);
    if(live)done=TaskTools.complete(d,history,staff,live);
+   if(done&&live.reference?.startsWith('staffManual/'))delete r.extraTasks[live.reference];
   }
   if(!done)throw Error('This task changed. Refresh before continuing.');
   r.staff=staff.exportState();r.familyBaseline={student:d.student,parent:d.parent};

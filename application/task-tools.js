@@ -70,7 +70,7 @@ window.TaskTools=(()=>{
   if(r.familyBaseline)family.update(r.familyBaseline,d,name,today);
   r.family=family.snapshot();
   if(r.notifications?.cursors)r.notifications.cursors.family=r.family.outbox.length;
-  const sources={profile:r.profileStaff||{}};
+  const sources={extra:r.extraTasks||{},profile:r.profileStaff||{}};
   for(const k of ['exam','college','common','uc','tracker','family'])sources[k]=r[k]?.tasks||{};
   staff.reconcile(sources,AuditWorkflow.completedColleges(d.trackers));
   return staff;

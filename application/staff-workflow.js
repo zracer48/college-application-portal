@@ -1,5 +1,5 @@
 (function(root){'use strict';
-const copy=x=>JSON.parse(JSON.stringify(x)),norm=x=>String(x??'').trim().toLowerCase(),key=t=>JSON.stringify([t.student,t.college,t.assignment].map(norm));
+const copy=x=>JSON.parse(JSON.stringify(x)),norm=x=>String(x??'').trim().toLowerCase(),key=t=>t.reference?.startsWith('staffManual/')?t.reference:JSON.stringify([t.student,t.college,t.assignment].map(norm));
 function create(){const active=new Map(),history=[],suppressed=new Map();
 function reconcile(sources,closedColleges=[]){const closed=new Set(closedColleges.map(norm));// Family contributions use array positions. Remap completed fingerprints when removal shifts a position.
 const priorFamily=new Set([...suppressed].filter(([k])=>k.startsWith('family:')).map(([,v])=>v));
