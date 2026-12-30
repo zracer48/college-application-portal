@@ -1,1 +1,23 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A+ Skills | Staff Dashboard</title><link rel="stylesheet" href="styles.css?v=82"><link rel="stylesheet" href="portal-polish.css?v=82"></head><body><header><div class="header-inner"><a class="brand" href="index.html"><img src="logo.png" alt="A+ Skills Tutoring"></a><div class="header-title">College Application Program <small>Staff Dashboard</small></div><button class="header-button" id="logoutButton">Log Out</button></div></header><main><a class="action-link" id="masterLink" hidden style="margin-bottom:22px" href="master-tasks.html">Master Central Task Center →</a><a href="sat.html?staff=1" id="satLibrary" class="action-link" style="margin-bottom:22px" hidden>SAT Practice Test Content →</a><a href="homework.html?staff=1" id="hwLibrary" class="action-link" style="margin-bottom:22px" hidden>SAT Homework Content →</a><a class="action-link" href="act.html?staff=1" id="actLibrary" style="margin-bottom:22px" hidden>ACT Practice Test Content →</a><a class="action-link" href="act-hw.html?staff=1" id="actHW" style="margin-bottom:22px" hidden>ACT Homework Content →</a><a id="bankContent" class="action-link" href="bank.html?staff=1&subject=M" style="margin-bottom:22px" hidden>Master Question Bank Content →</a><style>#bankContent[hidden],#actLibrary[hidden],#actHW[hidden],#hwLibrary[hidden],#satLibrary[hidden],#masterLink[hidden]{display:none}</style><section class="card"><h1>Select a student</h1><p id="status" role="status">Checking staff access…</p><div class="student-search"><label for="studentSearch">Search students</label><input id="studentSearch" type="search" placeholder="Name or graduation year" disabled></div><div id="students"></div></section></main><script type="module" src="staff.js?v=97"></script></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A+ Skills | Staff Dashboard</title><link rel="stylesheet" href="styles.css?v=82"><link rel="stylesheet" href="portal-polish.css?v=82"><style>
+body>header{position:sticky;top:0;z-index:2000}
+.tools{max-width:1180px;margin:auto;display:grid;grid-template-columns:1fr 1fr 1fr 1.6fr;grid-template-rows:repeat(2,auto);grid-auto-flow:column;gap:9px 12px}
+.tools:has(a:not([hidden])){margin-top:12px}
+.tools [hidden]{display:none}
+.tools a{margin:0;padding:9px 10px;font-size:16px;line-height:1.25;text-align:center;background:#f1f8ff;color:#093d65;border:2px solid #032a4a;box-shadow:none}
+.tools #masterLink{grid-row:span 2;background:#b9eaff;font-size:18px}
+.tools a:hover,.tools #masterLink:hover{background:#fff;color:#052f52}
+.tools a:focus-visible{outline:3px solid #ffd56b;outline-offset:1px}
+@media(max-width:900px),(max-height:600px){
+.tools{display:flex;overflow-x:auto;padding:5px 3px;scrollbar-color:#9cdefb #053758}
+.tools a,.tools #masterLink{flex:none;white-space:nowrap;font-size:15px;min-height:44px}
+}
+@media(max-height:500px){header .header-inner{min-height:0}header .brand img{max-height:38px}header .header-title{display:none}}
+</style></head><body><header><div class="header-inner"><a class="brand" href="index.html"><img src="logo.png" alt="A+ Skills Tutoring"></a><div class="header-title">College Application Program <small>Staff Dashboard</small></div><button class="header-button" id="logoutButton">Log Out</button></div><nav aria-label="Staff tools" class="tools">
+<a id="masterLink" class="action-link" hidden href="master-tasks.html">Master Central Task Center</a>
+<a id="satLibrary" class="action-link" hidden href="sat.html?staff=1">SAT Practice Tests</a>
+<a id="hwLibrary" class="action-link" hidden href="homework.html?staff=1">SAT Homework</a>
+<a id="actLibrary" class="action-link" hidden href="act.html?staff=1">ACT Practice Tests</a>
+<a id="actHW" class="action-link" hidden href="act-hw.html?staff=1">ACT Homework</a>
+<a id="bankContent" class="action-link" hidden href="bank.html?staff=1&amp;subject=M">Master Question Bank · Math</a>
+<a id="bankReading" class="action-link" hidden href="bank.html?staff=1&amp;subject=R">Master Question Bank · English &amp; Reading</a>
+</nav></header><main><section class="card"><h1>Select a student</h1><p id="status" role="status">Checking staff access…</p><div class="student-search"><label for="studentSearch">Search students</label><input id="studentSearch" type="search" placeholder="Name or graduation year" disabled></div><div id="students"></div></section></main><script type="module" src="staff.js?v=100"></script></body></html>
