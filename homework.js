@@ -1,3 +1,5 @@
+import * as Study from './study.js?v=97';
+let assignedItems=new Set(),jump=new URLSearchParams(location.search).get('item');
 import {auth,db,onAuthStateChanged,principal,signOut} from './firebase-session.js?v=82';
 import {getDocFromServer,getDocsFromServer,doc,collection,query,where,serverTimestamp,setDoc,onSnapshot} from 'https://www.gstatic.com/firebasejs/12.4.0/firebase-firestore.js';
 const $=id=>document.getElementById(id),view=$('view'),rail=$('rail'),params=new URLSearchParams(location.search);
@@ -32,7 +34,7 @@ async function getSet(id){
  return sets[id]={title:d.title,items:JSON.parse(d.json)}
 }
 async function home(){
- reset();const gen=serial;note('Loading homework…');
+ reset();const gen=serial;note('Loading homework…');if(sid||!staff)assignedItems=await Study.assigned(sid||uid);
  if(sid){
   const [student,...data]=await Promise.all([read('planningStudents',sid),...ids.map(id=>read('homeworkRuns',sid+'_'+id))]);
   if(gen!==serial)return;
@@ -51,7 +53,7 @@ async function home(){
    const c=card();add(c,'h2','Session '+n+' · '+due(n));const pair=add(c,'div','','pair');
    for(const id of ['R'+n,'M'+n]){
     const d=rows[id],b=button(pair,'SAT '+label(id),()=>openSet(id));
-    if(sid){b.disabled=d?.status!=='done';add(b,'small',!d?'Not started':d.status==='draft'?'In progress':state(d)+(d.completed?' · '+new Date(d.completed).toLocaleDateString():''))}
+    if(sid){Study.tag(b,sid,'homework-'+id,assignedItems,d?.status!=='done');b.disabled=d?.status!=='done';add(b,'small',!d?'Not started':d.status==='draft'?'In progress':state(d)+(d.completed?' · '+new Date(d.completed).toLocaleDateString():''))}
     else add(b,'small','Preview questions →');
    }
   }
@@ -69,7 +71,7 @@ async function home(){
  const p=card();add(p,'h2',done+' of 7 sessions complete');const meter=add(p,'progress','','meter');meter.max=7;meter.value=done;
  for(const n of sessions){
   const id=subject+n,d=rows[id];const line=add(p,'div','','row');add(line,'strong','Session '+n+' · '+due(n));
-  button(line,d?.status==='done'?'Review · '+state(d):state(d),()=>openSet(id))
+  Study.tag(button(line,d?.status==='done'?'Review · '+state(d):state(d),()=>openSet(id)),null,'homework-'+id,assignedItems);if(jump===id){jump=null;return openSet(id)}
  }
 }
 async function openSet(id){
@@ -101,7 +103,7 @@ function summary(id,set,d){
  add(c,'h1',(sid?userName+' · ':'')+title(id));
  add(c,'h2',d.correct+' / '+d.marks.length+' correct · '+pct(d.correct,d.marks.length));
  add(c,'p',d.marks.filter(x=>x==='wrong').length+' incorrect · '+d.marks.filter(x=>x==='blank').length+' blank · '+new Date(d.completed).toLocaleDateString());
- const review=i=>questions(id,set,d,JSON.parse(d.guide),i);
+ if(d.elapsed!=null)add(c,'p','Time spent · '+Study.duration(d.elapsed));const review=i=>questions(id,set,d,JSON.parse(d.guide),i);
  for(const t of new Set(set.items.map(q=>q.topic))){
   const indices=set.items.map((q,i)=>q.topic===t?i:-1).filter(i=>i>=0),a=indices.filter(i=>d.marks[i]==='correct').length;
   const line=add(c,'div','','row');add(line,'strong',t);
@@ -141,12 +143,17 @@ function sketch(root,q){
 function questions(id,set,d,guide,initial=0){
  reset();const gen=serial,items=set.items,review=!!guide;
  const ans=d?JSON.parse(d.answers):items.map(()=>''),marks=d?.marks;
- let i=initial,reveal=false,rev=d?.rev??0,job=Promise.resolve(),timer,dirty=false,locked=false;
+ const marks97=Study.tools(d?.tools,items.length);
+ let elapsed=d?.elapsed||0,last=performance.now();
+ function spent(){const now=performance.now();if(!document.hidden)elapsed+=now-last;last=now;return Math.round(elapsed)}
+ const visible=()=>{if(gen===serial){if(document.hidden)elapsed+=performance.now()-last;last=performance.now()}};
+ if(!review){document.addEventListener('visibilitychange',visible);watch=()=>document.removeEventListener('visibilitychange',visible)}
+ let i=review?initial:Math.min(items.length-1,d?.pos||0),reveal=false,rev=d?.rev??0,job=Promise.resolve(),timer,dirty=false,locked=false;
  const c=card(),bar=add(c,'div','','bar row');
  button(bar,marks?'← Results':staff?'← Content':'← Save & exit',async()=>{
   if(review)return marks?summary(id,set,d):home();
   if(locked)return;
-  freeze(true);await save(false);if(gen!==serial)return;
+  dirty=true;freeze(true);await save(false);if(gen!==serial)return;
   if(!dirty)return home();freeze(false)
  });
  add(bar,'strong',title(id));
@@ -172,11 +179,11 @@ function questions(id,set,d,guide,initial=0){
   clearTimeout(timer);
   job=job.then(async()=>{
    if(gen!==serial||(!dirty&&!send))return;
-   const answers=JSON.stringify(ans),v=rev+1;
+   const answers=JSON.stringify(ans),tools=marks97.pack(),v=rev+1;
    status.textContent=send?'Submitting…':'Saving…';
    try{
-    await setDoc(ref('homeworkRuns',uid+'_'+id),{uid,setId:id,answers,status:send?'sent':'draft',rev:v,changed:serverTimestamp(),version:1});
-    if(gen!==serial)return;rev=v;dirty=answers!==JSON.stringify(ans);
+    await setDoc(ref('homeworkRuns',uid+'_'+id),{uid,setId:id,answers,tools,pos:i,elapsed:spent(),status:send?'sent':'draft',rev:v,changed:serverTimestamp(),version:1});
+    if(gen!==serial)return;rev=v;dirty=answers!==JSON.stringify(ans)||tools!==marks97.pack();
     status.textContent=dirty?'Saving…':'Saved';note();if(send)waiting(id)
    }catch(e){
     if(gen!==serial)return;dirty=true;status.textContent='Unsaved';
@@ -195,18 +202,19 @@ function questions(id,set,d,guide,initial=0){
   nav.replaceChildren();topics.value=items[i].topic;
   items.forEach((q,k)=>{
    const m=marks?.[k],b=button(nav,String(k+1)+(m?({correct:' ✓',wrong:' ×',blank:' –'})[m]:''),()=>move(k),(k===i?'selected ':'')+(m||(ans[k]?'answered':'')));
-   b.setAttribute('aria-label','Question '+(k+1)+' · '+(m||(ans[k]?'answered':'blank')));if(i===k)b.setAttribute('aria-current','step')
+   b.setAttribute('aria-label','Question '+(k+1)+' · '+(m||(ans[k]?'answered':'blank')));marks97.nav(b,k,m);if(i===k)b.setAttribute('aria-current','step')
   })
  }
  function draw(){
   const q=items[i];navigation();prev.disabled=i===0;next.disabled=i===items.length-1;body.replaceChildren();
   add(body,'p',q.topic+' · Question '+(i+1)+' of '+items.length,'topic');
+  if(!review||marks)marks97.flags(body,i,review?null:()=>{edit(ans[i]);draw()});
   if(marks)add(body,'p','Response: '+(ans[i]||'Blank')+' · '+marks[i],marks[i]==='correct'?'good':'warn');
   const split=add(body,'div','','split');const left=add(split,'div');sketch(left,q);passage(left,q.text);const right=add(split,'div');
   if(q.stem)add(right,'p',q.stem,'question');
   if(q.choices.length)q.choices.forEach((v,j)=>{
    const letter='ABCD'[j],b=button(right,'',()=>{edit(ans[i]===letter?'':letter);draw()},'option'+(ans[i]===letter?' selected':'')+(reveal&&guide[i][0]===letter?' solution':''));
-   b.disabled=review;b.setAttribute('aria-pressed',String(ans[i]===letter));add(b,'span',letter);add(b,'div',v)
+   b.disabled=review;b.setAttribute('aria-pressed',String(ans[i]===letter));add(b,'span',letter);add(b,'div',v);if(!review||marks)marks97.strike(b,i,j,review?null:()=>{edit(ans[i]);draw()})
   });
   else if(review)add(right,'p','Student-produced response','muted');
   else{

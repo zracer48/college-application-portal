@@ -1,0 +1,15 @@
+.assignBox{display:flex;flex-direction:column;gap:6px;min-width:0}.assignBox>button:first-child{flex:auto;width:100%}.assignBox .assignAction,.hw .pair .assignAction{font-size:14px;text-align:center;padding:9px;background:#174c78;color:white}.assignBox .assignAction[aria-pressed=true]{background:#fff2e2;color:#833d12;border-color:#d9a569}
+.hwMark,button .hwMark{display:block;color:inherit;font-weight:bold}
+.flagBar,.choiceWrap{display:flex;gap:7px;align-items:center}.flagBar{flex-wrap:wrap;margin:8px 0 14px}.flagBar:empty{display:none}.flagBar>*{font-size:14px;padding:7px 10px;border-radius:7px}.choiceWrap>.option{flex:1;min-width:0;margin:4px 0}.choiceWrap .strike{padding:6px;font-size:13px}.choiceWrap .eliminated,.eliminated{position:relative;text-decoration:line-through;opacity:.66}.eliminated:after{content:"";position:absolute;inset:50% 2% auto;height:3px;background:#b52a33;pointer-events:none}
+.nav button[data-result=correct]{background:#c3efd4!important;color:#104c30!important}
+.nav button[data-result=wrong]{background:#ffcaca!important;color:#841f26!important}
+.nav button[data-result=blank]{background:#ffe1a0!important;color:#723802!important}
+.nav button[data-result=T],.flagBar [data-flag=T][aria-pressed=true]{background:#ffd08c!important;color:#663503!important}
+.nav button[data-result=K],.flagBar [data-flag=K][aria-pressed=true]{background:#dcc8ff!important;color:#49267c!important}
+.nav .selected{outline:2px solid #174c78;outline-offset:1px}
+.studyList{display:grid;gap:12px}.studyList>a{justify-content:space-between;text-align:left;white-space:normal}
+.studyList .row{padding:12px 0;border-bottom:1px solid #dfebf6}.studyList .row>button{flex:1;text-align:left}
+#rail h3{font-size:15px;margin:14px 0 6px}#rail button{white-space:normal}
+@media(max-width:600px){.hw main:has(.studyList){flex-direction:column-reverse}.hw main:has(.studyList)>*{width:100%}.choiceWrap .strike{font-size:12px}}
+.studyList .row .assignBox{flex:1;text-align:left}.studyList .row .assignBox>button:first-child{text-align:left}
+@media(max-width:850px){.hw main:has(.studyList){display:flex;flex-direction:column-reverse}.hw main:has(.studyList)>*{width:100%}}

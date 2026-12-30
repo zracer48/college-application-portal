@@ -1,3 +1,5 @@
+import * as Study from './study.js?v=97';
+let assignedItems=new Set(),jump=new URLSearchParams(location.search).get('item');
 import {auth,db,onAuthStateChanged,principal,signOut} from './firebase-session.js?v=82';
 import {getDocFromServer,getDocsFromServer,doc,collection,query,where,serverTimestamp,setDoc,onSnapshot} from 'https://www.gstatic.com/firebasejs/12.4.0/firebase-firestore.js';
 const $=id=>document.getElementById(id),view=$('view'),rail=$('rail'),params=new URLSearchParams(location.search);
@@ -39,7 +41,7 @@ function clock(ms){const s=Math.ceil(ms/1000);return Math.floor(s/60)+':'+String
 async function home(){
  
  reset();const gen=serial;note('Loading practice tests…');
- rows={};
+ if(sid||!staff)assignedItems=await Study.assigned(sid||uid);rows={};
  if(sid||!staff){
   const docs= sid?await Promise.all(Object.keys(layout).map(id=>read('actRuns',sid+'_'+id))):
    (await getDocsFromServer(query(collection(db,'actRuns'),where('uid','==',uid)))).docs.map(x=>x.data());
@@ -49,7 +51,7 @@ async function home(){
  if(gen!==serial)return;note();
  const c=card();
  add(c,'h1',sid?userName+' · ACT results':staff?'ACT Practice Test Content':'ACT '+sections[subject]+' Practice Tests');
- add(c,'p',sid?'Select a graded section to review answers. Time is shown in minutes and seconds.':staff?'Untimed staff preview · choose a section to browse and toggle the proposed answers.':'One timed attempt per section. The timer continues if you leave. Return here for your results.');
+ add(c,'p',sid?'Select a graded section to review answers. Time is shown in minutes and seconds.':staff?'Untimed staff preview · choose a section to browse and toggle the proposed answers.':'One attempt per section. Choose timed or untimed. Use Pause & exit before leaving. Return here for your results.');
  if(!staff){
   const row=add(c,'div','','row');
   for(const k in sections)if(k!==subject)add(row,'a','Go to '+sections[k]).href='act.html?subject='+k;
@@ -62,12 +64,12 @@ async function home(){
   const line=add(box,'div','',staff?'pair':'row');
   for(const k of staff?Object.keys(sections):[subject]){
    const id=k+i,d=rows[id],n=layout[id].qs.length;
-   const state=d?.status==='done'?result(d)+' · '+new Date(d.completed).toLocaleDateString():d?.status==='sent'?'Grading…':d?sid?'In progress':'Resume':sid?'Not started':staff?'Preview':'Available';
+   const state=d?.status==='done'?result(d)+' · '+new Date(d.completed).toLocaleDateString():d?.status==='sent'?'Grading…':d?.status==='paused'?'Paused':d?sid?'In progress':'Resume':sid?'Not started':staff?'Preview':'Available';
    const link=(root,label)=>{const b=button(root,label,()=>openTest(id));b.disabled=sid?d?.status!=='done':false;return b};
-   if(staff)add(link(line,sections[k]),'small',state);
+   if(staff){const b=link(line,sections[k]);add(b,'small',state+(d?(d.free?' · Untimed':' · Timed'):''));if(sid)Study.tag(b,sid,'act-'+id,assignedItems,d?.status!=='done')}
    else{
     link(rail,'Test '+i+(d?.status==='done'?' ✓':''));
-    add(line,'strong','Test '+i+' · '+n+' questions · '+minutes[k]+' min');link(line,state)
+    add(line,'strong','Test '+i+' · '+n+' questions · '+minutes[k]+' min');Study.tag(link(line,state),null,'act-'+id,assignedItems);if(jump===id){jump=null;return openTest(id)}
    }
   }
  }
@@ -89,7 +91,7 @@ async function openTest(id){
   add(c,'p',(n-d.correct-blank)+' incorrect · '+blank+' blank · '+new Date(d.completed).toLocaleString());
   const a=chart[id[0]],r=Math.round(d.correct*(a.length-1)/n);
   add(c,'p','Estimated scale score uses '+r+' out of '+(a.length-1)+' equivalent raw points on the enhanced Practice Test 2 chart. Answer key is provisional.');
- }else if(!staff)add(c,'p',n+' questions · '+minutes[id[0]]+' minutes. The timer starts when you click Ready, and continues if you leave. Your last saved answers are submitted when time expires. There are no retakes.');
+ }else if(!staff)add(c,'p',n+' questions · '+minutes[id[0]]+' minutes if timed. Pause and wait for confirmation before leaving. Your last saved answers are submitted when time expires. There are no retakes.');
  note('Preparing pages…');
  const response=await fetch('./act-'+id+'.json');
  if(!response.ok)throw Error('Missing ACT section '+id+'. Check the published files.');
@@ -100,30 +102,40 @@ async function openTest(id){
  note();
  if(staff&&!sid){const {key}=await read('actKeys',id);if(gen===serial)exam(id,pages,{key});return}
  if(d?.status==='done'){button(c,'Review responses',()=>exam(id,pages,d),'primary');return}
- const start=async b=>{
+ let starting=false;
+ const start=async (b,free=false)=>{
+  if(starting)return;starting=true;
   if(b)b.disabled=true;
   const rid=uid+'_'+id;
-  if(!d)await setDoc(ref('actRuns',rid),{test:id,uid,rev:1,flags:'0'.repeat(n),answers:'-'.repeat(n),started:serverTimestamp(),changed:serverTimestamp(),status:'running'});
+  if(d?.status==='paused')await setDoc(ref('actRuns',rid),{...d,started:serverTimestamp(),changed:serverTimestamp(),rev:d.rev+1,spent:Study.used(d),status:'running'});
+  if(!d)await setDoc(ref('actRuns',rid),{test:id,uid,free,spent:0,tools:'',pos:0,rev:1,flags:'0'.repeat(n),answers:'-'.repeat(n),started:serverTimestamp(),changed:serverTimestamp(),status:'running'});
   const data=await read('actRuns',rid);
   if(gen!==serial)return;
   if(data.status!=='running')return waiting(id);
   
   await setDoc(ref('satClock',uid),{at:serverTimestamp()});
   const now=(await read('satClock',uid)).at.toMillis();
-  if(gen===serial)exam(id,pages,data,data.started.toMillis()+minutes[id[0]]*60000-now);
+  if(gen===serial)exam(id,pages,data,data.free?Infinity:data.started.toMillis()+minutes[id[0]]*60000-now-(data.spent||0));
  };
+ if(d?.status==='paused'){
+  add(c,'p',d.free?'Paused · Untimed':'Paused · '+clock(minutes[id[0]]*60000-Study.used(d))+' left');
+  button(c,'Resume section',start,'primary');return
+ }
  if(d)return start();
+ button(c,'Ready · Start without a time limit',b=>start(b,true));
  button(c,'Ready · Start timed section',start,'primary');
 }
 function exam(id,pages,d,remaining){
  reset();const gen=serial,review=!!d.key,n=layout[id].qs.length,started=performance.now(),wall=Date.now();
- let i=0,p=0,zoom=100,reveal=false,closed=false,pending=0,rev=d.rev,queue=Promise.resolve();
+ let i=review?0:Math.min(d.pos||0,n-1),p=0,zoom=100,reveal=false,closed=false,pending=0,rev=d.rev,queue=Promise.resolve();
  const answers=Array.from(d.answers||'-'.repeat(n)),flags=Array.from(d.flags||'0'.repeat(n));
- const c=card(),bar=add(c,'div','','row'),time=add(bar,'strong',title(id)),msg=add(bar,'small');
+ const marks97=Study.tools(d.tools,n,d.flags);const c=card(),bar=add(c,'div','','row'),time=add(bar,'strong',title(id)),msg=add(bar,'small');
  const left=()=>remaining-Math.max(Date.now()-wall,performance.now()-started);
- button(bar,'← All tests',async()=>{if(!review&& !confirm('The timer will continue. Leave this section?'))return;await queue;if(serial===gen)await home()});
+ button(bar,'← All tests',async()=>{if(!review&& !confirm('Leave without pausing? Timed attempts will keep running.'))return;await queue;if(serial===gen)await home()});
  const tools=add(c,'div','','row'),pos=add(tools,'strong'),opts=add(tools,'div','','nav');
- const action=button(tools,review?'Show answer':'Flag',()=>{if(review)reveal=!reveal;else{flags[i]=flags[i]==='1'?'0':'1';save()}draw()});
+ const flagsBox=add(c,'div');
+ const action=review?button(tools,'Show answer',()=>{reveal=!reveal;draw()}):null;
+ if(!review)button(bar,'Pause & exit',()=>save(false,true));
  const paper=add(c,'div','','paper'),img=add(paper,'img');img.style.width='100%';
  const pager=add(c,'div','','row'),label=add(pager,'small');
  function page(k,f=0){
@@ -140,17 +152,17 @@ function exam(id,pages,d,remaining){
  const foot=add(c,'div','','row'),prev=button(foot,'← Previous',()=>move(i-1)),count=add(foot,'small'),next=button(foot,'Next →',()=>move(i+1));
  const nav=add(c,'div','','nav');
  function stop(){if(serial!==gen)return;closed=true;waiting(id)}
- function save(sent=false){
+ function save(sent=false,pause=false){
   if(review||closed||serial!==gen)return;
   if(left()<=0)return stop();
-  if(sent)closed=true;
-  const payload={...d,answers:answers.join(''),flags:flags.join(''),rev:++rev,status:sent?'sent':'running',changed:serverTimestamp()};
+  if(sent||pause){closed=true;c.inert=true}
+  const payload={...d,answers:answers.join(''),flags:flags.join(''),rev:++rev,tools:marks97.pack(),pos:i,status:pause?'paused':sent?'sent':'running',changed:serverTimestamp()};
   pending++;msg.textContent='Saving…';
   queue=queue.then(async()=>{
    if(serial!==gen)return;
    await setDoc(ref('actRuns',uid+'_'+id),payload);
    if(--pending===0)msg.textContent='Saved';
-   if(sent)stop()
+   if(pause)await home();else if(sent)stop()
   }).catch(e=>{
    if(serial!==gen)return;
    if(left()<=0)return stop();
@@ -161,25 +173,27 @@ function exam(id,pages,d,remaining){
  function move(k){if(closed||k<0||k>=n)return;i=k;draw();page(...layout[id].qs[i]);c.scrollIntoView({block:'start'})}
  function draw(){
   pos.textContent='Question '+(i+1)+(d.answers&&review?' · '+(answers[i]==='-'?'Blank':answers[i]===d.key[i]?'Correct':'Incorrect'):'')+(reveal?' · Answer '+d.key[i]:'');
-  action.textContent=review?(reveal?'Hide answer':'Show answer'):flags[i]==='1'?'Unflag':'Flag';
+  if(action)action.textContent=reveal?'Hide answer':'Show answer';
+  flagsBox.replaceChildren();
+  if(!review||d.answers)marks97.flags(flagsBox,i,review?null:()=>{save();draw()});
   prev.disabled=i===0;next.disabled=i===n-1;opts.replaceChildren();nav.replaceChildren();
-  count.textContent=answers.filter(x=>x==='-').length+' blank · '+flags.filter(x=>x==='1').length+' flagged';
+  count.textContent=answers.filter(x=>x==='-').length+' blank · '+marks97.count()+' flagged';
   for(const a of i%2?'FGHJ':'ABCD'){
    const b=button(opts,a,()=>{if(closed||review)return;answers[i]=answers[i]===a?'-':a;save();draw()},answers[i]===a?'selected':'');
-   b.disabled=review;b.setAttribute('aria-pressed',String(answers[i]===a))
+   if(!review||d.answers)marks97.strike(b,i,(i%2?'FGHJ':'ABCD').indexOf(a),review?null:()=>{save();draw()});b.disabled=review;b.setAttribute('aria-pressed',String(answers[i]===a))
   }
   answers.forEach((a,j)=>{
    const mark=a==='-'?'':review?(a===d.key[j]?'correct':'wrong'):'answered';
-   button(nav,String(j+1)+(flags[j]==='1'?' ⚑':'')+(review&&d.answers?(a==='-'?' –':a===d.key[j]?' ✓':' ×'):''),()=>move(j),(i===j?'selected ':'')+mark)
+   const chip=button(nav,String(j+1)+(review&&d.answers?(a==='-'?' –':a===d.key[j]?' ✓':' ×'):''),()=>move(j),(i===j?'selected ':'')+mark);marks97.nav(chip,j,review&&d.answers?mark||'blank':null)
   })
  }
  if(!review){
   button(c,'Submit section',()=>{if(!closed&&confirm(count.textContent+'. Submit permanently?'))return save(true)},'primary');
   active={dirty:()=>pending>0,save:()=>queue};
   const tick=()=>{if(serial!==gen||closed)return;if(left()<=0)return stop();time.textContent=title(id)+' · '+clock(left())+' left'};
-  const timer=setInterval(tick,250);watch=()=>clearInterval(timer);tick()
+  if(d.free)time.textContent=title(id)+' · Untimed';else{const timer=setInterval(tick,250);watch=()=>clearInterval(timer);tick()}
  }
- if(!closed)move(0)
+ if(!closed)move(i)
 }
 window.addEventListener('beforeunload',e=>{if(active?.dirty()){e.preventDefault();e.returnValue=''}});
 document.addEventListener('visibilitychange',()=>{if(active?.dirty())active.save()});

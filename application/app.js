@@ -12,13 +12,13 @@ function renderInternal(){
   const selected=history.state?.resultsStudent===params.get('student')?history.state?.resultsSection:params.get('section');
   if(selected&&visibleSections().some(([,items])=>items.some(([id])=>id===selected)))current=selected;
  }
- syncPreview();const nav=$('nav');nav.replaceChildren();for(const [group,items] of visibleSections()){nav.append(el('h2',group));for(const [id,name] of items){const b=el('button',name,id===current?'active':'');b.onclick=()=>navigate(id);if(id===current)b.setAttribute('aria-current','page');nav.append(b)}}if(role==='staff'){const sid=new URLSearchParams(location.search).get('student');if(sid){for(const [exam,practice,homework] of [['SAT','sat','homework'],['ACT','act','act-hw']]){
-   nav.append(el('h2',exam+' results'));
+ syncPreview();const nav=$('nav');nav.replaceChildren();for(const [group,items] of visibleSections()){nav.append(el('h2',group));for(const [id,name] of items){const b=el('button',name,id===current?'active':'');b.onclick=()=>navigate(id);if(id===current)b.setAttribute('aria-current','page');nav.append(b)}}if(role==='staff'){const sid=new URLSearchParams(location.search).get('student');if(sid){for(const [exam,practice,homework] of [['SAT','sat','homework'],['ACT','act','act-hw'],['Master Question Bank','bank','bank']]){
+   nav.append(el('h2',exam==='Master Question Bank'?exam:exam+' results'));
    for(const [label,file] of [['Practice Tests',practice],['Homework',homework]]){
-    const button=el('button',exam+' '+label);
+    const button=el('button',file==='bank'?(label==='Homework'?'English & Reading':'Math'):exam+' '+label);
     button.onclick=()=>{
      const destination=new URL('../'+file+'.html',location.href);
-     destination.searchParams.set('student',sid);
+     destination.searchParams.set('student',sid);if(file==='bank')destination.searchParams.set('subject',label==='Homework'?'R':'M');
      destination.searchParams.set('section',current);
      history.replaceState({...history.state,resultsSection:current,resultsStudent:sid},'',location.href);
      location.assign(destination.href);
