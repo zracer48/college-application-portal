@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Using Bright Futures &amp; Florida Prepaid Together | A+ Skills</title><link href="styles.css" rel="stylesheet"/><link rel="stylesheet" href="decisions.css?v=101"></head>
+<body>
+<header><div class="header-inner"><a aria-label="A+ Skills dashboard" class="brand" href="index.html"><img alt="A+ Skills logo" src="logo.png"/><span class="brand-fallback" style="display:none">A+ Skills</span></a><div class="header-title">College Application Program <small>Student Portal</small></div><nav class="header-actions"><a class="header-button" href="final-decision.html#step-5-08" style="text-decoration:none;color:white">Back to Step 6</a><button class="header-button hidden" id="logoutButton" type="button">Log Out</button></nav></div></header>
+<main class="guides"><div class="step-label">STEP 6 · FLORIDA RESIDENTS · 8C</div><h1>Using Bright Futures &amp; Florida Prepaid Together</h1><div class="choices"><a class="action-link" href="https://www.myfloridaprepaid.com/learn/blog/florida-bright-futures-scholarships-and-florida-prepaid-an-amazing-combo/">Florida Prepaid guidance</a><a class="printguide" href="florida-funding.pdf" target="_blank" rel="noopener">View / Print PDF</a></div><section class="card resource-section"><details><summary>Confirm both benefits</summary><p>Verify your Bright Futures award and school in your state account. Separately check your Florida Prepaid benefit details with the plan owner.</p></details><details><summary>Ask how credits are applied</summary><p>Florida colleges often bill Prepaid first. Ask the billing office how your college handles both benefits and when each credit should appear. Ask financial aid whether your enrollment affects the award.</p></details><details><summary>Check the balance</summary><p>Compare tuition and fees with the credits shown on your statement. Ask which pending amounts are deferred and pay any remaining amount by the deadline. Do not assume a pending award covers the bill.</p></details><details><summary>Review your options</summary><p>If you want to save plan benefits for another term, ask the college about its billing deadline and contact Florida Prepaid before making changes. Confirm any refund or unused benefit rules with the plan owner.</p></details></section><div class="choices"><a class="action-link" href="final-decision.html#step-5-08">← All Florida guides</a></div></main><footer>© A+ Skills Tutoring | College Application Program</footer>
+<script type="module">
+import {initializeApp} from 'https://www.gstatic.com/firebasejs/12.4.0/firebase-app.js';
+import {getAuth,onAuthStateChanged,signOut} from 'https://www.gstatic.com/firebasejs/12.4.0/firebase-auth.js';
+const app=initializeApp({apiKey:'AIzaSyDaEypWEKjyN7OoJCenPQ0Hf1c8_IJVbgQ',authDomain:'college-application-program.firebaseapp.com',projectId:'college-application-program',appId:'1:765003883124:web:fbb7a9bcce606b46bce721'});
+const auth=getAuth(app);const logout=document.getElementById('logoutButton');
+onAuthStateChanged(auth,user=>logout.classList.toggle('hidden',!user));
+logout.addEventListener('click',async()=>{try{await signOut(auth);window.location.href='index.html';}catch(err){console.error('Sign-out failed',err);alert('Unable to log out. Please try again.');}});
+</script><script>
+const bar=document.querySelector('header');
+function measure(){document.documentElement.style.setProperty('--portal-header-height',bar.offsetHeight+'px')}
+measure();window.addEventListener('resize',measure);
+if(window.ResizeObserver)new ResizeObserver(measure).observe(bar);
+</script></body></html>

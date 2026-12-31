@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Florida Prepaid College Plans: Preparation to Apply to Your College or University | A+ Skills</title><link href="styles.css" rel="stylesheet"/><link rel="stylesheet" href="decisions.css?v=101"></head>
+<body>
+<header><div class="header-inner"><a aria-label="A+ Skills dashboard" class="brand" href="index.html"><img alt="A+ Skills logo" src="logo.png"/><span class="brand-fallback" style="display:none">A+ Skills</span></a><div class="header-title">College Application Program <small>Student Portal</small></div><nav class="header-actions"><a class="header-button" href="final-decision.html#step-5-08" style="text-decoration:none;color:white">Back to Step 6</a><button class="header-button hidden" id="logoutButton" type="button">Log Out</button></nav></div></header>
+<main class="guides"><div class="step-label">STEP 6 · FLORIDA RESIDENTS · 8B</div><h1>Florida Prepaid College Plans: Preparation to Apply to Your College or University</h1><div class="choices"><a class="action-link" href="https://www.myfloridaprepaid.com/learn/help-center/plan-usage-prepaid-plans/">Florida Prepaid plan help</a><a class="printguide" href="florida-prepaid.pdf" target="_blank" rel="noopener">View / Print PDF</a></div><section class="card resource-section"><details><summary>Review your plan</summary><p>Sign in with the plan owner. Confirm the student, plan type, remaining benefits and covered fees. Save a copy of the benefit details for registration.</p></details><details><summary>Confirm the school</summary><p>Ask the college billing office how it identifies Florida Prepaid students. For a private or out-of-state college, submit a School Authorization request through Florida Prepaid. Confirm the school accepts the plan and ask how much it will cover.</p></details><details><summary>Check your first bill</summary><p>After registration, compare your course load with the expected credit. Ask the college which fees you still owe and when payment is due. If a credit is missing, contact billing before the deadline.</p></details><details><summary>Keep your records</summary><p>Save the term statement and plan activity. Recheck both if you add or drop a class.</p></details></section><div class="choices"><a class="action-link" href="final-decision.html#step-5-08">← All Florida guides</a></div></main><footer>© A+ Skills Tutoring | College Application Program</footer>
+<script type="module">
+import {initializeApp} from 'https://www.gstatic.com/firebasejs/12.4.0/firebase-app.js';
+import {getAuth,onAuthStateChanged,signOut} from 'https://www.gstatic.com/firebasejs/12.4.0/firebase-auth.js';
+const app=initializeApp({apiKey:'AIzaSyDaEypWEKjyN7OoJCenPQ0Hf1c8_IJVbgQ',authDomain:'college-application-program.firebaseapp.com',projectId:'college-application-program',appId:'1:765003883124:web:fbb7a9bcce606b46bce721'});
+const auth=getAuth(app);const logout=document.getElementById('logoutButton');
+onAuthStateChanged(auth,user=>logout.classList.toggle('hidden',!user));
+logout.addEventListener('click',async()=>{try{await signOut(auth);window.location.href='index.html';}catch(err){console.error('Sign-out failed',err);alert('Unable to log out. Please try again.');}});
+</script><script>
+const bar=document.querySelector('header');
+function measure(){document.documentElement.style.setProperty('--portal-header-height',bar.offsetHeight+'px')}
+measure();window.addEventListener('resize',measure);
+if(window.ResizeObserver)new ResizeObserver(measure).observe(bar);
+</script></body></html>
